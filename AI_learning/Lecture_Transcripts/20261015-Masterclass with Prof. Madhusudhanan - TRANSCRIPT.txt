@@ -1,0 +1,4934 @@
+WEBVTT
+
+1
+00:00:34.540 --> 00:00:37.930
+Madhusudhanan B: Good evening all, let us wait for 1 or 2 minutes and then start.
+
+2
+00:01:47.530 --> 00:01:48.610
+Madhusudhanan B: Good evening again.
+
+3
+00:01:51.240 --> 00:01:57.309
+Madhusudhanan B: Okay, so… In the last session, We try to understand.
+
+4
+00:01:58.480 --> 00:01:59.670
+Madhusudhanan B: Embeddings.
+
+5
+00:02:00.090 --> 00:02:02.300
+Madhusudhanan B: We understood the foundation of embedding.
+
+6
+00:02:02.410 --> 00:02:05.639
+Madhusudhanan B: The entire reason for talking about this is to.
+
+7
+00:02:07.180 --> 00:02:09.049
+Madhusudhanan B: Let you know all that.
+
+8
+00:02:09.280 --> 00:02:10.879
+Madhusudhanan B: It is not about the model.
+
+9
+00:02:12.880 --> 00:02:14.350
+Madhusudhanan B: I was in a meeting today.
+
+10
+00:02:14.850 --> 00:02:15.860
+Madhusudhanan B: Where?
+
+11
+00:02:16.580 --> 00:02:20.020
+Madhusudhanan B: I was talking of reducing cost from.
+
+12
+00:02:21.320 --> 00:02:23.809
+Madhusudhanan B: Domain experts, we are about leadership.
+
+13
+00:02:24.180 --> 00:02:27.090
+Madhusudhanan B: Then you know 7 8 people who are.
+
+14
+00:02:28.510 --> 00:02:33.560
+Madhusudhanan B: What AI engineers, but they have done some course in AI and they know AI.
+
+15
+00:02:33.870 --> 00:02:35.520
+Madhusudhanan B: It's not that they do not know.
+
+16
+00:02:37.340 --> 00:02:40.649
+Madhusudhanan B: So, to the leadership, I was talking about the cost.
+
+17
+00:02:41.680 --> 00:02:45.480
+Madhusudhanan B: I was talking about, hey, this is going to cost you
+
+18
+00:02:45.920 --> 00:02:49.900
+Madhusudhanan B: My method, whatever design I had done, would be 54 crores.
+
+19
+00:02:50.730 --> 00:02:51.640
+Madhusudhanan B: Operating.
+
+20
+00:02:51.970 --> 00:02:53.869
+Madhusudhanan B: Operational cost per year.
+
+21
+00:02:55.040 --> 00:02:56.020
+Madhusudhanan B: Where else?
+
+22
+00:02:57.300 --> 00:03:01.300
+Madhusudhanan B: Others were suggesting they had done some POC today. That is something which you can expect.
+
+23
+00:03:01.850 --> 00:03:02.950
+Madhusudhanan B: Almost.
+
+24
+00:03:03.700 --> 00:03:07.000
+Madhusudhanan B: Every client is going to do some POC and come back to you.
+
+25
+00:03:07.510 --> 00:03:08.730
+Madhusudhanan B: So, what is your role?
+
+26
+00:03:10.150 --> 00:03:12.380
+Madhusudhanan B: If you agree to that, then you have a problem.
+
+27
+00:03:12.740 --> 00:03:17.029
+Madhusudhanan B: So I repeat, cost per token is going to be extremely important.
+
+28
+00:03:19.720 --> 00:03:23.890
+Madhusudhanan B: My argument was the operational cost is 54 crores.
+
+29
+00:03:24.570 --> 00:03:30.790
+Madhusudhanan B: Where else, some other method, somebody gave a demonstration, I did not even bother to give a demonstration.
+
+30
+00:03:31.420 --> 00:03:33.610
+Madhusudhanan B: Of course, leadership knows me.
+
+31
+00:03:35.750 --> 00:03:37.540
+Madhusudhanan B: Add that advantage.
+
+32
+00:03:38.210 --> 00:03:41.540
+Madhusudhanan B: I said this is going to cost you 194 crores.
+
+33
+00:03:43.250 --> 00:03:44.130
+Madhusudhanan B: Where else?
+
+34
+00:03:44.420 --> 00:03:47.130
+Madhusudhanan B: What I'm talking now is only 54 crores.
+
+35
+00:03:47.680 --> 00:03:49.880
+Madhusudhanan B: Then, the people argued.
+
+36
+00:03:50.170 --> 00:03:52.230
+Madhusudhanan B: We are the domain experts.
+
+37
+00:03:52.330 --> 00:03:56.999
+Madhusudhanan B: My experience, our experience, we have done a small model, it does not work.
+
+38
+00:03:58.330 --> 00:04:03.029
+Madhusudhanan B: Right and We require a large language.
+
+39
+00:04:05.450 --> 00:04:09.339
+Madhusudhanan B: My counter argument was very simple. Hey, I am a domain expert.
+
+40
+00:04:10.120 --> 00:04:11.410
+Madhusudhanan B: I build models.
+
+41
+00:04:12.890 --> 00:04:17.920
+Madhusudhanan B: Fortunately, I've done it, white paper, and shared it to the leadership, so they knew about it.
+
+42
+00:04:18.300 --> 00:04:21.289
+Madhusudhanan B: You are domain experts in your own field.
+
+43
+00:04:21.440 --> 00:04:25.869
+Madhusudhanan B: Focus on that, you have done a great job, I'll take that to production.
+
+44
+00:04:26.950 --> 00:04:28.680
+Madhusudhanan B: Do tweaking and then take it forward.
+
+45
+00:04:29.720 --> 00:04:32.020
+Madhusudhanan B: The arguments, I did not want to argue.
+
+46
+00:04:32.700 --> 00:04:35.840
+Madhusudhanan B: And of course, you know, I'll… I'll be getting it.
+
+47
+00:04:36.040 --> 00:04:36.780
+Madhusudhanan B: Because.
+
+48
+00:04:36.920 --> 00:04:45.649
+Madhusudhanan B: They know my capabilities. So… What is it I spoke about? 140 crores, 138 crores or whatever it is.
+
+49
+00:04:46.450 --> 00:04:47.770
+Madhusudhanan B: Is a savings.
+
+50
+00:04:49.550 --> 00:04:54.820
+Madhusudhanan B: That means I was able to give them 10 to 11 crore savings per month.
+
+51
+00:04:57.840 --> 00:05:00.190
+Madhusudhanan B: 11 crores savings a month.
+
+52
+00:05:00.720 --> 00:05:01.920
+Madhusudhanan B: Or roughly.
+
+53
+00:05:03.020 --> 00:05:03.990
+Madhusudhanan B: 40 lakhs.
+
+54
+00:05:06.580 --> 00:05:08.179
+Madhusudhanan B: Like so this this better.
+
+55
+00:05:08.650 --> 00:05:10.750
+Madhusudhanan B: Our task is going to be.
+
+56
+00:05:11.110 --> 00:05:11.970
+Madhusudhanan B: important.
+
+57
+00:05:12.230 --> 00:05:14.020
+Madhusudhanan B: So, now you'd have understood.
+
+58
+00:05:14.660 --> 00:05:17.159
+Madhusudhanan B: I'll switch off my camera so that
+
+59
+00:05:19.260 --> 00:05:20.970
+Madhusudhanan B: Now you'd have understood one thing.
+
+60
+00:05:21.900 --> 00:05:26.530
+Madhusudhanan B: Embeddings… embedding models can be trained for the domain.
+
+61
+00:05:27.440 --> 00:05:30.130
+Madhusudhanan B: That means the context is understood better.
+
+62
+00:05:30.310 --> 00:05:35.200
+Madhusudhanan B: The similarity score becomes much better, so a smaller model is sufficient.
+
+63
+00:05:36.440 --> 00:05:40.869
+Madhusudhanan B: Right? So, if somebody is a 10 year old, Teaching a man.
+
+64
+00:05:42.150 --> 00:05:44.910
+Madhusudhanan B: Automatic car is easier than teaching a man.
+
+65
+00:05:45.660 --> 00:05:46.899
+Madhusudhanan B: Gear driven car.
+
+66
+00:05:47.910 --> 00:05:49.370
+Madhusudhanan B: Same logic applies here.
+
+67
+00:05:51.070 --> 00:05:54.299
+Madhusudhanan B: Right? So I don't… as long as it is automatic, it is fine.
+
+68
+00:05:55.990 --> 00:05:58.319
+Madhusudhanan B: The second component is the chunking.
+
+69
+00:05:59.620 --> 00:06:02.070
+Madhusudhanan B: Most of the system finally ends up as a wrap.
+
+70
+00:06:02.750 --> 00:06:04.389
+Madhusudhanan B: You may do post-training.
+
+71
+00:06:04.560 --> 00:06:06.949
+Madhusudhanan B: But RAG becomes an important component.
+
+72
+00:06:10.370 --> 00:06:15.729
+Madhusudhanan B: The moment I say RAG becomes an important component, that means I need to chunk my data.
+
+73
+00:06:20.550 --> 00:06:25.599
+Madhusudhanan B: Today we'll understand the importance of chunking. Everybody says I built a rack system.
+
+74
+00:06:26.080 --> 00:06:28.369
+Madhusudhanan B: Of course, in your group, some of you have done it.
+
+75
+00:06:28.650 --> 00:06:29.390
+Madhusudhanan B: But
+
+76
+00:06:29.930 --> 00:06:35.149
+Madhusudhanan B: You all bit you all have heard of RAG and you know that it can provide a solid solution.
+
+77
+00:06:35.420 --> 00:06:36.870
+Madhusudhanan B: But this requires.
+
+78
+00:06:37.510 --> 00:06:43.460
+Madhusudhanan B: Engineering again, knowledge. See, this is the place where your role really becomes important.
+
+79
+00:06:44.670 --> 00:06:49.069
+Madhusudhanan B: Right. So, we'll try to understand more about chunking, and then take it forward.
+
+80
+00:06:50.700 --> 00:06:53.669
+Madhusudhanan B: What is exactly happening in your system?
+
+81
+00:06:54.330 --> 00:06:56.639
+Madhusudhanan B: What is exactly happening in your system?
+
+82
+00:06:56.980 --> 00:06:59.150
+Madhusudhanan B: Right? You have documents.
+
+83
+00:06:59.280 --> 00:07:03.220
+Madhusudhanan B: Maybe we'll discuss the leave policy, the HR policy.
+
+84
+00:07:04.230 --> 00:07:06.450
+Madhusudhanan B: You can ask a query.
+
+85
+00:07:07.380 --> 00:07:10.689
+Madhusudhanan B: Right? What is the dress code for Friday?
+
+86
+00:07:11.600 --> 00:07:12.380
+Madhusudhanan B: Right?
+
+87
+00:07:13.400 --> 00:07:15.560
+Madhusudhanan B: Dress code for Friday.
+
+88
+00:07:16.920 --> 00:07:22.759
+Madhusudhanan B: I can do this in multiple ways. I can have your HR document as a single document.
+
+89
+00:07:23.820 --> 00:07:25.040
+Madhusudhanan B: Single chunk.
+
+90
+00:07:25.610 --> 00:07:30.699
+Madhusudhanan B: It is fed into the system. In fact, that is what you see when you use Claude or ChatGPT.
+
+91
+00:07:30.820 --> 00:07:33.960
+Madhusudhanan B: You upload your HR document and ask what is the draft.
+
+92
+00:07:34.450 --> 00:07:37.590
+Madhusudhanan B: Dress code for, what is the dress code for Friday?
+
+93
+00:07:39.370 --> 00:07:43.589
+Madhusudhanan B: It will refer that document, Pull out the key content.
+
+94
+00:07:44.670 --> 00:07:46.210
+Madhusudhanan B: Which I call as a chunk.
+
+95
+00:07:46.360 --> 00:07:50.300
+Madhusudhanan B: Maybe chunking is happening in your system, it is not happening, I'm not sure.
+
+96
+00:07:50.430 --> 00:07:55.629
+Madhusudhanan B: But the context length in large language models can be over a million tokens.
+
+97
+00:07:56.150 --> 00:07:59.109
+Madhusudhanan B: Over a million words, 10 lakh words.
+
+98
+00:08:00.910 --> 00:08:04.900
+Madhusudhanan B: So, one page can be… 250 words.
+
+99
+00:08:05.160 --> 00:08:07.139
+Madhusudhanan B: So, 10 lakh divided by 250.
+
+100
+00:08:09.960 --> 00:08:13.180
+Madhusudhanan B: And let us say, sorry, let us say you have a 100 page document.
+
+101
+00:08:13.540 --> 00:08:18.979
+Madhusudhanan B: 100 page into 250 is nothing but right 25,000.
+
+102
+00:08:19.470 --> 00:08:22.070
+Madhusudhanan B: 25,000 is still less than 10 lakhs.
+
+103
+00:08:22.270 --> 00:08:24.080
+Madhusudhanan B: No, 1 million.
+
+104
+00:08:24.270 --> 00:08:28.300
+Madhusudhanan B: Tokens. 1 million token is nothing but the memory it keeps.
+
+105
+00:08:28.600 --> 00:08:37.619
+Madhusudhanan B: Right? You might ask somebody, hey, I told you this, oh, I forgot it. Right? Recent you can't remember. Further away, you don't remember. And that is one of the challenges of neural networks.
+
+106
+00:08:39.080 --> 00:08:42.880
+Madhusudhanan B: the Length increases, but here, what…
+
+107
+00:08:43.190 --> 00:08:47.019
+Madhusudhanan B: Your ChatGPT and all does this, they have 1,000,000 token, that means it can take.
+
+108
+00:08:47.370 --> 00:08:50.410
+Madhusudhanan B: 2, no, 225,000.
+
+109
+00:08:50.710 --> 00:08:55.369
+Madhusudhanan B: Tokens, it can read the entire document in one go, like a robo.
+
+110
+00:08:55.810 --> 00:08:59.919
+Madhusudhanan B: It goes through the entire document, HR document, 250 pages of document.
+
+111
+00:09:00.420 --> 00:09:02.020
+Madhusudhanan B: Or 100 pages of document.
+
+112
+00:09:02.220 --> 00:09:05.310
+Madhusudhanan B: Then it keeps in memory, and when you ask a query, it'll answer.
+
+113
+00:09:07.030 --> 00:09:08.480
+Madhusudhanan B: Okay? It'll answer.
+
+114
+00:09:08.840 --> 00:09:14.940
+Madhusudhanan B: But instead of that, because I have something which talks of leave, dress code.
+
+115
+00:09:15.110 --> 00:09:16.280
+Madhusudhanan B: Holiday.
+
+116
+00:09:16.580 --> 00:09:18.100
+Madhusudhanan B: You have multiple.
+
+117
+00:09:18.200 --> 00:09:19.360
+Madhusudhanan B: Sections.
+
+118
+00:09:20.080 --> 00:09:27.089
+Madhusudhanan B: If I'm able to break down my document into smaller documents, which is called as a chunk.
+
+119
+00:09:29.810 --> 00:09:33.020
+Madhusudhanan B: Then it will try to retrieve this chunk.
+
+120
+00:09:33.980 --> 00:09:36.170
+Madhusudhanan B: It'll try to retrieve this chunk.
+
+121
+00:09:36.500 --> 00:09:39.760
+Madhusudhanan B: And then tell… And then tell…
+
+122
+00:09:40.110 --> 00:09:46.760
+Madhusudhanan B: Or summarize it. So, now, what is the challenge? It is not about the summarization. Summarization is pure English.
+
+123
+00:09:47.390 --> 00:09:50.230
+Madhusudhanan B: Which your model is efficiently trained for.
+
+124
+00:09:50.660 --> 00:09:56.299
+Madhusudhanan B: Given one paragraph, it'll convert into two sentences and tell me. It'll understand the context and tell me.
+
+125
+00:09:57.690 --> 00:10:01.289
+Madhusudhanan B: So, the challenge is here, finding the right chunk.
+
+126
+00:10:01.940 --> 00:10:04.180
+Madhusudhanan B: Which is called as retrieval.
+
+127
+00:10:04.520 --> 00:10:05.939
+Madhusudhanan B: Our next topic will come.
+
+128
+00:10:06.190 --> 00:10:08.930
+Madhusudhanan B: In the next, no session will be on retrieval.
+
+129
+00:10:10.580 --> 00:10:14.420
+Madhusudhanan B: So, what are the challenges in this chunk? Because they make a huge impact.
+
+130
+00:10:15.130 --> 00:10:19.869
+Madhusudhanan B: So, I have a question, whole manual can be one vector.
+
+131
+00:10:21.310 --> 00:10:25.110
+Madhusudhanan B: Right? I can identify the paragraph on which
+
+132
+00:10:25.270 --> 00:10:32.520
+Madhusudhanan B: I know it can understand each of the paragraph, it is converted into an embedding, one large embedding. I have a question.
+
+133
+00:10:32.690 --> 00:10:35.720
+Madhusudhanan B: It might look into the entire document and retrieve.
+
+134
+00:10:35.960 --> 00:10:36.840
+Madhusudhanan B: More.
+
+135
+00:10:36.970 --> 00:10:39.180
+Madhusudhanan B: Dogma to a larger token length.
+
+136
+00:10:39.400 --> 00:10:42.509
+Madhusudhanan B: Larger context length, more computing.
+
+137
+00:10:44.140 --> 00:10:49.740
+Madhusudhanan B: Second, If you give a 10,000 page document, even Claude will tell you.
+
+138
+00:10:50.650 --> 00:10:56.539
+Madhusudhanan B: I will break this down into smaller chunks for better, no smaller groups for better understanding.
+
+139
+00:10:58.430 --> 00:11:04.680
+Madhusudhanan B: And on this 10,000 page document, if you ask questions, it will answer, but many a time it will get.
+
+140
+00:11:04.830 --> 00:11:06.699
+Madhusudhanan B: It'll lose the context.
+
+141
+00:11:08.310 --> 00:11:15.209
+Madhusudhanan B: And when we talk about models, they have a maximum input length. Maybe Claude says 1 million.
+
+142
+00:11:15.600 --> 00:11:19.090
+Madhusudhanan B: That is not required. Your smaller models might have 4K.
+
+143
+00:11:19.480 --> 00:11:20.630
+Madhusudhanan B: 8K.
+
+144
+00:11:21.040 --> 00:11:27.859
+Madhusudhanan B: 16 K. 16 K is a huge number. 16,000 when we say the context length is 16,000.
+
+145
+00:11:28.460 --> 00:11:29.650
+Madhusudhanan B: It means.
+
+146
+00:11:30.020 --> 00:11:33.470
+Madhusudhanan B: The input… The intermediate results?
+
+147
+00:11:34.000 --> 00:11:38.200
+Madhusudhanan B: The follow-up question that you ask, and the output.
+
+148
+00:11:38.540 --> 00:11:40.700
+Madhusudhanan B: Everything should together should be.
+
+149
+00:11:41.070 --> 00:11:46.730
+Madhusudhanan B: Less than 16,000 if it becomes more than 16,000 it will try to compress.
+
+150
+00:11:47.040 --> 00:11:53.039
+Madhusudhanan B: It will try to summarize and then, you know, have some mechanism to store it. That is more of engineering.
+
+151
+00:11:53.350 --> 00:11:56.429
+Madhusudhanan B: But, many a component might be lost.
+
+152
+00:11:57.380 --> 00:11:59.350
+Madhusudhanan B: The context might be lost.
+
+153
+00:11:59.480 --> 00:12:10.339
+Madhusudhanan B: That is why we call it as diluted meaning. Of course this you may not see in chat GPT or cloud but this becomes important when you are building your own model and you are looking from the cost perspective.
+
+154
+00:12:11.160 --> 00:12:14.140
+Madhusudhanan B: Right? 138 crores is what I was talking of today.
+
+155
+00:12:14.890 --> 00:12:22.760
+Madhusudhanan B: And of course, my GPU, more GPU cost, more compute, More compute, more electricity.
+
+156
+00:12:23.250 --> 00:12:25.070
+Madhusudhanan B: More GPUs?
+
+157
+00:12:25.570 --> 00:12:28.699
+Madhusudhanan B: Total cost per token becomes very high.
+
+158
+00:12:29.740 --> 00:12:36.830
+Madhusudhanan B: Right, so the retrieval should be the relevant process passage, not process the entire document.
+
+159
+00:12:37.470 --> 00:12:40.199
+Madhusudhanan B: That is the entire idea of chunking.
+
+160
+00:12:41.180 --> 00:12:41.870
+Madhusudhanan B: Right?
+
+161
+00:12:43.410 --> 00:12:49.979
+Madhusudhanan B: So how many days of maternity leave do employees get? It is in page number 147.
+
+162
+00:12:50.270 --> 00:12:55.779
+Madhusudhanan B: In a 300 page document, should I go through this entire 300 page and try to find this? Not at my
+
+163
+00:12:56.270 --> 00:13:00.340
+Madhusudhanan B: Or try to get the context from this single document? No.
+
+164
+00:13:01.030 --> 00:13:08.560
+Madhusudhanan B: Right? I can have a single vector, as I told you it could be, 2048 numerical values.
+
+165
+00:13:09.060 --> 00:13:12.549
+Madhusudhanan B: It might involve 200,000 tokens, just an example.
+
+166
+00:13:13.700 --> 00:13:16.109
+Madhusudhanan B: I might miss specific details.
+
+167
+00:13:16.850 --> 00:13:19.849
+Madhusudhanan B: Right, because it will try to do a cosine similarity.
+
+168
+00:13:20.760 --> 00:13:23.440
+Madhusudhanan B: There is a good chance that I might lose contact.
+
+169
+00:13:25.270 --> 00:13:26.020
+Madhusudhanan B: Right.
+
+170
+00:13:26.470 --> 00:13:27.830
+Madhusudhanan B: And, no?
+
+171
+00:13:28.000 --> 00:13:33.459
+Madhusudhanan B: If it is supporting, I can send it. It'll… instead of that, if I'm able to
+
+172
+00:13:34.290 --> 00:13:35.810
+Madhusudhanan B: Break this down into.
+
+173
+00:13:36.530 --> 00:13:37.480
+Madhusudhanan B: Say.
+
+174
+00:13:38.020 --> 00:13:40.250
+Madhusudhanan B: Multiple small pieces.
+
+175
+00:13:40.900 --> 00:13:45.580
+Madhusudhanan B: Each piece is, you know, 1200 tokens. That means how many pieces do I have?
+
+176
+00:13:45.950 --> 00:13:54.970
+Madhusudhanan B: 200,000 divided by 1,200 Right, I have 2,000 divided by 12, roughly 200.
+
+177
+00:13:55.440 --> 00:13:57.600
+Madhusudhanan B: Roughly 200 tokens.
+
+178
+00:13:57.740 --> 00:13:59.109
+Madhusudhanan B: Per chunk.
+
+179
+00:13:59.750 --> 00:14:06.169
+Madhusudhanan B: And if my maternity leave is falling under that 200, It might be spilling over.
+
+180
+00:14:06.390 --> 00:14:11.629
+Madhusudhanan B: It might be spilling over. Maternity leave 1, maternity leave 2. It might spill over, I don't have a problem.
+
+181
+00:14:12.460 --> 00:14:15.320
+Madhusudhanan B: But if I'm able to retrieve this.
+
+182
+00:14:16.440 --> 00:14:25.539
+Madhusudhanan B: then I can have a 4 billion parameter model which can summarize it and give it to you. Or I can have a 7 billion parameter model which can summarize and give it to you.
+
+183
+00:14:26.780 --> 00:14:31.089
+Madhusudhanan B: Can I do it as 400 tokens? One chunk as 400 tokens?
+
+184
+00:14:31.780 --> 00:14:32.460
+Madhusudhanan B: Possible.
+
+185
+00:14:34.600 --> 00:14:40.930
+Madhusudhanan B: So, here, it is trying to retrieve the entire manual. Maybe you have your HR manual, you have your works manual.
+
+186
+00:14:41.670 --> 00:14:47.769
+Madhusudhanan B: It is trying to pull out the entire document from the… no? If it is a single chunk, it will pull out the entire HR document.
+
+187
+00:14:48.600 --> 00:14:49.720
+Madhusudhanan B: Maybe.
+
+188
+00:14:50.060 --> 00:14:54.860
+Madhusudhanan B: It is split into 3, right? Or, sorry, it is split into 1200 tokens.
+
+189
+00:14:55.080 --> 00:14:57.080
+Madhusudhanan B: It will try to pick the top.
+
+190
+00:14:57.850 --> 00:15:04.329
+Madhusudhanan B: 3 pieces, maybe, no? Your maternity leave is very extensive and goes to about 4,000 births.
+
+191
+00:15:04.780 --> 00:15:05.690
+Madhusudhanan B: Tokens.
+
+192
+00:15:05.930 --> 00:15:07.459
+Madhusudhanan B: It'll pick up the top 3.
+
+193
+00:15:07.650 --> 00:15:17.160
+Madhusudhanan B: Whichever it is. Then it'll understand, and then summarize it. It might be one piece of token. The capital of India is New Delhi. Somewhere in the document is there.
+
+194
+00:15:17.520 --> 00:15:19.770
+Madhusudhanan B: And I asked, what is the capital of India?
+
+195
+00:15:20.710 --> 00:15:21.490
+Madhusudhanan B: Right?
+
+196
+00:15:23.610 --> 00:15:29.709
+Madhusudhanan B: So smaller pieces also has its challenges because if the context is larger.
+
+197
+00:15:30.560 --> 00:15:34.799
+Madhusudhanan B: Maternity leave goes for 3 pages, it is 1,200 words.
+
+198
+00:15:35.460 --> 00:15:37.910
+Madhusudhanan B: Then it's a good idea to have a larger chunk.
+
+199
+00:15:38.060 --> 00:15:43.940
+Madhusudhanan B: So this is a challenge that as engineers, AI engineers, you'll be Focus to.
+
+200
+00:15:45.320 --> 00:15:48.309
+Madhusudhanan B: answer Right, I'll use the word focus to answer.
+
+201
+00:15:49.190 --> 00:15:51.040
+Madhusudhanan B: That is where your task comes in.
+
+202
+00:15:51.150 --> 00:15:54.530
+Madhusudhanan B: And when your model does not answer correctly.
+
+203
+00:15:55.000 --> 00:15:56.659
+Madhusudhanan B: People blame the LLM.
+
+204
+00:15:58.520 --> 00:16:00.069
+Madhusudhanan B: I do not blame the LLM.
+
+205
+00:16:00.260 --> 00:16:02.040
+Madhusudhanan B: I look at the retrieval.
+
+206
+00:16:02.460 --> 00:16:06.270
+Madhusudhanan B: I look whether the model is able to understand my context.
+
+207
+00:16:07.300 --> 00:16:09.769
+Madhusudhanan B: I can say, table the report.
+
+208
+00:16:12.850 --> 00:16:18.550
+Madhusudhanan B: So table the report model has understood table as a physical table now this creates a problem.
+
+209
+00:16:22.290 --> 00:16:29.810
+Madhusudhanan B: So… Breaking it down, breaking it down into Chunks is called as chunking.
+
+210
+00:16:30.310 --> 00:16:32.340
+Madhusudhanan B: I have a document with.
+
+211
+00:16:32.560 --> 00:16:34.000
+Madhusudhanan B: W N words.
+
+212
+00:16:35.080 --> 00:16:45.239
+Madhusudhanan B: Assuming that no tokens is equal to words, I have W and tokens. N can be 100. That means I have 100 words in that. I am splitting that into
+
+213
+00:16:45.590 --> 00:16:47.699
+Madhusudhanan B: No, let us say there are 1,000 words.
+
+214
+00:16:47.860 --> 00:16:50.180
+Madhusudhanan B: I'll split into 10 top chunks.
+
+215
+00:16:50.290 --> 00:16:55.619
+Madhusudhanan B: Hundred first hundred, hundred month to two hundred, two hundred month to three hundred and so on and so forth.
+
+216
+00:16:56.850 --> 00:16:57.530
+Madhusudhanan B: Right?
+
+217
+00:16:58.140 --> 00:17:05.770
+Madhusudhanan B: So… Chunking splits a large document into manageable, ordered sections.
+
+218
+00:17:06.490 --> 00:17:15.660
+Madhusudhanan B: So, when I say manageable ordered sections, Can you look into your HR document.
+
+219
+00:17:15.819 --> 00:17:17.439
+Madhusudhanan B: How would you like to have it?
+
+220
+00:17:22.980 --> 00:17:24.440
+Madhusudhanan B: How do you like to take it?
+
+221
+00:17:24.579 --> 00:17:26.690
+Madhusudhanan B: How will you like to chunk it?
+
+222
+00:17:28.180 --> 00:17:29.589
+Madhusudhanan B: You have your HR document.
+
+223
+00:17:29.690 --> 00:17:32.779
+Madhusudhanan B: What comes to your mind? Let us say you're looking at a HR document.
+
+224
+00:17:33.360 --> 00:17:34.980
+Madhusudhanan B: It is a physical book.
+
+225
+00:17:35.110 --> 00:17:36.840
+Madhusudhanan B: What happens, what do you do?
+
+226
+00:17:46.870 --> 00:17:47.810
+Madhusudhanan B: What will you do?
+
+227
+00:17:48.950 --> 00:17:52.850
+Madhusudhanan B: If it's a HR document and you're searching for the maternity leave, what will you see?
+
+228
+00:18:00.610 --> 00:18:03.480
+Madhusudhanan B: Whatever you talk becomes the logic.
+
+229
+00:18:09.130 --> 00:18:10.050
+Madhusudhanan B: What will you do?
+
+230
+00:18:14.520 --> 00:18:16.060
+Madhusudhanan B: Check index, very good.
+
+231
+00:18:17.250 --> 00:18:22.310
+Madhusudhanan B: Once you check the index, Very good. Sections, paragraph.
+
+232
+00:18:23.600 --> 00:18:27.379
+Madhusudhanan B: Yeah, you are the index. That means I have a section.
+
+233
+00:18:28.580 --> 00:18:30.559
+Madhusudhanan B: In that, I can have subsection.
+
+234
+00:18:31.050 --> 00:18:33.430
+Madhusudhanan B: In the subsection, I can have the context.
+
+235
+00:18:34.780 --> 00:18:36.950
+Madhusudhanan B: Right? Pre-delivery, post-delivery.
+
+236
+00:18:37.410 --> 00:18:38.429
+Madhusudhanan B: Whatever it is.
+
+237
+00:18:38.890 --> 00:18:39.800
+Madhusudhanan B: Very good.
+
+238
+00:18:40.260 --> 00:18:42.809
+Madhusudhanan B: The same concept is used in chunking.
+
+239
+00:18:44.530 --> 00:18:46.209
+Madhusudhanan B: I can look at the index.
+
+240
+00:18:46.570 --> 00:18:50.549
+Madhusudhanan B: In the index, I have something called as maternity, I can go to that page number.
+
+241
+00:18:52.040 --> 00:18:55.300
+Madhusudhanan B: I can look at the table of content, go to that page number.
+
+242
+00:18:56.610 --> 00:18:59.880
+Madhusudhanan B: And in that I may look at the section and the subsection.
+
+243
+00:19:05.230 --> 00:19:05.930
+Madhusudhanan B: Right?
+
+244
+00:19:07.340 --> 00:19:10.610
+Madhusudhanan B: So, chunking also can be done in the same size.
+
+245
+00:19:11.910 --> 00:19:12.900
+Madhusudhanan B: Same way.
+
+246
+00:19:14.320 --> 00:19:16.330
+Madhusudhanan B: I have 10,000 tokens.
+
+247
+00:19:17.130 --> 00:19:24.720
+Madhusudhanan B: I'll say 100 tokens per chunk. I am not bothered at all. This is my first sentence. This is my second sentence.
+
+248
+00:19:24.900 --> 00:19:32.170
+Madhusudhanan B: First sentence is 85 tokens, second sentence it will take the 15 tokens and combine this to make it a chunk.
+
+249
+00:19:34.050 --> 00:19:34.820
+Madhusudhanan B: Right.
+
+250
+00:19:35.310 --> 00:19:36.209
+Madhusudhanan B: I can do that.
+
+251
+00:19:38.390 --> 00:19:41.660
+Madhusudhanan B: Is that a good way to understand the context? No.
+
+252
+00:19:43.210 --> 00:19:48.230
+Madhusudhanan B: Not really. You might have better methods. We are going to learn that better method today.
+
+253
+00:19:51.560 --> 00:19:52.460
+Madhusudhanan B: So.
+
+254
+00:19:53.160 --> 00:19:53.950
+Madhusudhanan B: So.
+
+255
+00:19:54.080 --> 00:19:59.489
+Madhusudhanan B: Here, it is going to be one large operation. Here, it could be multiple small operations.
+
+256
+00:20:01.060 --> 00:20:05.099
+Madhusudhanan B: Memory might become a challenge. It will fit into the memory.
+
+257
+00:20:07.000 --> 00:20:10.260
+Madhusudhanan B: Execution can be one, maybe I can run in parallel.
+
+258
+00:20:11.130 --> 00:20:13.099
+Madhusudhanan B: My search can be done in parallel.
+
+259
+00:20:13.760 --> 00:20:15.190
+Madhusudhanan B: My word is less.
+
+260
+00:20:15.390 --> 00:20:20.539
+Madhusudhanan B: More requests. But, you know, you need to… this is where you need to optimize.
+
+261
+00:20:20.740 --> 00:20:24.870
+Madhusudhanan B: And that is exactly where your role really comes into picture or no.
+
+262
+00:20:25.500 --> 00:20:26.470
+Madhusudhanan B: I see.
+
+263
+00:20:27.130 --> 00:20:31.380
+Madhusudhanan B: Person who has done done this course, you should be able to.
+
+264
+00:20:32.260 --> 00:20:35.750
+Madhusudhanan B: Advice or select or tell your engineer.
+
+265
+00:20:35.950 --> 00:20:36.720
+Madhusudhanan B: What is it like?
+
+266
+00:20:39.790 --> 00:20:40.730
+Madhusudhanan B: So.
+
+267
+00:20:41.050 --> 00:20:43.799
+Madhusudhanan B: The purpose of chunking is better retrieval.
+
+268
+00:20:44.640 --> 00:20:49.859
+Madhusudhanan B: It searches for smaller passages, it understands the context better.
+
+269
+00:20:53.710 --> 00:20:59.570
+Madhusudhanan B: Right? So, you need to understand the document to Really take this forward.
+
+270
+00:20:59.800 --> 00:21:01.700
+Madhusudhanan B: How granular is the document?
+
+271
+00:21:03.200 --> 00:21:04.599
+Madhusudhanan B: You see a movie.
+
+272
+00:21:05.240 --> 00:21:07.459
+Madhusudhanan B: You see a movie which is very fast.
+
+273
+00:21:08.260 --> 00:21:09.710
+Madhusudhanan B: Extremely fast.
+
+274
+00:21:10.550 --> 00:21:13.350
+Madhusudhanan B: What do you say? Oh, it was a fast action-based movie.
+
+275
+00:21:14.180 --> 00:21:17.290
+Madhusudhanan B: Whereas, another movie might go very slowly.
+
+276
+00:21:18.520 --> 00:21:19.329
+Madhusudhanan B: What do you do?
+
+277
+00:21:19.890 --> 00:21:23.070
+Madhusudhanan B: You want to go to the washroom, you just are, you want to pick up a.
+
+278
+00:21:24.330 --> 00:21:28.919
+Madhusudhanan B: of popcorn You know the movie is slow, so you just go out and come.
+
+279
+00:21:29.600 --> 00:21:34.060
+Madhusudhanan B: Right. The same thing happens. You go out and come and you ask your friend, hey, what happened?
+
+280
+00:21:34.430 --> 00:21:37.100
+Madhusudhanan B: Slow movie and nothing they are discussing this.
+
+281
+00:21:38.310 --> 00:21:39.780
+Madhusudhanan B: Fast action movie.
+
+282
+00:21:40.310 --> 00:21:46.090
+Madhusudhanan B: You lose context. The same thing, less if if the Chunk is…
+
+283
+00:21:46.340 --> 00:21:51.400
+Madhusudhanan B: having a huge amount of data than smaller chunks, the context is understood better.
+
+284
+00:21:53.010 --> 00:22:00.919
+Madhusudhanan B: Right? So, chunk retrial, level retrieval will get me the relevant chunks. What is the rule for maternity leave?
+
+285
+00:22:01.960 --> 00:22:05.139
+Madhusudhanan B: It'll get me the relevant chunk rather than the.
+
+286
+00:22:05.280 --> 00:22:06.680
+Madhusudhanan B: Whole document.
+
+287
+00:22:09.810 --> 00:22:10.970
+Madhusudhanan B: And of course.
+
+288
+00:22:11.400 --> 00:22:15.709
+Madhusudhanan B: I can have… Better information extraction.
+
+289
+00:22:16.860 --> 00:22:19.720
+Madhusudhanan B: I have a system where I have a medical imaging.
+
+290
+00:22:19.930 --> 00:22:25.610
+Madhusudhanan B: I have data privacy, maybe no, it contains text data of my medical status, health status.
+
+291
+00:22:25.920 --> 00:22:29.359
+Madhusudhanan B: Then you know what is to be done. I can split this.
+
+292
+00:22:30.660 --> 00:22:33.449
+Madhusudhanan B: I can summarize each of it separately.
+
+293
+00:22:34.170 --> 00:22:36.060
+Madhusudhanan B: And I can have a combined summary.
+
+294
+00:22:38.780 --> 00:22:42.490
+Madhusudhanan B: Right, so why is this important, you are building a healthcare system.
+
+295
+00:22:42.700 --> 00:22:44.470
+Madhusudhanan B: You have the patient's data.
+
+296
+00:22:45.670 --> 00:22:47.500
+Madhusudhanan B: You have the patient's X-ray.
+
+297
+00:22:51.290 --> 00:22:57.089
+Madhusudhanan B: If I have my patient X-ray, I can handle it separately. Patient data, I can handle separately.
+
+298
+00:22:57.480 --> 00:23:02.389
+Madhusudhanan B: I can anonymize my data, becomes way easier if I'm able to chunk it.
+
+299
+00:23:06.990 --> 00:23:07.830
+Madhusudhanan B: So.
+
+300
+00:23:08.000 --> 00:23:13.510
+Madhusudhanan B: Now I have a methodology here. I am going to put my medical imaging separately.
+
+301
+00:23:13.710 --> 00:23:17.809
+Madhusudhanan B: Section subsection data privacy what to do?
+
+302
+00:23:19.530 --> 00:23:21.820
+Madhusudhanan B: Now, what to do becomes very important.
+
+303
+00:23:22.520 --> 00:23:24.570
+Madhusudhanan B: And this can be a separate track.
+
+304
+00:23:30.800 --> 00:23:32.480
+Madhusudhanan B: Why is chunking important?
+
+305
+00:23:33.570 --> 00:23:34.730
+Madhusudhanan B: Computational cost.
+
+306
+00:23:36.590 --> 00:23:38.140
+Madhusudhanan B: I have 100 million.
+
+307
+00:23:38.740 --> 00:23:39.630
+Madhusudhanan B: Words.
+
+308
+00:23:40.130 --> 00:23:43.170
+Madhusudhanan B: 20 million birds, 10 million birds.
+
+309
+00:23:48.230 --> 00:23:49.640
+Madhusudhanan B: Very yummy pulse.
+
+310
+00:23:50.020 --> 00:23:50.850
+Madhusudhanan B: by K.
+
+311
+00:23:52.500 --> 00:23:54.199
+Madhusudhanan B: Here, M equals 2000.
+
+312
+00:23:57.740 --> 00:23:58.730
+Madhusudhanan B: So.
+
+313
+00:23:58.860 --> 00:24:04.170
+Madhusudhanan B: So, when I chuck this, I'm seeing that it can be really broken.
+
+314
+00:24:09.240 --> 00:24:12.570
+Madhusudhanan B: Large document, very high computational cost.
+
+315
+00:24:13.970 --> 00:24:18.260
+Madhusudhanan B: Maybe when I'm building the model, I'll limit it, I'll say.
+
+316
+00:24:18.380 --> 00:24:20.650
+Madhusudhanan B: You will not be able to.
+
+317
+00:24:20.880 --> 00:24:23.939
+Madhusudhanan B: The context length is going to be 8K.
+
+318
+00:24:24.080 --> 00:24:28.780
+Madhusudhanan B: 8,000 words. Whereas here I'm talking of 100 billion words.
+
+319
+00:24:32.310 --> 00:24:35.240
+Madhusudhanan B: It also helps me in indexing the document.
+
+320
+00:24:36.900 --> 00:24:41.469
+Madhusudhanan B: Insourced retrieval searching through the entire document which is going to have computational cost.
+
+321
+00:24:41.780 --> 00:24:45.040
+Madhusudhanan B: It is going to help me retrieve it faster.
+
+322
+00:24:46.790 --> 00:24:48.070
+Madhusudhanan B: Summarization.
+
+323
+00:24:49.890 --> 00:24:50.570
+Madhusudhanan B: Right.
+
+324
+00:24:51.810 --> 00:24:52.630
+Madhusudhanan B: So.
+
+325
+00:24:53.050 --> 00:24:59.590
+Madhusudhanan B: So, even if I have a long document, I will summarize based on sections, Subsections.
+
+326
+00:24:59.850 --> 00:25:01.419
+Madhusudhanan B: Then combine everything.
+
+327
+00:25:01.660 --> 00:25:05.170
+Madhusudhanan B: To get my… Full summary.
+
+328
+00:25:05.800 --> 00:25:15.940
+Madhusudhanan B: Right, it's easier, right? You imagine chapter 1, chapter 2, chapter 3, instead of writing the entire chapter summary, entire book summary, where you might have lost some context.
+
+329
+00:25:19.540 --> 00:25:20.929
+Madhusudhanan B: It is a good idea, too.
+
+330
+00:25:22.930 --> 00:25:26.470
+Madhusudhanan B: It's a good idea to summarize chapter wise.
+
+331
+00:25:26.680 --> 00:25:30.450
+Madhusudhanan B: Summarize section wise again, summarize again, summarize again.
+
+332
+00:25:30.560 --> 00:25:33.790
+Madhusudhanan B: I can do multiple summaries, but I get a very good summary.
+
+333
+00:25:36.730 --> 00:25:37.480
+Madhusudhanan B: Right.
+
+334
+00:25:37.750 --> 00:25:42.459
+Madhusudhanan B: So, when we talk about chunking, When we talk about chunking.
+
+335
+00:25:42.810 --> 00:25:45.949
+Madhusudhanan B: I can have a fixed set size chunking. I'll say 100.
+
+336
+00:25:46.800 --> 00:25:47.680
+Madhusudhanan B: Tokens.
+
+337
+00:25:48.050 --> 00:25:50.289
+Madhusudhanan B: I will strictly stick to 100 tokens.
+
+338
+00:25:50.840 --> 00:25:53.200
+Madhusudhanan B: I can do it based on sentence.
+
+339
+00:25:55.340 --> 00:26:05.590
+Madhusudhanan B: Sentence means it could be two sentences together can be a chunk, five sentences can be a chunk, whatever it is. I set the rules, I set the boundaries.
+
+340
+00:26:09.320 --> 00:26:10.670
+Madhusudhanan B: I set the boundaries.
+
+341
+00:26:10.990 --> 00:26:13.779
+Madhusudhanan B: Then I have semantic chunk… chunking.
+
+342
+00:26:13.970 --> 00:26:19.949
+Madhusudhanan B: So paragraph one might talk about maternity leave, paragraph two might talk about childcare.
+
+343
+00:26:21.250 --> 00:26:26.089
+Madhusudhanan B: I can do paragraph 1, Which talks of maternity leave can be one chunk.
+
+344
+00:26:26.520 --> 00:26:28.950
+Madhusudhanan B: The other chunk could be based other.
+
+345
+00:26:29.070 --> 00:26:30.579
+Madhusudhanan B: Chunk could be based on.
+
+346
+00:26:30.690 --> 00:26:31.730
+Madhusudhanan B: Childcare.
+
+347
+00:26:32.140 --> 00:26:33.260
+Madhusudhanan B: Semantic.
+
+348
+00:26:33.610 --> 00:26:37.369
+Madhusudhanan B: I can do hierarchical chunking based on section, subsection.
+
+349
+00:26:39.220 --> 00:26:43.830
+Madhusudhanan B: So, semantic chunking will require more processing. Each has its own challenges.
+
+350
+00:26:43.940 --> 00:26:46.370
+Madhusudhanan B: Fixed size is the easiest tool.
+
+351
+00:26:47.230 --> 00:26:49.039
+Madhusudhanan B: Processing cost is low.
+
+352
+00:26:50.550 --> 00:26:55.200
+Madhusudhanan B: But I might get chunks which are between two sentences, chunks.
+
+353
+00:26:56.090 --> 00:27:00.270
+Madhusudhanan B: I might have a chunk which is this and there is no meaning there.
+
+354
+00:27:01.090 --> 00:27:04.180
+Madhusudhanan B: Sentence based, we will keep the whole sentence.
+
+355
+00:27:06.280 --> 00:27:10.110
+Madhusudhanan B: I can also have a fixed size or a near fixed size.
+
+356
+00:27:10.590 --> 00:27:14.399
+Madhusudhanan B: Variable in semen sentence and semantic.
+
+357
+00:27:16.280 --> 00:27:20.369
+Madhusudhanan B: Fixed size, very urgent, you want to do something very urgently.
+
+358
+00:27:20.540 --> 00:27:29.520
+Madhusudhanan B: Because the retrieval will take care of it. You'll say, oh, meaning is lost. No. If this is chunk 1, chunk 2, chunk 3, and you're asking from this sentence.
+
+359
+00:27:29.900 --> 00:27:32.879
+Madhusudhanan B: Or two sentences, or a group of sentences.
+
+360
+00:27:33.180 --> 00:27:36.330
+Madhusudhanan B: Let us say it is 10 sentences and split into 3 chunks.
+
+361
+00:27:36.560 --> 00:27:37.880
+Madhusudhanan B: Based on size?
+
+362
+00:27:38.040 --> 00:27:39.549
+Madhusudhanan B: It will retrieve all three.
+
+363
+00:27:39.840 --> 00:27:43.440
+Madhusudhanan B: My retrieval algorithm is capable of retrieving all three.
+
+364
+00:27:47.810 --> 00:27:48.860
+Madhusudhanan B: And take it from.
+
+365
+00:27:51.260 --> 00:27:53.960
+Madhusudhanan B: So, there is a simplicity component.
+
+366
+00:27:54.300 --> 00:27:56.060
+Madhusudhanan B: There is a complexity component.
+
+367
+00:27:56.900 --> 00:28:01.109
+Madhusudhanan B: So, you need to understand the context. You might say, why am I using fixed size?
+
+368
+00:28:02.460 --> 00:28:06.010
+Madhusudhanan B: We recently had about 800,000 documents.
+
+369
+00:28:06.700 --> 00:28:08.729
+Madhusudhanan B: All documents were uneven.
+
+370
+00:28:10.030 --> 00:28:11.640
+Madhusudhanan B: All documents were uneven.
+
+371
+00:28:12.220 --> 00:28:14.550
+Madhusudhanan B: Splitting was extremely tough.
+
+372
+00:28:18.260 --> 00:28:20.499
+Madhusudhanan B: There was no method to the madness.
+
+373
+00:28:23.760 --> 00:28:29.830
+Madhusudhanan B: We tried to do semantic chunking, but computer was taking time, there was a validation, human in the loop.
+
+374
+00:28:30.580 --> 00:28:32.210
+Madhusudhanan B: The customer demo was.
+
+375
+00:28:32.370 --> 00:28:33.359
+Madhusudhanan B: Close by.
+
+376
+00:28:33.510 --> 00:28:34.579
+Madhusudhanan B: What did we do?
+
+377
+00:28:34.760 --> 00:28:35.839
+Madhusudhanan B: We did that.
+
+378
+00:28:36.160 --> 00:28:38.840
+Madhusudhanan B: Fixed size. We did a page-wise chunking.
+
+379
+00:28:42.190 --> 00:28:44.650
+Madhusudhanan B: So, Pedro is checking his own surplus.
+
+380
+00:28:46.020 --> 00:28:49.710
+Madhusudhanan B: We did page by stunting, we did it in 3 hours.
+
+381
+00:28:50.080 --> 00:28:57.970
+Madhusudhanan B: Then no we were able to take it we got good output but we knew that we can get better output then we went through the process.
+
+382
+00:29:00.590 --> 00:29:03.549
+Madhusudhanan B: So that is my fixed size chunking.
+
+383
+00:29:06.670 --> 00:29:08.609
+Madhusudhanan B: So, you are seeing the document here?
+
+384
+00:29:10.190 --> 00:29:12.710
+Madhusudhanan B: Each of it is a chunk, 80 words.
+
+385
+00:29:13.080 --> 00:29:15.829
+Madhusudhanan B: The last is smaller, so 64.
+
+386
+00:29:19.110 --> 00:29:23.059
+Madhusudhanan B: And I'm trying to give you some example which shows you that it is cut.
+
+387
+00:29:24.330 --> 00:29:28.510
+Madhusudhanan B: Today Balaji will give you a detailed demonstration. This is more of hands-on.
+
+388
+00:29:29.960 --> 00:29:35.229
+Madhusudhanan B: And that will help you to understand various techniques and you'll also know that it is very easy.
+
+389
+00:29:36.660 --> 00:29:40.019
+Madhusudhanan B: Right? The entire idea is to understand the context to take it forward.
+
+390
+00:29:43.150 --> 00:29:44.850
+Madhusudhanan B: Setter based chunking.
+
+391
+00:29:45.090 --> 00:29:49.529
+Madhusudhanan B: The number of words I'm not bothered at all, I'm taking 3 sentences at a time.
+
+392
+00:29:50.240 --> 00:29:53.180
+Madhusudhanan B: 59 words, 78 words, 36 words.
+
+393
+00:29:55.780 --> 00:30:02.800
+Madhusudhanan B: I can use traditional techniques like Spacey, MLTK, they are all the foundation for natural language processing.
+
+394
+00:30:04.170 --> 00:30:05.860
+Madhusudhanan B: And they can be best used.
+
+395
+00:30:08.350 --> 00:30:15.919
+Madhusudhanan B: Semantic, which is based on meaning. It tries to find a dream He tries to buy them.
+
+396
+00:30:16.310 --> 00:30:23.920
+Madhusudhanan B: This is my medical imaging report, this is my data privacy, data personal data, this is my future direction. It tries to understand
+
+397
+00:30:25.190 --> 00:30:33.489
+Madhusudhanan B: And when I say tries to understand, your role comes into picture to validate whether the understanding semantic meaning is well understood.
+
+398
+00:30:35.160 --> 00:30:41.339
+Madhusudhanan B: I am not a fan of semantic chunking or at least most of the projects that I handled did not really require it.
+
+399
+00:30:42.360 --> 00:30:45.329
+Madhusudhanan B: But again, semantic chunking, lot of people use.
+
+400
+00:30:45.720 --> 00:30:48.370
+Madhusudhanan B: So this is where your style comes into picture.
+
+401
+00:30:49.060 --> 00:30:54.780
+Madhusudhanan B: If you look at the top cricket players, Each person has a style.
+
+402
+00:30:55.510 --> 00:30:57.429
+Madhusudhanan B: And he has mastered that style.
+
+403
+00:30:59.110 --> 00:31:04.280
+Madhusudhanan B: So, nothing is wrong. If somebody is comfortable with semantic and taking it forward, absolutely not a problem.
+
+404
+00:31:06.290 --> 00:31:13.569
+Madhusudhanan B: Then… How do I ensure contacts between chunks?
+
+405
+00:31:15.580 --> 00:31:18.229
+Madhusudhanan B: Right, I might use a sliding window.
+
+406
+00:31:19.170 --> 00:31:21.050
+Madhusudhanan B: I have 80 words here.
+
+407
+00:31:21.930 --> 00:31:22.780
+Madhusudhanan B: Right?
+
+408
+00:31:23.010 --> 00:31:26.129
+Madhusudhanan B: The second chunk will have 20 words from here.
+
+409
+00:31:26.610 --> 00:31:28.339
+Madhusudhanan B: And 60 new words.
+
+410
+00:31:28.770 --> 00:31:31.670
+Madhusudhanan B: Then the third chunk will have 20 new words.
+
+411
+00:31:31.860 --> 00:31:33.160
+Madhusudhanan B: This is common.
+
+412
+00:31:36.500 --> 00:31:42.140
+Madhusudhanan B: When I do that, It becomes way easier for me to take it far.
+
+413
+00:31:47.720 --> 00:31:49.920
+Madhusudhanan B: It becomes way easier to take it forward.
+
+414
+00:31:50.530 --> 00:31:54.660
+Madhusudhanan B: This overlapping… Machines understand it way better.
+
+415
+00:31:55.700 --> 00:31:58.269
+Madhusudhanan B: We generally say overlapping is a good idea.
+
+416
+00:32:00.260 --> 00:32:04.130
+Madhusudhanan B: Some of my engineers use it, some of my engineers don't like using it.
+
+417
+00:32:05.220 --> 00:32:07.140
+Madhusudhanan B: We say 10% overlap.
+
+418
+00:32:07.400 --> 00:32:14.979
+Madhusudhanan B: 20% overlap. These are all hyperparameters. This is the place where you need to understand and take it forward.
+
+419
+00:32:16.240 --> 00:32:20.359
+Madhusudhanan B: So, overlap retains some of the context across boundaries.
+
+420
+00:32:22.310 --> 00:32:23.799
+Madhusudhanan B: Any questions till now?
+
+421
+00:32:24.450 --> 00:32:26.140
+Madhusudhanan B: And of course, you have parallel
+
+422
+00:32:26.400 --> 00:32:32.589
+Madhusudhanan B: Paragraph level, if my document is well structured into sections, subsections.
+
+423
+00:32:35.150 --> 00:32:37.310
+Madhusudhanan B: I can do a paragraph level chunk.
+
+424
+00:32:39.350 --> 00:32:41.070
+Madhusudhanan B: This can be a tree.
+
+425
+00:32:41.200 --> 00:32:45.749
+Madhusudhanan B: I can go to the sentence level. So, I know Section 1, Para 1, Sentence 1.
+
+426
+00:32:46.510 --> 00:32:48.820
+Madhusudhanan B: Section 1, Para 2, Sentence 1.
+
+427
+00:32:49.830 --> 00:32:50.550
+Madhusudhanan B: Alright.
+
+428
+00:32:50.970 --> 00:32:51.949
+Madhusudhanan B: This is all I can.
+
+429
+00:32:54.120 --> 00:32:55.020
+Madhusudhanan B: It is.
+
+430
+00:32:55.630 --> 00:33:05.189
+Madhusudhanan B: paragraph Paragraph level chunking and hierarchical chunking almost looks together. It tries to understand the metadata.
+
+431
+00:33:06.170 --> 00:33:08.770
+Madhusudhanan B: It tries to understand the metadata.
+
+432
+00:33:09.420 --> 00:33:13.960
+Madhusudhanan B: The metadata is the section header, the subsection header.
+
+433
+00:33:15.510 --> 00:33:19.130
+Madhusudhanan B: And from here, we learn one important component.
+
+434
+00:33:19.830 --> 00:33:23.729
+Madhusudhanan B: The metadata also plays a very important role.
+
+435
+00:33:25.080 --> 00:33:33.200
+Madhusudhanan B: You're looking in the index, somebody was talking, we'll be indexing it, right? When we look into the index, I can search for the word maternity.
+
+436
+00:33:33.460 --> 00:33:37.840
+Madhusudhanan B: I'll not search for the word leave. Leave might occur in 20 different locations in the document.
+
+437
+00:33:38.600 --> 00:33:44.960
+Madhusudhanan B: Maternity might occur in 1 or 2 pages and it gives me the page number 357, 359.
+
+438
+00:33:46.200 --> 00:33:47.460
+Madhusudhanan B: Right? So…
+
+439
+00:33:48.320 --> 00:33:54.770
+Madhusudhanan B: If the chunks are small, especially if you are using a small language model, a model less than 30 million parameters.
+
+440
+00:33:55.890 --> 00:34:01.130
+Madhusudhanan B: Hierarchical chunking really helps. So, the way you organize it becomes important.
+
+441
+00:34:04.510 --> 00:34:07.590
+Madhusudhanan B: So, there is no universal chunk size.
+
+442
+00:34:07.840 --> 00:34:12.409
+Madhusudhanan B: If you are using a model less than 30 billion parameter, my take is
+
+443
+00:34:12.670 --> 00:34:15.040
+Madhusudhanan B: Use chunk size of less than 1,500.
+
+444
+00:34:15.639 --> 00:34:22.539
+Madhusudhanan B: When I say less than 1500, you can do a hierarchical chunking and limit it to 1500 words.
+
+445
+00:34:23.600 --> 00:34:30.750
+Madhusudhanan B: That means here I'm trying to look hierarchical, I'm trying to understand semantic, I'm also trying to do the limit.
+
+446
+00:34:32.870 --> 00:34:43.100
+Madhusudhanan B: This is where your experiments become important. Instead of using 1 million documents, I might use 1,000 documents, build different scenarios, see my retrieval, and then take it forward.
+
+447
+00:34:45.120 --> 00:34:46.129
+Madhusudhanan B: It is simple.
+
+448
+00:34:46.639 --> 00:34:47.429
+Madhusudhanan B: This thing.
+
+449
+00:34:47.880 --> 00:34:54.449
+Madhusudhanan B: Once the chunk is… chunking is done, the whole chunk is treated as a single vector.
+
+450
+00:34:55.449 --> 00:34:56.640
+Madhusudhanan B: My embedding.
+
+451
+00:34:58.910 --> 00:35:04.179
+Madhusudhanan B: Right? My whole data. This is my text. This is my chunk ID. This is my text.
+
+452
+00:35:04.430 --> 00:35:07.799
+Madhusudhanan B: Whole Tanget is represented using 768.
+
+453
+00:35:08.090 --> 00:35:09.709
+Madhusudhanan B: The source is given.
+
+454
+00:35:11.160 --> 00:35:12.559
+Madhusudhanan B: The position is given.
+
+455
+00:35:12.810 --> 00:35:14.470
+Madhusudhanan B: This is how it is stored.
+
+456
+00:35:15.620 --> 00:35:18.819
+Madhusudhanan B: So tokenizer what we learnt last.
+
+457
+00:35:19.280 --> 00:35:20.589
+Madhusudhanan B: The last webinar.
+
+458
+00:35:20.720 --> 00:35:24.110
+Madhusudhanan B: Converts my… Right?
+
+459
+00:35:25.690 --> 00:35:31.550
+Madhusudhanan B: the chunk into model tokens and the embedding will convert that into a numerical value.
+
+460
+00:35:33.310 --> 00:35:34.979
+Madhusudhanan B: I can also use Batchlink.
+
+461
+00:35:36.410 --> 00:35:39.270
+Madhusudhanan B: Metadata is important maternity.
+
+462
+00:35:39.380 --> 00:35:40.190
+Madhusudhanan B: Right.
+
+463
+00:35:40.910 --> 00:35:44.270
+Madhusudhanan B: Promotion, they can, they help me in filtering.
+
+464
+00:35:44.480 --> 00:35:46.650
+Madhusudhanan B: They helped me in citations.
+
+465
+00:35:47.320 --> 00:35:51.150
+Madhusudhanan B: And take it for it because when we build rack systems we always try to
+
+466
+00:35:52.340 --> 00:35:54.550
+Madhusudhanan B: We always try to look at it from the.
+
+467
+00:35:56.810 --> 00:35:59.780
+Madhusudhanan B: Citation. I want to give the source of truth.
+
+468
+00:36:03.680 --> 00:36:11.980
+Madhusudhanan B: So again, remember, 100 words is approximately 130 tokens, or 100 tokens is approximately 70 words.
+
+469
+00:36:16.080 --> 00:36:20.780
+Madhusudhanan B: Tokenization we saw in the last class chunking is Madhu is split into.
+
+470
+00:36:21.230 --> 00:36:24.800
+Madhusudhanan B: M A D Which is token one.
+
+471
+00:36:26.350 --> 00:36:31.910
+Madhusudhanan B: HES token to HES can be used for representing husband also.
+
+472
+00:36:36.690 --> 00:36:41.679
+Madhusudhanan B: Then I have a limit when I'm taking it up I can limit it and truncate it.
+
+473
+00:36:45.180 --> 00:36:56.479
+Madhusudhanan B: So… So, whatever… Tokenization tokenizer was used in the model. The same tokenizer will be used.
+
+474
+00:36:58.950 --> 00:37:03.610
+Madhusudhanan B: Right here, somebody has given. I told you, my sweet spot is about 1,500.
+
+475
+00:37:05.010 --> 00:37:08.850
+Madhusudhanan B: But here 256 to 1000 and 1000 is a very good.
+
+476
+00:37:11.250 --> 00:37:12.200
+Madhusudhanan B: Sweet spot.
+
+477
+00:37:12.520 --> 00:37:15.499
+Madhusudhanan B: So, sweet spot, now what do you understand?
+
+478
+00:37:15.630 --> 00:37:18.150
+Madhusudhanan B: You start with 512.
+
+479
+00:37:19.120 --> 00:37:20.130
+Madhusudhanan B: Chunk size?
+
+480
+00:37:20.810 --> 00:37:28.919
+Madhusudhanan B: Gradually increase it, decrease it, and measure the metrics like your recall, accuracy, and so on and so forth.
+
+481
+00:37:30.330 --> 00:37:32.229
+Madhusudhanan B: Too large, too small?
+
+482
+00:37:32.740 --> 00:37:35.840
+Madhusudhanan B: So it's the Goldilocks principle again.
+
+483
+00:37:44.310 --> 00:37:48.149
+Madhusudhanan B: So here are some proper techniques.
+
+484
+00:37:50.130 --> 00:37:53.259
+Madhusudhanan B: And these are all embedding models.
+
+485
+00:37:54.350 --> 00:37:58.539
+Madhusudhanan B: That means it converts my text into numerical values, vectors.
+
+486
+00:38:01.650 --> 00:38:07.900
+Madhusudhanan B: I have a dimension, all mini LM is 384 dimensions, that means my might
+
+487
+00:38:08.260 --> 00:38:13.070
+Madhusudhanan B: Em, no, my embedding size is 384 words.
+
+488
+00:38:14.580 --> 00:38:16.129
+Madhusudhanan B: Starting size is given.
+
+489
+00:38:16.770 --> 00:38:20.720
+Madhusudhanan B: All mini LM, we generally don't use it unless it's a edge case.
+
+490
+00:38:21.500 --> 00:38:26.320
+Madhusudhanan B: Right? Qwen is very popular if you want to look from the semantic perspective.
+
+491
+00:38:27.190 --> 00:38:28.919
+Madhusudhanan B: BGM 3 is good.
+
+492
+00:38:29.300 --> 00:38:34.649
+Madhusudhanan B: E five base V two we traditionally use B G M three in our organization.
+
+493
+00:38:36.000 --> 00:38:40.239
+Madhusudhanan B: And look here, my formula of roughly 1,500 birds.
+
+494
+00:38:41.940 --> 00:38:43.060
+Madhusudhanan B: Is important.
+
+495
+00:38:43.180 --> 00:38:45.909
+Madhusudhanan B: I can reduce my storage by quantization.
+
+496
+00:38:50.210 --> 00:38:50.980
+Madhusudhanan B: So.
+
+497
+00:38:51.130 --> 00:38:52.250
+Madhusudhanan B: What is happening?
+
+498
+00:38:52.370 --> 00:38:59.750
+Madhusudhanan B: My, if my embedding size is 384, it is very small. Some example, 1.5 GB.
+
+499
+00:39:01.160 --> 00:39:06.319
+Madhusudhanan B: Double it, 3.1 GB. Double it, 1024, 4.1 GB.
+
+500
+00:39:06.430 --> 00:39:11.060
+Madhusudhanan B: So, your… Large language models today look at.
+
+501
+00:39:11.590 --> 00:39:14.000
+Madhusudhanan B: 4,096 dimensions.
+
+502
+00:39:15.860 --> 00:39:18.630
+Madhusudhanan B: And we see that it takes a huge amount of.
+
+503
+00:39:18.890 --> 00:39:20.340
+Madhusudhanan B: GPU memory.
+
+504
+00:39:20.830 --> 00:39:21.870
+Madhusudhanan B: GPU memory.
+
+505
+00:39:23.420 --> 00:39:25.580
+Madhusudhanan B: You can fine tune your model.
+
+506
+00:39:27.470 --> 00:39:29.969
+Madhusudhanan B: We can measure the contrastive loss.
+
+507
+00:39:30.120 --> 00:39:35.170
+Madhusudhanan B: This likely on the higher, no more for more for the people who are in the top of the.
+
+508
+00:39:35.750 --> 00:39:47.710
+Madhusudhanan B: I always say 100 people who are data annotators, translation by evaluation, testing. Then you have the AI engineer. Then on the top you have the guy who can do the tuning.
+
+509
+00:39:50.520 --> 00:39:53.830
+Madhusudhanan B: So, I can… Tune my domain.
+
+510
+00:39:56.140 --> 00:39:57.180
+Madhusudhanan B: Fine-tuning.
+
+511
+00:39:58.730 --> 00:39:59.740
+Madhusudhanan B: For better child.
+
+512
+00:40:03.060 --> 00:40:03.890
+Madhusudhanan B: Got it.
+
+513
+00:40:07.080 --> 00:40:07.990
+Madhusudhanan B: Dasa.
+
+514
+00:40:09.520 --> 00:40:20.740
+Madhusudhanan B: Measurement of The chunk overlap, which I was talking about, Versus… Their tokens, right? Chunk size.
+
+515
+00:40:21.590 --> 00:40:27.029
+Madhusudhanan B: Here, I've done a small example. I'm looking at the recall. I'm looking at the first 5 chunks.
+
+516
+00:40:28.300 --> 00:40:35.600
+Madhusudhanan B: Right? Normally in retrieval, we may look at 200 chunks and then re-rant it. I may pull out 500 chunks and re-rant it.
+
+517
+00:40:35.740 --> 00:40:44.499
+Madhusudhanan B: Reranking is, out of 1 million chunks, I select, based on the query, I pull out 500 chunks, or 200 chunks, and once
+
+518
+00:40:46.060 --> 00:40:50.309
+Madhusudhanan B: Once these 200 chunks are selected, I will reselect it again.
+
+519
+00:40:50.660 --> 00:40:53.969
+Madhusudhanan B: I will rerank it again that is called as a reranker.
+
+520
+00:40:55.560 --> 00:40:57.579
+Madhusudhanan B: That is called as a real anchor.
+
+521
+00:40:58.220 --> 00:41:02.650
+Madhusudhanan B: I'll re-rank it. I look at the metrics. This is how you need to run.
+
+522
+00:41:03.580 --> 00:41:08.229
+Madhusudhanan B: We have an entire team which focuses only on this, nothing beyond this.
+
+523
+00:41:10.870 --> 00:41:11.769
+Madhusudhanan B: Got it.
+
+524
+00:41:12.800 --> 00:41:15.649
+Madhusudhanan B: Okay, so,
+
+525
+00:41:19.230 --> 00:41:23.820
+Madhusudhanan B: So, I'll pause here, take questions, we'll go for an exciting demo today.
+
+526
+00:41:25.580 --> 00:41:31.149
+Madhusudhanan B: So I request you to I'm unwell running a temperature but I did not want to.
+
+527
+00:41:31.410 --> 00:41:38.259
+Madhusudhanan B: Stop this. So, if you have questions, I'll wait for 5 minutes, then maybe I'll log off, but Balaji will take over and help you.
+
+528
+00:41:38.820 --> 00:41:43.099
+Madhusudhanan B: Please type your questions next 5-10 minutes, I'll be more than happy to answer your questions.
+
+529
+00:41:45.660 --> 00:41:47.470
+Madhusudhanan B: And what do you Balaji?
+
+530
+00:41:58.950 --> 00:42:01.560
+Sabariram Kandasamy: Sir, once… Hello?
+
+531
+00:42:01.560 --> 00:42:02.330
+Madhusudhanan B: Yes yes.
+
+532
+00:42:02.330 --> 00:42:14.029
+Sabariram Kandasamy: Sir, Sabari here, yeah. One quick question here. You mentioned about the healthcare embedding, right? You mentioned like we have this like the data as well as the data privacy.
+
+533
+00:42:14.800 --> 00:42:15.500
+Madhusudhanan B: Correct.
+
+534
+00:42:15.500 --> 00:42:20.679
+Sabariram Kandasamy: So do we need to keep these two things separately in a separate collection or maybe how do we?
+
+535
+00:42:20.680 --> 00:42:24.589
+Madhusudhanan B: Separate chunks, so that, you know, I can go for security.
+
+536
+00:42:24.770 --> 00:42:28.730
+Madhusudhanan B: I can… I can go for encryption of my data.
+
+537
+00:42:29.440 --> 00:42:30.310
+Sabariram Kandasamy: --
+
+538
+00:42:30.310 --> 00:42:32.789
+Madhusudhanan B: I can encrypt only my privacy data.
+
+539
+00:42:35.180 --> 00:42:35.940
+Sabariram Kandasamy: Okay.
+
+540
+00:42:35.940 --> 00:42:39.690
+Madhusudhanan B: So no, it's just a strategy. I just took an example randomly.
+
+541
+00:42:41.250 --> 00:42:47.289
+Sabariram Kandasamy: Okay, so in that case, the sliding window method will not work, right? When it comes to data privacy.
+
+542
+00:42:47.290 --> 00:42:53.019
+Madhusudhanan B: I can do sliding window only for the medical imaging component. I can do a sliding window for the privacy component.
+
+543
+00:42:53.600 --> 00:42:54.570
+Madhusudhanan B: Okay.
+
+544
+00:42:54.570 --> 00:42:54.900
+Sabariram Kandasamy: see.
+
+545
+00:42:54.900 --> 00:43:01.910
+Madhusudhanan B: I'm also looking at boundaries. That means the semantic also comes into picture. Most of the time, we work on hybrid techniques.
+
+546
+00:43:06.240 --> 00:43:07.500
+Sabariram Kandasamy: Okay, sir, okay.
+
+547
+00:43:08.770 --> 00:43:18.739
+Sabariram Kandasamy: And then, like, you mentioned about section, paragraph, and then heading and everything, right? So, that is, like, mostly suited for textbooks and then all the manuals, right?
+
+548
+00:43:18.740 --> 00:43:24.869
+Madhusudhanan B: However, right, you look at historical documents. Let us say I'm looking at the Constitution of India.
+
+549
+00:43:24.870 --> 00:43:25.220
+Sabariram Kandasamy: doing.
+
+550
+00:43:25.220 --> 00:43:29.159
+Madhusudhanan B: Full section, subsection, so it becomes easy for me to take it forward.
+
+551
+00:43:29.430 --> 00:43:32.899
+Madhusudhanan B: But there might be scenarios where it is very vague documents.
+
+552
+00:43:33.760 --> 00:43:34.480
+Sabariram Kandasamy: Mmm.
+
+553
+00:43:36.420 --> 00:43:37.100
+Madhusudhanan B: Got it.
+
+554
+00:43:37.870 --> 00:43:39.290
+Sabariram Kandasamy: Okay, okay, thank you, sir.
+
+555
+00:43:40.150 --> 00:43:44.400
+Madhusudhanan B: Others can put it in the chat window or can ask me. Over to you Balaji.
+
+556
+00:43:48.340 --> 00:43:50.049
+Balaji T: Yeah, okay, Bhuv sir.
+
+557
+00:43:50.180 --> 00:43:53.769
+Balaji T: Yeah. Hello, everyone. Very good evening. You all can able to hear me, right?
+
+558
+00:43:58.060 --> 00:43:58.870
+Madhusudhanan B: Yes.
+
+559
+00:43:59.690 --> 00:44:00.270
+Sabariram Kandasamy: Yes, sir.
+
+560
+00:44:00.860 --> 00:44:01.890
+Balaji T: Hopeful.
+
+561
+00:44:02.120 --> 00:44:03.930
+Balaji T: I will start sharing my screen.
+
+562
+00:44:30.620 --> 00:44:33.269
+Balaji T: Okay, you all can able to see my screen, right?
+
+563
+00:44:33.740 --> 00:44:35.609
+Balaji T: I'm just working with the lab.
+
+564
+00:44:41.910 --> 00:44:44.330
+Balaji T: So you all can able to see my collapse screen.
+
+565
+00:44:49.620 --> 00:44:50.720
+Balaji T: Just a minute.
+
+566
+00:44:53.690 --> 00:44:54.400
+Balaji T: Okay.
+
+567
+00:44:57.570 --> 00:45:01.180
+Balaji T: So I will, I'll share this.
+
+568
+00:45:01.460 --> 00:45:04.909
+Balaji T: Pull up Notebook, and also, like, I'll share you one,
+
+569
+00:45:05.050 --> 00:45:21.729
+Balaji T: document, okay? So, we try to, like, try to change this document, okay? It will take some time for loading it, if your, like, internet is slow, means, but, like, within one minute, like, it will get
+
+570
+00:45:21.830 --> 00:45:25.710
+Balaji T: uploaded in OpenApp, okay? Just give me a second, I will share it.
+
+571
+00:45:46.020 --> 00:45:48.499
+Balaji T: First, I'll share my collab number, okay?
+
+572
+00:46:14.670 --> 00:46:21.270
+Balaji T: So, you all please try to open this notebook, okay, and give me a confirmation. In the meantime.
+
+573
+00:46:29.130 --> 00:46:34.990
+Balaji T: I will also, upload the document, or else, like, you can also, like, download the document.
+
+574
+00:46:43.840 --> 00:46:45.809
+Balaji T: Okay, I started uploading it.
+
+575
+00:46:46.360 --> 00:46:48.109
+Balaji T: It's like 5 MB file.
+
+576
+00:46:56.090 --> 00:46:58.570
+Balaji T: Okay, it's 5 MB file, so.
+
+577
+00:47:00.470 --> 00:47:03.420
+Balaji T: Could you please give me a quick confirmation that,
+
+578
+00:47:04.280 --> 00:47:09.690
+Balaji T: You all can able to open my collab notebook also the document.
+
+579
+00:47:09.950 --> 00:47:13.910
+Balaji T: If you couldn't, like, be able to download the document, you can also, like.
+
+580
+00:47:19.020 --> 00:47:23.200
+Balaji T: You want actually it is a procurement manual, okay,
+
+581
+00:47:23.530 --> 00:47:27.219
+Balaji T: I think we've got… 2024 procurement manual.
+
+582
+00:47:28.610 --> 00:47:32.040
+Balaji T: Okay, manual for procurement of goods.
+
+583
+00:47:32.500 --> 00:47:39.209
+Balaji T: So, this is a document I'm using. So, this document is, like, like, open source document, okay? So, that's why, like…
+
+584
+00:47:39.340 --> 00:47:41.600
+Balaji T: I'm using it.
+
+585
+00:47:42.380 --> 00:47:47.649
+Balaji T: So… This is a document link, okay, where I got it.
+
+586
+00:47:48.010 --> 00:47:53.810
+Balaji T: So, overall, like, here, what we are going to do is… overall here, what we are going to do is…
+
+587
+00:47:56.320 --> 00:48:01.210
+Balaji T: So you all can able to see this, right? This thing, my UI.
+
+588
+00:48:01.840 --> 00:48:04.870
+Balaji T: Right? So… Bob.
+
+589
+00:48:05.090 --> 00:48:11.760
+Balaji T: Like, what we are going to do is, like, we are going to, like, load a document, okay? That's this,
+
+590
+00:48:12.140 --> 00:48:16.219
+Balaji T: This is a document, okay? I will just, like, open it here.
+
+591
+00:48:16.980 --> 00:48:19.340
+Balaji T: So Manual Bits 2024 document.
+
+592
+00:48:19.730 --> 00:48:28.930
+Balaji T: For procurement of books. So here, you can able to see the document structure and other things, okay? I also, like, shared this link, also the document in the chat.
+
+593
+00:48:29.160 --> 00:48:32.759
+Balaji T: Okay? So, this is what, like, about this…
+
+594
+00:48:33.030 --> 00:48:48.469
+Balaji T: document is, okay? Like, it is, like, something, like, related to the, policies and, how the things need to be, like, handled, okay? So, this is the, like, like, overview of this, document.
+
+595
+00:48:48.680 --> 00:48:57.589
+Balaji T: Okay, so this document, we are going to use it, and we are also, like, going to, like, chunk this document, okay? We are going to chunk this document.
+
+596
+00:48:58.190 --> 00:49:08.370
+Balaji T: So, for the chunking thing, like, whatever, like, Professor Madhu, like, gave you some introduction, right? So, we'll be, like, trying to,
+
+597
+00:49:08.740 --> 00:49:27.279
+Balaji T: use those trunking strategies and try to see, like, how this can be, like, fit into the embedding model, okay? And, like, how we can be able to, like, do the embeddings, okay? So, in that aspect, like, we'll be, like, looking into it, okay? So…
+
+598
+00:49:28.620 --> 00:49:36.629
+Balaji T: With this thing, like, we can continue, okay? So, I believe you all, like, downloaded this document. Okay, you can able to see, like, it has, like.
+
+599
+00:49:37.070 --> 00:49:44.399
+Balaji T: 350, 350 plus pages, right? Almost like 392 pages are there. Okay, we have loaded it here.
+
+600
+00:49:44.910 --> 00:49:49.890
+Balaji T: Okay, we have loaded it here, and here you can able to see,
+
+601
+00:49:50.110 --> 00:49:55.670
+Balaji T: Like, total number of chunks, okay, total number of chunks in this document, okay, it is like…
+
+602
+00:49:55.690 --> 00:50:06.090
+Balaji T: having, like, almost, like, 2,137, chunks are there, okay? If I'm, like, saying these chunks, you should be, like, asking me a question.
+
+603
+00:50:06.090 --> 00:50:20.980
+Balaji T: hey, like, this is, like, based on what chunking strategy, like, you are saying, this is, like, 2137, right? Because, like, different techniques will be, like, doing the chunking in, like, different ways, right? So, that is a question. So, here you can able to see
+
+604
+00:50:20.980 --> 00:50:28.029
+Balaji T: The chunking strategy, like, which is, like, semantic, okay? If I'm, like, selecting the semantic, it is, like, almost
+
+605
+00:50:28.030 --> 00:50:30.839
+Balaji T: 2,137 chunks are there, okay?
+
+606
+00:50:30.890 --> 00:50:36.620
+Balaji T: And I'm going to like a fixed stage chunking in the fixed stage chunking you can able to see like it has.
+
+607
+00:50:37.040 --> 00:50:38.029
+Balaji T: It has.
+
+608
+00:50:38.630 --> 00:50:43.489
+Balaji T: 1,590, right? And if I'm going to, like, sentence-based thinking.
+
+609
+00:50:43.860 --> 00:50:47.950
+Balaji T: Yeah, it is loading. Yeah, it's loading.
+
+610
+00:50:50.110 --> 00:51:08.719
+Balaji T: It will take some time. Yeah, it's got loaded, because I, like, loaded, like, everything in the CPU and other things. So, here you can able to see, like, what is the, like, total chunks that is in this, Sundance-based, okay? And if I'm, like, going to the recursive-based, you can able to see, like, it is almost, like, 1,600.
+
+611
+00:51:08.900 --> 00:51:24.640
+Balaji T: And here in this thing you can able to see the overall thing like how this chunks okay in each of this technique is like being distributed okay and here you can able to see my model limit has.
+
+612
+00:51:24.750 --> 00:51:42.930
+Balaji T: like, it can only, like, able to attend 256 tokens, okay? That I'll come back, like, while, like, we are doing the embedding, okay? The model's token limit is also, like, very much important, okay? If it is, like, exceeding means, then we'll be, like, losing the context.
+
+613
+00:51:43.070 --> 00:51:48.969
+Balaji T: Okay, so we'll be also focusing on that. Now I'm coming back here.
+
+614
+00:51:50.110 --> 00:51:52.439
+Balaji T: So, here you can able to see…
+
+615
+00:51:54.910 --> 00:52:03.460
+Balaji T: How, how like it is like being distributed, okay, the chunk index and the token count, okay, there are some, there are some slight deviations, right.
+
+616
+00:52:03.480 --> 00:52:16.080
+Balaji T: in the, recursive base. If I'm, like, going to the fixed size, if I'm going to the fixed size, then how it looks like? It looks like even, right? Because it is, like, fixed size chunking, right?
+
+617
+00:52:17.040 --> 00:52:19.100
+Balaji T: You all can able to understand this, right?
+
+618
+00:52:20.970 --> 00:52:23.020
+Balaji T: Since it is, like, fixed size.
+
+619
+00:52:23.280 --> 00:52:30.220
+Balaji T: Okay, since it is Netflix, all the chunks will be having, like, same amount of the token pump.
+
+620
+00:52:31.720 --> 00:52:32.530
+Balaji T: Okay?
+
+621
+00:52:35.300 --> 00:52:40.479
+Balaji T: So, and also here, one more thing that here we can able to see, everything that is, like.
+
+622
+00:52:41.180 --> 00:52:43.839
+Balaji T: Within the model limit, within the model limit.
+
+623
+00:52:43.980 --> 00:52:47.119
+Balaji T: Okay? If I'm, like, changing it to the…
+
+624
+00:52:47.780 --> 00:52:54.799
+Balaji T: Sentence-based, this is, like, completely, like, based on where the sentence is, like, ending, and also, like, we can able to control
+
+625
+00:52:55.430 --> 00:53:08.700
+Balaji T: like, how much tokens that should be in that, sentence also, okay? If a sentence is, like, got completed, but if you are, like, setting the token count, or, like, token limit as, like, some…
+
+626
+00:53:08.700 --> 00:53:19.529
+Balaji T: 200, okay, 200 tokens means, but the sentence is, like, already completed within 80 tokens means, then it will be, like, proceeding to the next sentence, and it will be, like, chunking based on that.
+
+627
+00:53:20.410 --> 00:53:22.099
+Balaji T: Here you can able to see, right?
+
+628
+00:53:23.950 --> 00:53:26.149
+Balaji T: See, there are some spikes are there.
+
+629
+00:53:26.280 --> 00:53:27.110
+Balaji T: Right?
+
+630
+00:53:30.180 --> 00:53:42.229
+Balaji T: So what will happen is whatever thing that lies within these dotted lines, this blue color line, these things will be considered by the model. Model will be like trying to embed this. Okay, our embedding model.
+
+631
+00:53:42.630 --> 00:53:47.809
+Balaji T: Okay, but here you can able to see like few spikes are there which is like crossing this limit.
+
+632
+00:53:49.840 --> 00:53:57.060
+Balaji T: Okay, that will be, like, creating some issue. In case, if you're, like, asking some question, okay, and
+
+633
+00:53:57.820 --> 00:54:17.049
+Balaji T: the question's answer is something, like, present in the specific chunk means the model may not be, like, able to understand it, because it is, like, out of that context, right? So, out of this context window, so model can't be able to understand this. So, whenever, like, you are asking some question, the answer lies here means we will not be, like, getting the correct answer.
+
+634
+00:54:18.740 --> 00:54:23.789
+Balaji T: Okay, so whatever chunking that we are doing, okay, it should be always.
+
+635
+00:54:24.180 --> 00:54:25.630
+Balaji T: Within this limit.
+
+636
+00:54:27.060 --> 00:54:40.449
+Balaji T: Right? What are the embedding models that we are going to use? Okay, in our upcoming sessions, we'll be also, like, using, like, different embedding models, but here, like, we are using Albany alone, okay? It is also, like, very much easy to load it here and do… do the demonstration.
+
+637
+00:54:41.220 --> 00:54:43.970
+Balaji T: Okay, so what I'll do means…
+
+638
+00:54:55.400 --> 00:55:00.649
+Balaji T: And semantic based, okay, let us see, semantics will be like having lots of spikes.
+
+639
+00:55:06.850 --> 00:55:08.740
+Balaji T: Because it is, like, based on
+
+640
+00:55:11.140 --> 00:55:17.220
+Balaji T: The context, okay? It's, like, based on context. So here you can able to see how it looks like.
+
+641
+00:55:17.350 --> 00:55:26.439
+Balaji T: While, like, you are going with the semantic-based chunking, okay? So you can able to see, like, most of the contents are, like, falling outside this limit.
+
+642
+00:55:28.030 --> 00:55:28.840
+Balaji T: Right?
+
+643
+00:55:35.420 --> 00:55:45.039
+Balaji T: So you can also like able to like run this entire notebook. Okay, what I'll do means I'll also like show you this chunk visualization.
+
+644
+00:55:46.560 --> 00:55:56.820
+Balaji T: But mostly, like, what are all the contents that is, like, present within these chunks, okay, that is what. So, if I'm choosing the… if I'm choosing the fixed-size chunk, okay, if I'm…
+
+645
+00:55:56.820 --> 00:56:06.820
+Balaji T: I'm choosing this fixed size, and here we can, like, be able to look into each and every chunks that is within this fixed size, okay, within this manual that I have shot.
+
+646
+00:56:06.820 --> 00:56:08.590
+Balaji T: If I'm selecting…
+
+647
+00:56:08.590 --> 00:56:09.820
+Malyaj Das: Okay.
+
+648
+00:56:12.390 --> 00:56:13.570
+Balaji T: Anyone wants to speak?
+
+649
+00:56:18.100 --> 00:56:18.830
+Balaji T: Okay.
+
+650
+00:56:19.430 --> 00:56:39.180
+Balaji T: So, here you can able to see this… if I want to, like, look into this chunk number 132, what are all the contents that is present inside? And here you can able to see all the fixed size chunks will be, like, having 200 tokens, because that is how, like, we have defined in our code. Okay, I'll show that. If I'm looking into this chunk number 126, what is that…
+
+651
+00:56:39.180 --> 00:56:42.989
+Balaji T: information that is present inside this. I'm clicking this, then
+
+652
+00:56:43.420 --> 00:56:47.470
+Balaji T: We'd be, like, getting that content here. What are all things that is present inside that?
+
+653
+00:56:48.600 --> 00:56:51.329
+Balaji T: Okay, this is how, like, we can able to, like, inspect it.
+
+654
+00:56:53.460 --> 00:56:55.719
+Balaji T: Okay, for the different techniques.
+
+655
+00:57:01.820 --> 00:57:03.150
+Balaji T: We can choose it.
+
+656
+00:57:03.560 --> 00:57:08.749
+Balaji T: Okay, so now the moment I change it to the recursive, here you can able to see.
+
+657
+00:57:09.620 --> 00:57:17.899
+Balaji T: How the tokens are like varied, okay? The distribution of tokens within this recursive based thinking is something like different, right?
+
+658
+00:57:27.780 --> 00:57:28.570
+Balaji T: Right?
+
+659
+00:57:40.040 --> 00:57:43.660
+Balaji T: Okay, now what I'm going to show you next thing is.
+
+660
+00:57:46.110 --> 00:57:49.410
+Balaji T: The token inspection, okay, the token inspection.
+
+661
+00:57:52.610 --> 00:57:57.200
+Balaji T: Here, I'm setting it as, like, semantic. Okay, here I'm setting it as semantic.
+
+662
+00:58:00.850 --> 00:58:03.409
+Balaji T: And here, I'm just…
+
+663
+00:58:03.880 --> 00:58:17.860
+Balaji T: selecting this, okay? Highlight tokens exceeding the models 256 token limit, okay? What will happen is, if… if I'm not, like, selecting this, I can't, like, able to see what are all things that is, like, being dropped by
+
+664
+00:58:18.660 --> 00:58:30.270
+Balaji T: my embedding model. Okay, so now I'm just, I'm just going to show you a few things which is like exceeding that limit token number 49 or something.
+
+665
+00:58:30.430 --> 00:58:31.679
+Balaji T: I've seen it.
+
+666
+00:58:36.350 --> 00:58:38.169
+Balaji T: Okay, it's not 49.
+
+667
+00:58:43.910 --> 00:58:45.979
+Balaji T: Which one it is?
+
+668
+00:58:58.520 --> 00:58:59.550
+Balaji T: Okay.
+
+669
+00:59:00.310 --> 00:59:02.100
+Balaji T: Sometimes.
+
+670
+00:59:25.180 --> 00:59:30.320
+Balaji T: If, if here, like, if you are selecting something which has, like, exceeded that limit.
+
+671
+00:59:30.730 --> 00:59:33.630
+Balaji T: Okay, here we've been able to see 88.
+
+672
+00:59:39.330 --> 00:59:46.319
+Balaji T: Okay, okay. 88 is like having 291 tokens. If I'm selecting it, here you can able to see
+
+673
+00:59:47.310 --> 00:59:54.569
+Balaji T: Which are all things that is like highlighted in this red color, right? This thing will be like missed by that embedding model.
+
+674
+00:59:55.130 --> 00:59:58.810
+Balaji T: Okay, that means 35 tokens, okay, that passed.
+
+675
+00:59:58.990 --> 01:00:03.040
+Balaji T: 256 this thing are like silently truncated.
+
+676
+01:00:04.180 --> 01:00:08.239
+Balaji T: Okay, like that, few more things is also there in this semantic,
+
+677
+01:00:08.690 --> 01:00:13.270
+Balaji T: Chunking. Okay, if I'm going to… Somewhere I also ignore that.
+
+678
+01:00:13.430 --> 01:00:15.080
+Balaji T: 1:30, I think.
+
+679
+01:00:16.710 --> 01:00:20.749
+Balaji T: Yes. So here you're gonna be able to see this is 632.
+
+680
+01:00:21.620 --> 01:00:34.410
+Balaji T: See, most of the information that is, like, captured by this, like, the chunking, this semantic chunking, are, like, out of this model's context window, right?
+
+681
+01:00:34.790 --> 01:00:36.250
+Balaji T: Embedding models window.
+
+682
+01:00:39.820 --> 01:00:56.919
+Balaji T: you can able to see, like, all the chunks, okay? So, now, like, here we are having this chunk. Within this chunk, like, we'll be having, like, multiple tokens, okay? And based on that, whatever the tokenizer that model is using, we'll be, like, getting this
+
+683
+01:00:58.830 --> 01:01:00.540
+Balaji T: Vocabulary token ID.
+
+684
+01:01:00.670 --> 01:01:03.369
+Balaji T: We'll be getting this vocabulary token ID.
+
+685
+01:01:09.660 --> 01:01:19.909
+Balaji T: If you are seeing this, if you're seeing this, wherever within this document is that is up here, okay, it will be like having the token ID as 2003.
+
+686
+01:01:20.760 --> 01:01:27.950
+Balaji T: Wherever. 2 means 2 dozen. This is, like, something based on the model that is, like, already, like, pre-trained, okay?
+
+687
+01:01:28.550 --> 01:01:34.759
+Balaji T: with… wherever that… with this that is available, okay, it will be, like, having the same token ID.
+
+688
+01:01:35.710 --> 01:01:38.989
+Balaji T: But here, you can able to see the position is, like, varied, right?
+
+689
+01:01:40.010 --> 01:01:41.760
+Balaji T: Position is varied, right?
+
+690
+01:01:47.590 --> 01:01:48.350
+Balaji T: Right?
+
+691
+01:01:48.500 --> 01:01:53.739
+Balaji T: Seems like here we are having, like, 631 tokens, I think, in this.
+
+692
+01:01:54.250 --> 01:01:58.070
+Balaji T: Okay, yeah, 632 tokens, and it is, like, starting from zero.
+
+693
+01:01:58.340 --> 01:02:00.050
+Balaji T: Okay, so.
+
+694
+01:02:00.760 --> 01:02:19.769
+Balaji T: that is how, like, we'll be, like, interpreting this entire thing, okay? And how the things are, like, being tokenized, and how the, like, chunks that we can able to, like, visualize on from the chunk, how we can, like, look into the tokens, okay? And which are all the tokens that is, like, being missed by the embedding models?
+
+695
+01:02:20.090 --> 01:02:20.870
+Balaji T: Okay.
+
+696
+01:02:21.080 --> 01:02:25.320
+Balaji T: What I'll do means, I'll take you to this Notebook.
+
+697
+01:02:26.060 --> 01:02:38.819
+Balaji T: Okay, just give me a quick confirmation that, you all, like, opened it, right? Why is the model limit only 256? Isn't it, like, very less? Yeah, no, no, see, 256 is something, like, for this demo, like, we are using.
+
+698
+01:02:39.180 --> 01:02:42.930
+Balaji T: Okay, 256 is something like… we are using it for this demo.
+
+699
+01:02:43.030 --> 01:02:55.650
+Balaji T: So there are like, like different models are there. Okay. So it will be like having like very, huge amount of, like token limit there.
+
+700
+01:02:58.090 --> 01:02:59.060
+Balaji T: Okay.
+
+701
+01:03:02.060 --> 01:03:07.070
+Balaji T: So, we'll be, like, looking into this…
+
+702
+01:03:07.590 --> 01:03:14.849
+Balaji T: code file now, okay? Once, like, if you're executing this entire code file, like, you'll be getting this, visualizer there, okay?
+
+703
+01:03:17.120 --> 01:03:19.240
+Balaji T: So anyone has any questions in this?
+
+704
+01:03:38.970 --> 01:03:44.159
+Balaji T: On what basis position varies which position you are asking for this one.
+
+705
+01:03:47.800 --> 01:03:49.669
+Balaji T: You were speaking about this question?
+
+706
+01:03:53.060 --> 01:04:00.830
+Balaji T: See, this is in this document, okay? So, let me say, like, yeah, I'll come one by one.
+
+707
+01:04:01.020 --> 01:04:08.930
+Balaji T: Okay, so here you can able to see this position unless the context I'm going here, you can able to see this is already starting.
+
+708
+01:04:09.800 --> 01:04:21.200
+Balaji T: Okay, if you are seeing, if you are seeing this 130th chunk, okay, in the semantic chunking, okay, this is how, like, it is being started.
+
+709
+01:04:21.880 --> 01:04:39.809
+Balaji T: Okay? Unless the context… so this is going to be the position 1, 2, 3, 4. Okay, like that, it will be happening. And here, you can able to see D. Okay? It is in the second position. 3, 4, 5, 6, 7, 8, 9. Okay? And here also, you can able to see D. What will happen is…
+
+710
+01:04:40.040 --> 01:04:58.939
+Balaji T: based on the learned weights, okay, like, the parameters, okay, and it will be, like, having a weight, okay? So, based on that weight, this, this embedding model will be, like, giving some, like, ID to this token, okay? Here also, you can able to see D, here also, you can able to see D.
+
+711
+01:04:59.080 --> 01:05:02.169
+Balaji T: But the position varies, ok, but the question varies.
+
+712
+01:05:02.290 --> 01:05:03.640
+Balaji T: D is in D.
+
+713
+01:05:04.370 --> 01:05:18.560
+Balaji T: index, okay? This is index, like, 1, okay? And then here, again, the D is coming. If you're looking into it, the vocabulary token ID, it is, like, 1996. Again, where the D is coming, it will be, like, again, 1, like, 1996.
+
+714
+01:05:18.840 --> 01:05:19.770
+Balaji T: Okay.
+
+715
+01:05:24.920 --> 01:05:25.740
+Balaji T: Okay.
+
+716
+01:05:32.250 --> 01:05:42.240
+Balaji T: So the model limit, see, like here we are using all many LM, okay, all many LM model. So I'll also, what I'll do.
+
+717
+01:05:44.540 --> 01:05:46.190
+Balaji T: I'm coming here.
+
+718
+01:05:47.530 --> 01:05:49.250
+Balaji T: I'm just opening it here.
+
+719
+01:05:49.920 --> 01:05:57.869
+Balaji T: See, there are, like, many models, okay? Anupam Bansal, like, posted something in the chat. So here, like, we are using…
+
+720
+01:05:58.360 --> 01:06:01.360
+Balaji T: All many of them, okay, all many.
+
+721
+01:06:02.750 --> 01:06:03.670
+Balaji T: Yallam.
+
+722
+01:06:05.060 --> 01:06:12.890
+Balaji T: It has like 6 layers, it has 6 layers and like it's maximum.
+
+723
+01:06:15.670 --> 01:06:17.250
+Balaji T: Input tokens.
+
+724
+01:06:18.590 --> 01:06:19.640
+Balaji T: Or.
+
+725
+01:06:20.350 --> 01:06:21.810
+Balaji T: 256.
+
+726
+01:06:22.260 --> 01:06:23.969
+Balaji T: Okay, and.
+
+727
+01:06:26.050 --> 01:06:29.200
+Balaji T: I'll put the… And.
+
+728
+01:06:31.550 --> 01:06:33.210
+Balaji T: 384.
+
+729
+01:06:34.970 --> 01:06:42.740
+Balaji T: Dimension, so we'll be like looking into this dimension later on, okay, how it is being like represented, okay, each of this,
+
+730
+01:06:42.850 --> 01:06:45.570
+Balaji T: Tokens, how it is, like, being represented.
+
+731
+01:06:45.740 --> 01:07:03.659
+Balaji T: Okay, so if you're planning to use semantic chunking, it's better to use a model which has… yes, yes, you are correct, okay? Now here, like, I've shown you, like, one model that here I'm using it, okay? But you can also, like, look into, like, other models that is, like, available in the market. For example.
+
+732
+01:07:03.660 --> 01:07:08.350
+Balaji T: That is, like in our deck, we have seen BGE, right? It is from Boy.
+
+733
+01:07:08.430 --> 01:07:12.170
+Balaji T: It is from Buy. I'll search for it.
+
+734
+01:07:12.640 --> 01:07:20.380
+Balaji T: Okay, Y B G V Small.
+
+735
+01:07:22.220 --> 01:07:26.830
+Balaji T: inverting… model, okay?
+
+736
+01:07:29.860 --> 01:07:31.820
+Balaji T: So, here you can able to see.
+
+737
+01:07:33.130 --> 01:07:46.350
+Balaji T: The model name YBG is small, okay, and its parameter is like given, and the sequence length, maximum sequence length is something 500 tokens. It is like 500 tokens, right?
+
+738
+01:07:46.570 --> 01:07:56.299
+Balaji T: But, this thing, like, what here we are, seeing is, like, in this notebook, it is, like, 256 tokens. I can also, like, make a note of it. It will be, like, useful for you.
+
+739
+01:07:58.680 --> 01:07:59.990
+Balaji T: Bye.
+
+740
+01:08:02.020 --> 01:08:04.050
+Balaji T: V G E, okay?
+
+741
+01:08:05.060 --> 01:08:06.030
+Balaji T: Small.
+
+742
+01:08:11.460 --> 01:08:12.950
+Balaji T: Maximum.
+
+743
+01:08:15.740 --> 01:08:16.859
+Balaji T: input…
+
+744
+01:08:19.979 --> 01:08:21.439
+Balaji T: Open source.
+
+745
+01:08:23.069 --> 01:08:24.320
+Balaji T: I want to.
+
+746
+01:08:26.870 --> 01:08:32.040
+Balaji T: Okay, and the thing that you want to understand here is the small model.
+
+747
+01:08:32.140 --> 01:08:35.329
+Balaji T: Will have dimension, okay.
+
+748
+01:08:35.540 --> 01:08:37.089
+Balaji T: We have dimension of.
+
+749
+01:08:37.740 --> 01:08:39.600
+Balaji T: 384.
+
+750
+01:08:42.649 --> 01:08:43.930
+Balaji T: Okay, 384.
+
+751
+01:08:45.550 --> 01:08:46.370
+Balaji T: If.
+
+752
+01:08:46.580 --> 01:08:53.529
+Balaji T: The same, okay, the same model that here what I'm using, but this is like small, okay, this is small.
+
+753
+01:08:54.310 --> 01:08:59.349
+Balaji T: If I'm looking into the base, okay, if I'm looking into the base model.
+
+754
+01:08:59.620 --> 01:09:01.219
+Balaji T: The only thing is.
+
+755
+01:09:01.670 --> 01:09:15.070
+Balaji T: Only thing is, the parameters, number of parameters will get changed, okay? Here, like, we are having the base model, right? If I'm, like, having it as… sorry, it is, like, small model. If I'm changing it to the base.
+
+756
+01:09:19.510 --> 01:09:20.470
+Balaji T: Okay.
+
+757
+01:09:21.939 --> 01:09:25.470
+Balaji T: You can able to see the model size and.
+
+758
+01:09:26.490 --> 01:09:33.870
+Balaji T: You can able to see the output dimension. It is like sound 60, sound 60, okay, parameters.
+
+759
+01:09:34.090 --> 01:09:35.110
+Balaji T: Let us see.
+
+760
+01:09:37.770 --> 01:09:40.329
+Balaji T: It has like 1.9 million parameters.
+
+761
+01:09:40.859 --> 01:09:41.939
+Balaji T: What is this?
+
+762
+01:09:43.840 --> 01:09:53.420
+Balaji T: It has only 38.4 million parameter, okay, BG is small, BG small has 38.4 million parameter, if I'm going to the base, it has
+
+763
+01:09:53.500 --> 01:10:06.350
+Balaji T: 109 million parameter, and the output dimension is 768, right? But still, but still, the maximum sequence, the input length it can, like, able to handle is only the 512 tokens.
+
+764
+01:10:08.090 --> 01:10:10.169
+Balaji T: Right? You can able to understand, right?
+
+765
+01:10:11.790 --> 01:10:17.970
+Balaji T: See if the dimensions are increasing means it can't like able to.
+
+766
+01:10:18.190 --> 01:10:20.899
+Balaji T: Understand a thing in a like different way.
+
+767
+01:10:22.180 --> 01:10:23.110
+Balaji T: Okay.
+
+768
+01:10:23.590 --> 01:10:28.840
+Balaji T: Now, if I'm, like, moving on to the… from the base model to large.
+
+769
+01:10:33.560 --> 01:10:34.450
+Balaji T: Okay.
+
+770
+01:10:37.550 --> 01:10:41.379
+Balaji T: You can able to see like it has 335,000,000 parameters.
+
+771
+01:10:41.580 --> 01:10:50.450
+Balaji T: And the embedding dimension is 1024, but still the maximum sequence length it can able to handle is 500 tokens only.
+
+772
+01:10:54.450 --> 01:10:57.050
+Balaji T: Anupam Bansal you can able to understand this right.
+
+773
+01:11:00.510 --> 01:11:05.570
+Balaji T: Okay? What I'll do means, I will also, like, make a… Oh, wow.
+
+774
+01:11:07.080 --> 01:11:15.410
+Balaji T: One of it here, base, it has, like, and, it's, like, having 768 dimensions.
+
+775
+01:11:16.110 --> 01:11:16.850
+Balaji T: Okay.
+
+776
+01:11:18.050 --> 01:11:21.470
+Balaji T: So like this there are like many models out there okay there are like.
+
+777
+01:11:21.650 --> 01:11:31.160
+Balaji T: Many variants is also there. Here, like, we are looking into this BG, right? BG itself, like, you can able to see, like, small, base, and large.
+
+778
+01:11:31.350 --> 01:11:34.580
+Balaji T: Only thing is, number of parameter will be, like, changing.
+
+779
+01:11:34.680 --> 01:11:40.249
+Balaji T: And the sequence length is something like same and the dimension is.
+
+780
+01:11:40.890 --> 01:11:42.999
+Balaji T: Very, it is like increasing.
+
+781
+01:11:47.340 --> 01:11:57.969
+Balaji T: And there is like one more thing. Okay. BGE M3. Is it possible to limit the max token size in the semantic? Yeah, that you can able to do it. Okay. That you can able to do it.
+
+782
+01:12:02.010 --> 01:12:03.560
+Balaji T: That you can able to do it.
+
+783
+01:12:04.870 --> 01:12:22.920
+Balaji T: Okay? And if you want to, like, focus on, like, maximum input tokens that the models can be able to handle, like, which should be, like, very huge means, then in such scenarios, there are, like, few things, like, which has, like, the token limit of, like, some 8000 tokens, okay?
+
+784
+01:12:23.270 --> 01:12:25.779
+Balaji T: B G E Yang 3.
+
+785
+01:12:26.550 --> 01:12:28.590
+Balaji T: Okay, BGM3 embedding model.
+
+786
+01:12:28.840 --> 01:12:30.459
+Balaji T: You can able to see.
+
+787
+01:12:31.800 --> 01:12:33.090
+Balaji T: Support length.
+
+788
+01:12:33.350 --> 01:12:39.870
+Balaji T: See, the context length is… It supports up to eight eight thousand one ninety-two tokens.
+
+789
+01:12:41.970 --> 01:12:42.790
+Balaji T: Right?
+
+790
+01:12:45.870 --> 01:12:47.660
+Balaji T: I'll also, like, make a note of it.
+
+791
+01:12:51.870 --> 01:13:00.880
+Balaji T: So there are like models like that. But the thing is how like we are going to load it. Okay. How much compute that is like required. So based on that only.
+
+792
+01:13:02.000 --> 01:13:19.489
+Balaji T: We want to take a call if a, like, small model can able to, like, handle a few things, like, which is required for our scenario, then what is the, like, purpose of, like, having, like, a very big model, but here we, like, here, like, we are speaking about, the, context length, ok so, in that aspect.
+
+793
+01:13:19.490 --> 01:13:22.670
+Balaji T: In that aspect, we are just introducing you.
+
+794
+01:13:22.670 --> 01:13:28.480
+Balaji T: These things, okay? Like, we are, like, showing you, like, the…
+
+795
+01:13:29.240 --> 01:13:37.509
+Balaji T: Context length, okay, from the very minimal to, like, up to, like, how much we can have. Still, there are, like, few models.
+
+796
+01:13:38.700 --> 01:13:44.349
+Balaji T: But for loading this model itself, okay, but for loading this model itself, we need like
+
+797
+01:13:46.830 --> 01:13:49.590
+Balaji T: Good infrastructure to handle those things.
+
+798
+01:13:50.540 --> 01:13:53.950
+Balaji T: But still, it will be like having 1024 dimensions only.
+
+799
+01:13:59.770 --> 01:14:00.680
+Balaji T: Okay.
+
+800
+01:14:07.960 --> 01:14:11.190
+Balaji T: Yeah, now we can proceed, okay, now we can proceed.
+
+801
+01:14:15.440 --> 01:14:34.000
+Balaji T: So, in this notebook, we are, like, only looking into this, okay? Because, we are, handling, like, everything in the GPU and other things in, like, in our upcoming sessions, we want to, like, plan for it, right? So, like, we should be, like, always work within the resource that we are having.
+
+802
+01:14:34.030 --> 01:14:41.200
+Balaji T: Right? So, so everyone should be in the same, the same space.
+
+803
+01:14:46.100 --> 01:14:48.940
+Balaji T: We are just starting with this harmony alone, okay?
+
+804
+01:14:49.200 --> 01:14:50.749
+Balaji T: Oh, it's not disconnected.
+
+805
+01:14:51.180 --> 01:14:51.890
+Balaji T: Okay.
+
+806
+01:15:01.100 --> 01:15:05.259
+Balaji T: Okay, now… now I request you everyone to, like, open your Colab notebook.
+
+807
+01:15:13.270 --> 01:15:23.829
+Balaji T: and download the document which I shared it with you all, okay? This is the link which is, like, I already shared. If required, like, you can also, like, use other documents, okay?
+
+808
+01:15:24.320 --> 01:15:30.199
+Balaji T: But this document is like, okay, it's like fine. Like we also like tested it.
+
+809
+01:15:30.300 --> 01:15:37.819
+Balaji T: And, it took, like, like, less than 1 minute to load, okay? And it lasts, like,
+
+810
+01:15:38.250 --> 01:15:39.820
+Balaji T: 392 pages.
+
+811
+01:15:46.580 --> 01:15:48.910
+Balaji T: So, I'm coming back to this.
+
+812
+01:15:50.960 --> 01:15:54.520
+Balaji T: Can you please reshare and join? Okay.
+
+813
+01:15:54.630 --> 01:15:57.390
+Balaji T: No worries, I'll share it in the chat.
+
+814
+01:16:00.290 --> 01:16:01.510
+Balaji T: So.
+
+815
+01:16:02.060 --> 01:16:05.120
+Balaji T: Sandeep Patel, this is the document we are using.
+
+816
+01:16:05.430 --> 01:16:14.919
+Balaji T: Okay, procurement manual 2024. You can just download it. And the notebook that we are using is, that link also I'll share it.
+
+817
+01:16:19.680 --> 01:16:24.399
+Balaji T: So far, like, we are discussing the UI, like, what are all things that we are going to focus here.
+
+818
+01:16:24.620 --> 01:16:30.390
+Balaji T: Okay? We'll be, like, getting the DOA. Okay? I request you all to, like, open this collab notebook.
+
+819
+01:16:34.140 --> 01:16:38.899
+Balaji T: If you're, like, refreshing it, you'll be, like, getting this. Okay, what are the things that I updated here?
+
+820
+01:16:40.880 --> 01:16:41.800
+Balaji T: Okay.
+
+821
+01:16:46.100 --> 01:16:56.250
+Balaji T: So first thing is here, like we are installing all the like essential Python libraries that is required to do this chunking.
+
+822
+01:16:56.520 --> 01:17:09.329
+Balaji T: Okay? So, for example, like, this library will be, like, supporting in, like, many aspects, because here, like, we are loading a PDF, right? We want to, like, process our PDF on the
+
+823
+01:17:09.330 --> 01:17:24.310
+Balaji T: Text analysis need to happen, and the data handling need to happen, okay, and also like we are planning to do the user interface. Okay, we are using the Steamlit, okay. We are using the Steamlit for user interface, and Pandas is for.
+
+824
+01:17:24.390 --> 01:17:32.299
+Balaji T: Data manipulation, NumPy is for, like, doing some scientific computing, okay? And Matplotlib is for, Matplotlib is for
+
+825
+01:17:32.580 --> 01:17:35.490
+Balaji T: Like visualizing the things.
+
+826
+01:17:36.660 --> 01:17:37.430
+Balaji T: Okay.
+
+827
+01:17:38.990 --> 01:17:42.210
+Balaji T: PyMu PDF. This will be like processing our PDF.
+
+828
+01:17:42.600 --> 01:17:56.349
+Balaji T: Sentence transformer is like required for the model I told you, right, the embedding model that we are going to use, Alvinilam, so we'll be getting that model from this library. Scikit-learn, I will tell where like we are using it here.
+
+829
+01:17:57.760 --> 01:18:06.930
+Balaji T: But here, like, we are not going to, like, load any of, the classical machine learning algorithms, but we'll be, like, using it, like, wherever required, okay?
+
+830
+01:18:07.280 --> 01:18:10.569
+Balaji T: So, I request you all to, like, execute this.
+
+831
+01:18:16.590 --> 01:18:18.580
+Balaji T: I request you all to execute this.
+
+832
+01:18:21.030 --> 01:18:24.329
+Balaji T: Okay, I already, like, executed, and I'm having this, okay?
+
+833
+01:18:24.550 --> 01:18:25.880
+Balaji T: My UI.
+
+834
+01:18:27.020 --> 01:18:28.659
+Balaji T: So, this is my UI.
+
+835
+01:18:29.240 --> 01:18:36.949
+Balaji T: But my outputs is also, like, displayed here. If, like, anyone is, like, trying with me, just run it, okay? It will take a few seconds.
+
+836
+01:18:37.220 --> 01:18:40.220
+Balaji T: And after that, I'm moving on to the next cell.
+
+837
+01:18:41.200 --> 01:18:45.170
+Balaji T: So here you can able to see like lots of import statements that I'm doing.
+
+838
+01:18:56.800 --> 01:18:58.450
+Balaji T: Okay.
+
+839
+01:19:01.090 --> 01:19:11.539
+Balaji T: So, here in this step, okay, here in this step, what we are going to do is, we are, like, trying to establish our folders, okay, our folder structure for this entire demo.
+
+840
+01:19:12.960 --> 01:19:17.039
+Balaji T: Okay? So, here, like, we are organizing this workspace.
+
+841
+01:19:17.040 --> 01:19:41.570
+Balaji T: Into like different, like, locations. For example, let's say like separate locations for crossing the input document, okay, or else like loading the input document. The input document will be like, placed in one location, okay, and the extracted content will be in another location, and the text that is like being chunked from that extracted content, right, it is like stored in.
+
+842
+01:19:41.570 --> 01:19:42.810
+Balaji T: Some other space.
+
+843
+01:19:44.680 --> 01:19:48.850
+Balaji T: This is just for, like, making our entire workflow very easier.
+
+844
+01:19:49.040 --> 01:19:51.179
+Balaji T: So that is what here we are doing.
+
+845
+01:19:53.400 --> 01:19:55.019
+Balaji T: Here you can able to see, right?
+
+846
+01:19:57.240 --> 01:19:58.320
+Balaji T: So.
+
+847
+01:19:58.520 --> 01:20:04.250
+Balaji T: In this thing, like, we are having, like, we'll be having okay, it's not disconnected.
+
+848
+01:20:06.210 --> 01:20:06.920
+Balaji T: Yeah.
+
+849
+01:20:08.460 --> 01:20:10.039
+Balaji T: Here, we're able to see
+
+850
+01:20:10.790 --> 01:20:24.969
+Balaji T: In the content, I'm having this RAG project that is, like, being created here, okay? RAG project, that's what, in this line number 7. If I'm, like, expanding it, you can able to see one is the extraction part.
+
+851
+01:20:25.110 --> 01:20:27.210
+Balaji T: Okay, one is the extraction part.
+
+852
+01:20:29.130 --> 01:20:32.439
+Balaji T: Within that extraction, I'm having like input and output.
+
+853
+01:20:34.420 --> 01:20:38.579
+Balaji T: Okay, this is my input, the input PDF that I have loaded.
+
+854
+01:20:45.540 --> 01:20:49.069
+Balaji T: And you can able to see the outputs, what are all things that is available.
+
+855
+01:20:49.600 --> 01:20:53.389
+Balaji T: One is like having markdown file and the JSON file.
+
+856
+01:20:53.680 --> 01:21:01.320
+Balaji T: Right? Metadata and the regions. What are all the regions that is, like, present inside? If required, you can also, like, download it, and you can also, like, explore it.
+
+857
+01:21:01.590 --> 01:21:07.429
+Balaji T: Okay, another thing is the chunks, the what are all chunks that we are going to,
+
+858
+01:21:07.590 --> 01:21:13.810
+Balaji T: Load, okay, that chunking that we are going to do, right, everything will be like stored here, outputs, here you can able to see.
+
+859
+01:21:14.690 --> 01:21:15.960
+Balaji T: Final goods.
+
+860
+01:21:16.810 --> 01:21:25.660
+Balaji T: We are going to be able to see the fixed size chunk, hierarchical chunk, recursive semantic sentence. From this only, we are extracting this information.
+
+861
+01:21:26.240 --> 01:21:27.790
+Balaji T: I'll try to open it.
+
+862
+01:21:30.330 --> 01:21:32.899
+Balaji T: Yes, so here you can able to see my JSON.
+
+863
+01:21:33.720 --> 01:21:35.280
+Balaji T: So it looks like this.
+
+864
+01:21:35.610 --> 01:21:42.170
+Balaji T: After, like, you are processing the entire document, after you are doing the fixed-size syncing, it will be looks like this.
+
+865
+01:21:42.600 --> 01:21:43.540
+Balaji T: Okay.
+
+866
+01:21:43.920 --> 01:21:45.489
+Balaji T: It will be looks like this.
+
+867
+01:21:46.950 --> 01:21:52.679
+Balaji T: And from this only, like, we are extracting the information, and we are bringing into this UI.
+
+868
+01:21:53.660 --> 01:21:54.650
+Balaji T: Got it.
+
+869
+01:22:04.850 --> 01:22:14.710
+Balaji T: So I'll give like very high level view of what this code is actually doing here. Okay. So this import statement import voice, what it is doing means.
+
+870
+01:22:14.810 --> 01:22:18.179
+Balaji T: It will be, like, interacting with our operating system.
+
+871
+01:22:18.590 --> 01:22:28.200
+Balaji T: Okay, so to check, like, whether the directory is, like, there or not, okay, so to do this kind of operations, like, we are importing OS,
+
+872
+01:22:28.200 --> 01:22:39.430
+Balaji T: And JSON is far, as I've shown, like, here, like, we are reading the JSON, right? Like, here you can able to see the JSON files are there, right? To handle those things, like, we need… we need to import this JSON.
+
+873
+01:22:39.490 --> 01:22:44.200
+Balaji T: Okay, and NumPy, as I mentioned, it is for some numerical computing, okay.
+
+874
+01:22:44.490 --> 01:22:57.260
+Balaji T: So, maybe, like, whatever the, like, other libraries that is, like, using VINs, sometimes that library requires this, import statement, may not be, like, we'll not be directly using it in our code.
+
+875
+01:23:01.060 --> 01:23:05.460
+Balaji T: Okay, and here, can you be able to see one more thing that we are using? Path link.
+
+876
+01:23:06.010 --> 01:23:18.809
+Balaji T: Okay, it provides… this will be, like, providing an object-oriented way, okay? Object-oriented way, like, for managing our files and directory paths, okay? So that is why we are using this path link.
+
+877
+01:23:21.960 --> 01:23:34.449
+Balaji T: Once, like, you are executing it, you will be getting this, ok, the structure, but it will be, like, empty, ok, it will be, like, empty for you, because I already, like, ran this, so I'm having this information inside.
+
+878
+01:23:35.130 --> 01:23:38.970
+Balaji T: Now if I'm moving on to the next cell, okay.
+
+879
+01:23:45.980 --> 01:23:51.240
+Balaji T: Now, if we are, like, moving on to the next cell, if you are running this, if you are running this.
+
+880
+01:23:52.020 --> 01:23:53.960
+Balaji T: I'm running it for you one more time.
+
+881
+01:23:54.520 --> 01:23:58.010
+Balaji T: If you're running this, it will ask for you to, like, choose the file.
+
+882
+01:23:58.660 --> 01:24:01.270
+Balaji T: Okay, it will ask for you to choose the file.
+
+883
+01:24:01.710 --> 01:24:03.160
+Balaji T: During that time.
+
+884
+01:24:10.800 --> 01:24:11.600
+Balaji T: Okay.
+
+885
+01:24:15.170 --> 01:24:17.390
+Balaji T: During that time, you want to just select it.
+
+886
+01:24:18.090 --> 01:24:20.410
+Balaji T: Okay, you want to just select it.
+
+887
+01:24:20.580 --> 01:24:26.960
+Balaji T: And here you can… you can able to see, like, the progress that is happening.
+
+888
+01:24:28.880 --> 01:24:30.830
+Balaji T: Right? It's now executing.
+
+889
+01:24:32.090 --> 01:24:33.480
+Balaji T: You've been able to see…
+
+890
+01:24:35.110 --> 01:24:40.949
+Balaji T: It will take a few seconds, mostly, like, it will take, like, like, one or two minutes, that's all, for loading.
+
+891
+01:24:43.630 --> 01:24:46.520
+Balaji T: That means here we are loading our PDF document.
+
+892
+01:24:47.150 --> 01:24:57.389
+Balaji T: Okay, that will be, like, processed by this PyMu PDF, okay? And, like, we'll be getting that contents, like, what are all things that is present inside this PDF.
+
+893
+01:25:01.720 --> 01:25:10.669
+Balaji T: And also here in this code, the logic how it is being written is, it will be like checking how many PDF that is like being loaded.
+
+894
+01:25:11.970 --> 01:25:12.680
+Balaji T: But.
+
+895
+01:25:12.810 --> 01:25:27.760
+Balaji T: Here, like, we are loading it, like, one PDF, okay? And, that's what this, goods manual, okay? Goods manual procurement. And it has, like, the size is, like, approximately it is, like, 5.27 MB.
+
+896
+01:25:28.330 --> 01:25:31.410
+Balaji T: And here the system is also like confirming that.
+
+897
+01:25:32.290 --> 01:25:49.019
+Balaji T: The system is also, like… see, here you can able to see, document queue ready, two PDFs are there, because I already, like, uploaded one, now I'm getting, like, one more thing, because, like, for you, like, I did one more time, right? So, like, here you can able to see, like, I'm having two PDFs. Like this, you can, like, keep on add.
+
+898
+01:25:51.600 --> 01:25:53.990
+Balaji T: Okay, you can like keep on adding.
+
+899
+01:25:56.950 --> 01:26:01.780
+Balaji T: So… so far, like, here, we have now uploaded our document in this code cell.
+
+900
+01:26:02.030 --> 01:26:07.490
+Balaji T: Okay, now in the next step, like, we'll be, like, extracting its content.
+
+901
+01:26:10.590 --> 01:26:12.600
+Balaji T: We'll be extracting its content.
+
+902
+01:26:14.740 --> 01:26:16.730
+Balaji T: If you are looking into here.
+
+903
+01:26:18.430 --> 01:26:20.339
+Balaji T: How this upload is happening?
+
+904
+01:26:20.630 --> 01:26:27.169
+Balaji T: We are writing this, you can able to see this line number 3 from Google dot collab import files.
+
+905
+01:26:27.720 --> 01:26:33.699
+Balaji T: What it will be doing means it will be like providing Google collabs file upload functionality.
+
+906
+01:26:39.220 --> 01:26:44.599
+Balaji T: Okay, so that is where, like, we are getting this. Choosing files, and we are just uploading it.
+
+907
+01:26:48.540 --> 01:26:49.500
+Balaji T: Got it?
+
+908
+01:26:51.740 --> 01:26:55.120
+Balaji T: So everyone uploaded our files, like whom I was trying with me.
+
+909
+01:27:00.790 --> 01:27:01.780
+Balaji T: Anyone?
+
+910
+01:27:04.920 --> 01:27:13.019
+Balaji T: Okay, I believe, like, it took, like, less than 2 minutes, right? Based on, like, your internet connectivity speed and all things. Great, great.
+
+911
+01:27:17.710 --> 01:27:18.640
+Balaji T: Thank you.
+
+912
+01:27:25.430 --> 01:27:27.580
+Balaji T: Now we can move on to our next cell.
+
+913
+01:27:31.290 --> 01:27:35.959
+Balaji T: So, here, as I mentioned, like, we'll be extracting the content from our uploaded PDF.
+
+914
+01:27:37.090 --> 01:27:43.789
+Balaji T: And also here, we are converting the extracted content into a structured format.
+
+915
+01:27:44.240 --> 01:27:51.480
+Balaji T: That our AI system can able to process, that means, the, like, whatever the RAG pipeline that we are going to build.
+
+916
+01:27:52.810 --> 01:27:57.229
+Balaji T: Okay, here we are, like, not only, like, extracting that content, but also, like, we are
+
+917
+01:27:57.560 --> 01:27:59.489
+Balaji T: Structuring it in a format.
+
+918
+01:28:02.070 --> 01:28:02.970
+Balaji T: Okay.
+
+919
+01:28:04.240 --> 01:28:12.249
+Balaji T: So what here this code is actually doing is it is like identifying my document's main text. Okay.
+
+920
+01:28:12.370 --> 01:28:23.190
+Balaji T: My document's main text, and then like it will be like detecting my heads, okay, detecting my headings, detecting my headings based on the font size.
+
+921
+01:28:27.050 --> 01:28:29.250
+Balaji T: Okay? Based on the font size.
+
+922
+01:28:29.720 --> 01:28:32.360
+Balaji T: And bold formatting.
+
+923
+01:28:32.580 --> 01:28:35.570
+Balaji T: And also based on the capital letters.
+
+924
+01:28:36.880 --> 01:28:48.429
+Balaji T: So, here, like, while, like, we are, processing this document, we are, like, while we are extracting the contents from it, we'll be, like, removing the page numbers in this document.
+
+925
+01:28:48.820 --> 01:28:53.290
+Balaji T: Here, like, we can able to see the page numbers, right, in the document.
+
+926
+01:28:55.940 --> 01:28:58.990
+Balaji T: Yeah, you can able to see the page numbers, right?
+
+927
+01:29:02.250 --> 01:29:06.940
+Balaji T: This and all, like, we'll be removing it, because that is, like, creating some noises.
+
+928
+01:29:09.550 --> 01:29:15.780
+Balaji T: But we need that information. When, like, we are doing certain,
+
+929
+01:29:16.110 --> 01:29:31.160
+Balaji T: let's say, like, if you want, like, debug something, then we need that, page number to see, like, whether that… how the content looks like. Okay, there are a few more things are there, like, while debugging… while we are, like, doing the debugging, at the time, like, we required that.
+
+930
+01:29:32.600 --> 01:29:37.260
+Balaji T: Okay, like we have shown here the JSON files, right?
+
+931
+01:29:38.300 --> 01:29:46.509
+Balaji T: Okay, after this information is, like, being extracted, we'll be organizing this extracted content, okay?
+
+932
+01:29:46.630 --> 01:29:50.220
+Balaji T: Like, let's say, like, it can be, like, individual sections.
+
+933
+01:29:51.180 --> 01:29:59.199
+Balaji T: Okay, we'll be like having it in like individual sections, and we are saving this, we are saving this in three different outputs.
+
+934
+01:30:01.480 --> 01:30:03.499
+Balaji T: That is what here it is happening.
+
+935
+01:30:11.640 --> 01:30:19.809
+Balaji T: Okay, what are the three different outputs that here we are doing? One is markdown file that will be containing the extracted text.
+
+936
+01:30:20.500 --> 01:30:23.020
+Balaji T: If you are like opening this Markdown file.
+
+937
+01:30:23.450 --> 01:30:35.389
+Balaji T: Not chunking, not in chunking, okay? It is in the output. This is the document that we have loaded, and this is the output from the document, what it is being, like, extracted based on this logic.
+
+938
+01:30:35.920 --> 01:30:37.679
+Balaji T: This is my markdown file.
+
+939
+01:30:43.700 --> 01:30:49.710
+Balaji T: This is the content that is present inside my PDF. This is a markdown. MD stands for markdown.
+
+940
+01:30:50.130 --> 01:30:51.479
+Balaji T: You can able to see.
+
+941
+01:30:53.430 --> 01:30:54.290
+Balaji T: Right?
+
+942
+01:30:56.960 --> 01:31:02.010
+Balaji T: Now my PDF contents is being like extracted as markdown.
+
+943
+01:31:05.470 --> 01:31:06.370
+Balaji T: Okay.
+
+944
+01:31:09.320 --> 01:31:12.199
+Balaji T: And then, like, we'll be having a JSON file.
+
+945
+01:31:12.410 --> 01:31:16.270
+Balaji T: It will be like describing my document sections.
+
+946
+01:31:18.000 --> 01:31:23.880
+Balaji T: And then other JSON file will be like containing document level metadata. I'll show you that.
+
+947
+01:31:34.180 --> 01:31:36.169
+Balaji T: You can able to see the region ID.
+
+948
+01:31:36.330 --> 01:31:37.759
+Balaji T: Page number 3.
+
+949
+01:31:38.370 --> 01:31:40.630
+Balaji T: Region ID, page number 3.
+
+950
+01:31:42.650 --> 01:31:49.990
+Balaji T: Whatever the thing that… the information that it has extracted, it will be, like, giving the page number along with the region ID.
+
+951
+01:31:51.920 --> 01:31:58.429
+Balaji T: And what text that is also, like, present inside that, that also, like, will be stored in this, in this JSON file.
+
+952
+01:32:01.300 --> 01:32:02.899
+Balaji T: Can able to see this right?
+
+953
+01:32:14.440 --> 01:32:20.330
+Balaji T: So, can I please see the page number and the region ID there? And I'm going to this metadata.
+
+954
+01:32:28.410 --> 01:32:30.929
+Balaji T: So here you can able to see.
+
+955
+01:32:31.040 --> 01:32:33.930
+Balaji T: It will be, like, giving me, like, page count.
+
+956
+01:32:34.360 --> 01:32:38.610
+Balaji T: And, like, total number of the region count, and the heading count.
+
+957
+01:32:47.080 --> 01:32:49.469
+Balaji T: Right? You can able to see this, right?
+
+958
+01:32:49.710 --> 01:32:57.099
+Balaji T: Like, how many region count it is, like, detected, and how it is, like, being stored? Like, within these 392 pages.
+
+959
+01:32:57.220 --> 01:33:05.720
+Balaji T: Okay, it has, like, body font size as, like, lavender, okay, and the region count is, like, 4445, and the heading count is 560 there.
+
+960
+01:33:16.510 --> 01:33:17.410
+Balaji T: Got it?
+
+961
+01:33:36.820 --> 01:33:40.710
+Balaji T: And then, once, like, if you're, like, executing it.
+
+962
+01:33:48.910 --> 01:33:55.200
+Balaji T: Once you're, like, executing it, you'll be getting this… Confirmation.
+
+963
+01:33:55.710 --> 01:33:57.130
+Balaji T: Here you can able to see.
+
+964
+01:33:58.000 --> 01:34:01.990
+Balaji T: Whatever thing that, like, it is, like, stored in that metadata, right?
+
+965
+01:34:02.280 --> 01:34:04.089
+Balaji T: It is like being printed here.
+
+966
+01:34:12.830 --> 01:34:19.620
+Balaji T: And I can able to see in the chat region file has only the synopsis of the input file, right?
+
+967
+01:34:21.970 --> 01:34:28.089
+Balaji T: See, that is, like, not exactly, like, region file will be, like, always containing the extracted instructions.
+
+968
+01:34:28.640 --> 01:34:34.060
+Balaji T: Okay, of the original document, whatever that we have loaded, not just its synopsis.
+
+969
+01:34:39.510 --> 01:34:41.920
+Balaji T: Okay, because this region file.
+
+970
+01:34:42.020 --> 01:34:48.360
+Balaji T: We'll be like telling us the extracted text blocks, okay, extracted text blocks.
+
+971
+01:34:49.860 --> 01:34:57.180
+Balaji T: With along with the information, okay, along with the information of the page numbers, I'm just opening it again.
+
+972
+01:34:59.830 --> 01:35:04.080
+Balaji T: Page numbers and headings and its structural classification.
+
+973
+01:35:05.740 --> 01:35:07.789
+Balaji T: Why do we convert?
+
+974
+01:35:08.060 --> 01:35:15.220
+Balaji T: original document to MD file. So, from there, like, we can very easily able to extract the information.
+
+975
+01:35:18.840 --> 01:35:19.720
+Balaji T: Okay.
+
+976
+01:35:22.880 --> 01:35:27.269
+Balaji T: Or if you are trying to like doing it in a different way.
+
+977
+01:35:27.680 --> 01:35:28.580
+Balaji T: Okay.
+
+978
+01:35:28.840 --> 01:35:30.809
+Balaji T: For doing it in a different way.
+
+979
+01:35:31.330 --> 01:35:33.820
+Balaji T: Then what are all like other techniques are there.
+
+980
+01:35:38.760 --> 01:35:41.469
+Balaji T: Did anyone did any kind of work on this?
+
+981
+01:35:46.810 --> 01:35:47.810
+Balaji T: Anyone?
+
+982
+01:35:52.130 --> 01:35:59.619
+Balaji T: Chunking, see, chunk, chunking will be like done on the, information that is like being extracted.
+
+983
+01:36:00.240 --> 01:36:01.140
+Balaji T: Okay.
+
+984
+01:36:02.950 --> 01:36:07.720
+Balaji T: So, why, why, like, here, like, we are converting our,
+
+985
+01:36:07.950 --> 01:36:11.389
+Balaji T: Our PDF into a markdown file means.
+
+986
+01:36:12.480 --> 01:36:14.490
+Balaji T: We we want to.
+
+987
+01:36:14.740 --> 01:36:22.919
+Balaji T: Like, have the proper structure of the document, that is, that we want to, like, preserve. We should not, like, miss anything, right?
+
+988
+01:36:24.690 --> 01:36:28.579
+Balaji T: So, that is what, like, here, like, we are having it in a, like, markdown file.
+
+989
+01:36:31.390 --> 01:36:36.399
+Balaji T: Okay, then from that markdown file, we'll be like doing our chunking.
+
+990
+01:36:44.930 --> 01:36:45.790
+Balaji T: Okay.
+
+991
+01:36:51.960 --> 01:36:58.689
+Balaji T: So, one important thing is, here, if you've seen this, markdown file.
+
+992
+01:37:04.250 --> 01:37:08.309
+Balaji T: Yes, I'm coming here, you can able to see like how the structure looks like.
+
+993
+01:37:12.860 --> 01:37:14.760
+Balaji T: So, this is one section.
+
+994
+01:37:15.590 --> 01:37:17.230
+Balaji T: Can I be able to see this right?
+
+995
+01:37:17.580 --> 01:37:19.240
+Balaji T: How, how it looks like?
+
+996
+01:37:26.290 --> 01:37:27.120
+Balaji T: Right?
+
+997
+01:37:32.510 --> 01:37:37.140
+Balaji T: So the exact structure of the document is like now being extracted.
+
+998
+01:37:40.280 --> 01:37:42.210
+Balaji T: Right so by.
+
+999
+01:37:42.670 --> 01:37:47.060
+Balaji T: On top of this only, like, we'll be doing our… Chunking.
+
+1000
+01:37:55.560 --> 01:37:56.470
+Balaji T: Okay.
+
+1001
+01:38:02.660 --> 01:38:04.110
+Balaji T: I'll proceed further.
+
+1002
+01:38:04.310 --> 01:38:06.400
+Balaji T: Do you have any, any other questions?
+
+1003
+01:38:22.740 --> 01:38:24.620
+Balaji T: Okay, I'm proceeding, okay?
+
+1004
+01:38:28.810 --> 01:38:35.939
+Balaji T: So after this, here, we are trying to, we are trying to load, we are trying to load our model.
+
+1005
+01:38:41.140 --> 01:38:43.629
+Balaji T: Okay, here, like, we are trying to load our model.
+
+1006
+01:38:45.250 --> 01:38:56.300
+Balaji T: So as I mentioned, right, we'll be using sentence transformer, okay, that we have imported from the sentence transformer, we are just importing this all manual lump.
+
+1007
+01:38:56.510 --> 01:38:58.320
+Balaji T: It has like six layers.
+
+1008
+01:39:08.840 --> 01:39:09.710
+Balaji T: Okay?
+
+1009
+01:39:11.080 --> 01:39:15.459
+Balaji T: Now, what will happen is, here, like, now we are having our MD file.
+
+1010
+01:39:15.750 --> 01:39:28.239
+Balaji T: So, our markdown file, it has some content, so on top of that content, we are, like, if we are, like, trying to, load that content with this model means, what will happen?
+
+1011
+01:39:32.270 --> 01:39:34.480
+Balaji T: Now, you know the exact scenario, right?
+
+1012
+01:39:34.690 --> 01:39:41.200
+Balaji T: Our all many LM model can't able to like like understand the document can't able to understand because.
+
+1013
+01:39:41.360 --> 01:39:44.530
+Balaji T: The number of tokens are, like, very huge there, right?
+
+1014
+01:39:52.270 --> 01:39:55.479
+Balaji T: So, that is why we need that Sun King there, now.
+
+1015
+01:39:56.010 --> 01:39:59.489
+Balaji T: Okay, so here you can able to see.
+
+1016
+01:39:59.850 --> 01:40:03.589
+Balaji T: This markdown… Okay, I'm losing, like, how long it is.
+
+1017
+01:40:12.100 --> 01:40:12.980
+Balaji T: Right?
+
+1018
+01:40:13.570 --> 01:40:15.560
+Balaji T: Why we are using this markdown?
+
+1019
+01:40:16.110 --> 01:40:31.310
+Balaji T: Because we want to, like, preserve that exact structure of the document. We need that headings, we need that subheadings, we need the list in that, we need the table, okay, what are the tables that are, like, present in this document? We need those informations.
+
+1020
+01:40:31.950 --> 01:40:43.289
+Balaji T: So that we can very easily, like, be able to, like, create a meaningful chunk, right? And also, like, we can have, like, frequently, we can have it as, like, HTML file. Okay, headings, tables…
+
+1021
+01:40:43.610 --> 01:40:47.370
+Balaji T: Right? Sections… those things can be, like, extracted.
+
+1022
+01:40:47.870 --> 01:40:55.199
+Balaji T: using the document structure. So HTML also like we can use. But here like we are proceeding with the MD. Okay, markdown.
+
+1023
+01:40:57.680 --> 01:41:05.830
+Balaji T: So now here we have loaded our model. If you're like running it, if you're running it, it will take some time to load.
+
+1024
+01:41:09.100 --> 01:41:09.950
+Balaji T: Okay.
+
+1025
+01:41:10.770 --> 01:41:19.419
+Balaji T: It will take, it will take few seconds, but here, like, we are loading this, this model size is, like, very, small only, so it won't take much time.
+
+1026
+01:41:21.180 --> 01:41:22.969
+Balaji T: Okay, it won't take much time.
+
+1027
+01:41:24.130 --> 01:41:26.180
+Balaji T: So if anyone is, like, executing.
+
+1028
+01:41:27.380 --> 01:41:28.960
+Balaji T: It will take a few seconds.
+
+1029
+01:41:38.530 --> 01:41:41.130
+Balaji T: Like, I hear I have, already loaded it.
+
+1030
+01:41:41.800 --> 01:41:43.579
+Balaji T: Okay, so in this step.
+
+1031
+01:41:44.380 --> 01:41:50.230
+Balaji T: I will also show this code blocks. If you're running this, okay, if you're running this.
+
+1032
+01:41:50.810 --> 01:41:54.040
+Balaji T: Here, like, we are loading our embedding model that we are going to use.
+
+1033
+01:41:54.540 --> 01:41:59.349
+Balaji T: Because this will be helping, okay, this will be, like, helping our system.
+
+1034
+01:41:59.520 --> 01:42:05.700
+Balaji T: To understand, okay, to understand the content that we are, like, extract from the document.
+
+1035
+01:42:06.420 --> 01:42:10.090
+Balaji T: What this will be doing, what this Albany alum is going to do is.
+
+1036
+01:42:10.390 --> 01:42:21.739
+Balaji T: This RMLM model will be converting my extracted text that is present in my markdown file into the numerical representation that we will be like calling it as embeddings.
+
+1037
+01:42:23.930 --> 01:42:28.620
+Balaji T: Okay, based on the demoing, only, like, we'll be doing the retrievals and other things.
+
+1038
+01:42:34.270 --> 01:42:38.930
+Balaji T: Actually, this code that is, like, running, it is, like, being,
+
+1039
+01:42:39.070 --> 01:42:54.950
+Balaji T: the setup is, like, done on the CPU only, okay? If your, like, notebook is, like, starting in the T4, means you can, change it, right? You can change it to, CPU also. It is, like, actually, it will be working on, CPU.
+
+1040
+01:42:56.850 --> 01:42:57.660
+Balaji T: Okay?
+
+1041
+01:42:58.210 --> 01:42:59.930
+Balaji T: It will be working on CPU.
+
+1042
+01:43:00.960 --> 01:43:03.309
+Balaji T: So that is how, like, it is defined here.
+
+1043
+01:43:03.920 --> 01:43:06.509
+Balaji T: We are running this model in the CPU mode.
+
+1044
+01:43:11.690 --> 01:43:15.990
+Balaji T: So, what this… Quartz is like actually doing means.
+
+1045
+01:43:17.160 --> 01:43:23.439
+Balaji T: So once the model is like loaded, it will be like automatically identifying the model's embedding dimension.
+
+1046
+01:43:23.670 --> 01:43:25.700
+Balaji T: And the maximum token limit.
+
+1047
+01:43:27.680 --> 01:43:35.959
+Balaji T: So that based on that, it will be like initializing the tokenizer, okay, to count the tokens in each piece of the text.
+
+1048
+01:43:36.220 --> 01:43:39.440
+Balaji T: That we have loaded. So, if you are looking into it.
+
+1049
+01:43:42.620 --> 01:43:45.690
+Balaji T: We are seeing this token inspection, right?
+
+1050
+01:43:47.010 --> 01:43:50.469
+Balaji T: So each of the embedding model like will be having its own tokenizer.
+
+1051
+01:43:54.750 --> 01:43:56.000
+Balaji T: Is now running.
+
+1052
+01:43:57.160 --> 01:44:02.949
+Balaji T: Yeah, so you can able to see, like, how we are getting this information from that model only we are getting this.
+
+1053
+01:44:03.820 --> 01:44:08.939
+Balaji T: Based on the tokenization link, we are getting this vocabulary token ID and other things. Okay?
+
+1054
+01:44:15.420 --> 01:44:19.519
+Balaji T: And if you like after executing it, you'll be like.
+
+1055
+01:44:22.980 --> 01:44:24.680
+Balaji T: You can able to see this.
+
+1056
+01:44:25.650 --> 01:44:32.150
+Balaji T: Embedding dimension is 384, and the model context window maximum token is like 256 tokens.
+
+1057
+01:44:35.910 --> 01:44:38.850
+Balaji T: Okay, so, so far any questions in this?
+
+1058
+01:44:49.150 --> 01:44:55.459
+Balaji T: See why why this identifying this model's context window is important is.
+
+1059
+01:44:56.620 --> 01:45:07.050
+Balaji T: Because when we, like, processing, like, large documents, we need to, like, divide the content, right? We want to, like, divide the content into appropriate sized chunks.
+
+1060
+01:45:09.190 --> 01:45:14.889
+Balaji T: First thing is, we want to look for what kind of infrastructure that we are having.
+
+1061
+01:45:15.550 --> 01:45:18.570
+Balaji T: Based on that only, like, we can able to load the model.
+
+1062
+01:45:19.370 --> 01:45:23.959
+Balaji T: Okay, based on that model only, we can, like, strategize our chunks.
+
+1063
+01:45:26.430 --> 01:45:37.219
+Balaji T: Or else, if you're, like, doing it in a, like, reverse way, okay, Uttap, what will happen? Like, you'll be, like, doing, like, chunking, like, you'll be, like, stored, like, you'll be having the chunks and other things, okay?
+
+1064
+01:45:37.390 --> 01:45:53.299
+Balaji T: So after that, now if you're, like, looking for your embedding model, that way also, like, you can do it, but the standard practice is try to understand the, like, your infrastructure and its capabilities. Based on that, only, like, we'll be choosing the model, and then, like, we'll be doing it.
+
+1065
+01:45:53.850 --> 01:46:04.460
+Balaji T: In case, like, if you're, if you did already chunking, and if you want to load some heavyweight models, and if your, like, infrastructure is, like, not supporting that, then there is, like, no meaning in that, right?
+
+1066
+01:46:09.710 --> 01:46:13.359
+Balaji T: So that is what here, like, the planning that should be happen, okay?
+
+1067
+01:46:21.660 --> 01:46:29.620
+Balaji T: So, the next thing… So, so far, like, we have extracted our text from our PDF.
+
+1068
+01:46:29.830 --> 01:46:36.949
+Balaji T: Right? Then, like, we want to, like, divide it into a smaller meaningful pieces. That's what, like, we are calling as chunks.
+
+1069
+01:46:37.310 --> 01:46:39.960
+Balaji T: So this process is known as chunking.
+
+1070
+01:46:40.540 --> 01:46:41.360
+Balaji T: Right?
+
+1071
+01:46:41.590 --> 01:46:56.800
+Balaji T: Because, like, our, like, A system, okay, the model that we have, like, loaded here, it can't, like, able to understand that entire 392 pages, right? That manual, that procurement manual has, like, 392 pages. Our model can't be able to understand it.
+
+1072
+01:46:57.540 --> 01:47:03.069
+Balaji T: That is going to be, like, very huge block of text, right? We want to, like, split it.
+
+1073
+01:47:03.740 --> 01:47:10.209
+Balaji T: So that here in this cell we are introducing 5 different chunking strategies.
+
+1074
+01:47:10.750 --> 01:47:14.270
+Balaji T: We are introducing 5 different chunking strategies.
+
+1075
+01:47:18.310 --> 01:47:20.810
+Balaji T: Okay, you can able to see this, one by one.
+
+1076
+01:47:25.500 --> 01:47:37.059
+Balaji T: So, fixed size chunking, okay, what it will be doing? It's, like, already, like, discussed, right? Professor Madhu, like, gave introduction on those things. Fixed size chunking will be, like, dividing the text into the
+
+1077
+01:47:37.670 --> 01:47:39.849
+Balaji T: Consistent token windows.
+
+1078
+01:47:40.680 --> 01:47:45.680
+Balaji T: And the next thing is, we are having… Sentence based.
+
+1079
+01:47:46.890 --> 01:47:48.409
+Balaji T: Sentence base is.
+
+1080
+01:47:48.820 --> 01:47:56.429
+Balaji T: It is a like a chunking where like a chunking like happening with respect to the sentences.
+
+1081
+01:47:57.670 --> 01:47:58.540
+Balaji T: Right?
+
+1082
+01:48:01.200 --> 01:48:02.250
+Balaji T: And then.
+
+1083
+01:48:03.880 --> 01:48:15.380
+Balaji T: We are having the recursive, recursive chunking. That recursive chunking will be like splitting the content using the progressively small, text boundaries.
+
+1084
+01:48:18.780 --> 01:48:22.490
+Balaji T: Okay, and then like we are having semantic chunking.
+
+1085
+01:48:23.370 --> 01:48:29.530
+Balaji T: Semantic chunking will be like using the meanings, right, in the PPT you have seen that graph there.
+
+1086
+01:48:30.510 --> 01:48:31.550
+Balaji T: The plot.
+
+1087
+01:48:32.540 --> 01:48:50.850
+Balaji T: that will be, like, using the meaning to identify the, change in the topic. Whenever there is a change in the topic, the model identifies that, then it will be, like, putting a break there, and it will be saying, hey, this is the, the chunk, it's got, like, completed, now I'm going to proceed with the next chunk.
+
+1088
+01:48:54.490 --> 01:48:57.889
+Balaji T: And next thing is hierarchical chunking.
+
+1089
+01:48:58.250 --> 01:48:59.720
+Balaji T: Hierarchical chunking.
+
+1090
+01:49:03.670 --> 01:49:12.740
+Balaji T: So what it will be doing means, it will be like preserving the documents chapter and the structure, or the section, structure.
+
+1091
+01:49:15.140 --> 01:49:17.219
+Balaji T: And if you are looking into this.
+
+1092
+01:49:17.400 --> 01:49:25.810
+Balaji T: The semantic chunk, okay, the semantic, the threshold here we are speaking about 0.75 threshold.
+
+1093
+01:49:31.400 --> 01:49:38.120
+Balaji T: You should like vary this threshold and try to do the semantic chunking.
+
+1094
+01:49:41.270 --> 01:49:44.210
+Balaji T: If you are looking into your,
+
+1095
+01:49:45.790 --> 01:49:58.989
+Balaji T: If your notebook, okay, in these 5 different chunking strategies, the semantic chunking that what, like, we discussed, right, while we opened our, visualizer, our VA,
+
+1096
+01:50:00.590 --> 01:50:01.450
+Balaji T: Right?
+
+1097
+01:50:01.800 --> 01:50:04.740
+Balaji T: So, it is, like, completely based on this threshold.
+
+1098
+01:50:09.410 --> 01:50:13.720
+Balaji T: We want to, like, vary this and see, like, how the chunks are, like, varying.
+
+1099
+01:50:19.600 --> 01:50:22.530
+Balaji T: Okay, what is this point Sanfe actually here?
+
+1100
+01:50:23.920 --> 01:50:26.170
+Balaji T: What is this point zone fee actually here?
+
+1101
+01:50:26.480 --> 01:50:29.469
+Balaji T: It is the similarity threshold.
+
+1102
+01:50:29.790 --> 01:50:32.290
+Balaji T: That is used to decide.
+
+1103
+01:50:33.250 --> 01:50:45.709
+Balaji T: Whether the currently, like, ongoing text, which is something, like, related to some domain, and if there is some break, okay, if the topic is, like, being changed, how, like, we can able to identify it?
+
+1104
+01:50:49.010 --> 01:50:51.939
+Balaji T: So that is why, like, here we are setting this threshold.
+
+1105
+01:50:53.200 --> 01:50:54.460
+Balaji T: That means…
+
+1106
+01:50:55.610 --> 01:51:07.649
+Balaji T: If, like, the similarity score, if you are, like, having, like, 0.9 or 0.8 means, that is, it will be, like, having some similar meaning, right? Highly, like, similar.
+
+1107
+01:51:09.580 --> 01:51:10.390
+Balaji T: You've.
+
+1108
+01:51:10.870 --> 01:51:17.949
+Balaji T: We are setting this threshold as, like, 0.75 or, like, 0.6 something means. What will happen is.
+
+1109
+01:51:17.950 --> 01:51:36.400
+Balaji T: the similarity score is, like, being dropped there, so whenever the drop is there, then the threshold is, like, set as, like, 0.15. Whatever thing that is, like, splitted, like, like, sorry, whatever the thing that is, like, the score that is less than this 0.15, from there, the split will be happening.
+
+1110
+01:51:39.120 --> 01:51:40.010
+Balaji T: Okay.
+
+1111
+01:51:41.140 --> 01:51:41.990
+Balaji T: If.
+
+1112
+01:51:45.740 --> 01:51:48.199
+Balaji T: If this is, like, being changed.
+
+1113
+01:51:49.240 --> 01:51:54.799
+Balaji T: Okay, if this is being changed, then based on that, I will be, like, getting our chunks.
+
+1114
+01:51:57.220 --> 01:52:09.709
+Balaji T: If always if you are like setting the higher threshold means what will happen means it will be like always producing smaller chunks so this is the relationship that you want to understand.
+
+1115
+01:52:09.880 --> 01:52:23.410
+Balaji T: Whenever, like, you are setting higher threshold, always we'll be getting the smaller chunk. Whenever, like, we are setting lower threshold, let's say, like, 0.5 or 0.6 or 0.4, then what will happen is, it'll be, like, producing me a larger chunk.
+
+1116
+01:52:24.910 --> 01:52:34.539
+Balaji T: Okay, you do that experimentation there. And also, here you can able to see we are controlling that. We are saying that the minimum chunk tokens should be, like, 50 there.
+
+1117
+01:52:34.640 --> 01:52:36.610
+Balaji T: Even though, like, we are setting this.
+
+1118
+01:52:39.710 --> 01:52:46.680
+Balaji T: Okay, this 0.75 is like not a kind of rule, you can just change it based on your need.
+
+1119
+01:52:52.290 --> 01:52:53.260
+Balaji T: Yes!
+
+1120
+01:52:53.940 --> 01:53:06.789
+Balaji T: If you are like more precise about your topic change, okay, not only the like small topic change within a like selected topic, if the context is like something like changing means, then if you're like increasing this.
+
+1121
+01:53:06.790 --> 01:53:15.339
+Balaji T: Then if you're, like, increasing the threshold value means, then based on that threshold value, like, whatever thing that falls within this limit.
+
+1122
+01:53:15.340 --> 01:53:19.200
+Balaji T: Then it will be like putting the split there, and we'll be like having one chunk there.
+
+1123
+01:53:19.790 --> 01:53:22.319
+Balaji T: Okay, you do that experimentation and see.
+
+1124
+01:53:24.030 --> 01:53:24.970
+Balaji T: Okay.
+
+1125
+01:53:26.440 --> 01:53:28.430
+Balaji T: It will be, like, very much interesting.
+
+1126
+01:53:29.180 --> 01:53:39.220
+Balaji T: It's all like based on the similarity matrices that we did right like cosine similarity and the equilibrium distance we all like did right during our last session.
+
+1127
+01:53:45.650 --> 01:53:46.500
+Balaji T: Right?
+
+1128
+01:53:50.580 --> 01:53:56.939
+Balaji T: During our last session, like, we did the, like, foundations of embedding, right? Like,
+
+1129
+01:53:57.040 --> 01:54:01.610
+Balaji T: We did a counter riser and TF IDF.
+
+1130
+01:54:01.880 --> 01:54:07.050
+Balaji T: And also, like, we did Word2Vec, and then we moved on to the BERT embedding.
+
+1131
+01:54:08.960 --> 01:54:18.049
+Balaji T: So here this this value the threshold values are completely based on the cosine similarity what we did during our session one.
+
+1132
+01:54:21.010 --> 01:54:23.429
+Balaji T: Okay, I'm moving further.
+
+1133
+01:54:25.260 --> 01:54:28.330
+Balaji T: So this is what the logic that is like being written there.
+
+1134
+01:54:47.990 --> 01:54:48.910
+Balaji T: Okay.
+
+1135
+01:54:49.690 --> 01:54:51.350
+Balaji T: And the next thing is…
+
+1136
+01:54:58.170 --> 01:55:00.859
+Balaji T: So, in previous code cell.
+
+1137
+01:55:00.990 --> 01:55:11.099
+Balaji T: We have defined the chunking strategies, okay. Now, we are going to apply the five chunking methods to our uploaded goods manual.
+
+1138
+01:55:12.550 --> 01:55:21.129
+Balaji T: So now each method will be like dividing my document into some set of smaller pieces in a different way, how it is being designed, okay.
+
+1139
+01:55:21.450 --> 01:55:24.569
+Balaji T: And then… and then we are, like, going to save it.
+
+1140
+01:55:25.380 --> 01:55:39.409
+Balaji T: Okay, and then, like, we are going to save it. So, that result is what, like, we have seen there. The… okay, now runtime got, like, I changed it, right? So, that is the issue. Okay, anyway, no worries, I'll restart it.
+
+1141
+01:55:42.810 --> 01:55:46.310
+Balaji T: So, here now, like, we are,
+
+1142
+01:55:47.020 --> 01:55:49.750
+Balaji T: I'm just rerunning it. It won't take much time, okay?
+
+1143
+01:55:50.060 --> 01:55:51.890
+Balaji T: I'm… anyway, I'm coming down.
+
+1144
+01:55:52.250 --> 01:56:02.480
+Balaji T: Oh, I need to, like, upload the document also. Okay, so that is what here, like, we are applying that five chunking methods to my uploaded document. Okay, I just upload my.
+
+1145
+01:56:10.440 --> 01:56:12.320
+Balaji T: Yes, now it is being uploaded.
+
+1146
+01:56:12.790 --> 01:56:14.369
+Balaji T: So what will happen is.
+
+1147
+01:56:18.290 --> 01:56:27.270
+Balaji T: Now, like, each of the chunking strategy will be, like, producing me, like, different chunks with the different size of the token that is present in that.
+
+1148
+01:56:30.200 --> 01:56:37.909
+Balaji T: So that is why in the same code cell, okay, in the same code cell, if you're looking at here only, right.
+
+1149
+01:56:38.050 --> 01:56:39.510
+Balaji T: Yes, it's here.
+
+1150
+01:56:52.160 --> 01:56:53.640
+Balaji T: Yes, it's here.
+
+1151
+01:57:00.430 --> 01:57:08.760
+Balaji T: So here we are also checking whether like any of the chunk, okay, that is exceeding that model's context limit.
+
+1152
+01:57:11.930 --> 01:57:13.720
+Balaji T: That's what here we are trying to do.
+
+1153
+01:57:15.660 --> 01:57:27.679
+Balaji T: You're able to see like average tokens, minimum tokens, maximum tokens. Okay, this information studies like required to understand like whether it is like crossing my embedding models limit.
+
+1154
+01:57:33.480 --> 01:57:37.389
+Balaji T: After that, like, we are bringing all the result, okay?
+
+1155
+01:57:37.550 --> 01:57:38.720
+Balaji T: Into this.
+
+1156
+01:57:39.120 --> 01:57:40.240
+Balaji T: Data frame.
+
+1157
+01:57:41.660 --> 01:57:44.699
+Balaji T: And here you can able to see the very important thing.
+
+1158
+01:57:45.570 --> 01:57:58.769
+Balaji T: Chunk manual, this thing, sentence has, like, 291 tokens, and it exceeds that 256 tokens. So, there's some precise information that here we are printing it.
+
+1159
+01:58:01.560 --> 01:58:02.430
+Balaji T: Right?
+
+1160
+01:58:03.350 --> 01:58:11.030
+Balaji T: you can able to see this sentence soundify okay it has like 346 tokens and it exceeded that limit
+
+1161
+01:58:25.450 --> 01:58:33.270
+Balaji T: So, now I got my entire thing. It will be, like, taking a few seconds, I think. Okay. I believe, like, you are also, like, running it along with me.
+
+1162
+01:58:34.970 --> 01:58:37.290
+Balaji T: And you can able to see like certain.
+
+1163
+01:58:38.640 --> 01:58:40.529
+Balaji T: Changes in the system RAM.
+
+1164
+01:58:50.160 --> 01:58:51.000
+Balaji T: Okay?
+
+1165
+01:58:58.800 --> 01:59:05.230
+Balaji T: So, after this, in the… it will take a few seconds. After this, if you're, like, running it, okay.
+
+1166
+01:59:05.450 --> 01:59:25.420
+Balaji T: if you're running it, this is the, like, SteamLid part for the UI, okay? You'll be, like, the entire thing, like, whatever there we have discussed, right? We are here just putting it in this, SteamLid to get our UI, okay? What it will be doing means, here, like, I'll be getting my, here I'll be getting my
+
+1167
+01:59:25.780 --> 01:59:26.700
+Balaji T: UI.
+
+1168
+01:59:27.350 --> 01:59:30.430
+Balaji T: Okay, here I'll be getting my UI. Okay, this UI.
+
+1169
+01:59:33.720 --> 01:59:44.350
+Balaji T: So, you'll be, like, given with one link here. Okay, now it's got installed. Other things, like, got installed here. And I'll show you the outputs also.
+
+1170
+01:59:47.720 --> 01:59:50.320
+Balaji T: Yes. So here you can able to see, like.
+
+1171
+01:59:51.050 --> 01:59:56.710
+Balaji T: All the different strategies, like what is like average tokens and minimum tokens and the maximum tokens.
+
+1172
+01:59:56.820 --> 02:00:04.509
+Balaji T: Okay, and like you can also see like which are all techniques that is like exceeding my model's token limit.
+
+1173
+02:00:04.840 --> 02:00:09.149
+Balaji T: And also, like, it has given the token, the chunk ID also.
+
+1174
+02:00:09.970 --> 02:00:29.959
+Balaji T: you can able to see, like, how much things that is, like, got exceeded. So, this much of tokens, okay, what are the gap between this thing and this, this, actual model's token, limit, and how it is, like, being, chunked, okay? The gap is there, right? So, that much amount of information will be lost.
+
+1175
+02:00:30.380 --> 02:00:35.570
+Balaji T: This is one information, okay, and here you can able to see the link will be there.
+
+1176
+02:00:37.740 --> 02:00:39.609
+Balaji T: If you're running the stream late.
+
+1177
+02:00:40.590 --> 02:00:42.839
+Balaji T: Okay, you'll be given with this link.
+
+1178
+02:00:43.410 --> 02:00:50.390
+Balaji T: Okay, if you're just clicking this link, you'll be taken to this UI. I'll be also, like, sharing it in the chat.
+
+1179
+02:00:52.560 --> 02:00:54.600
+Balaji T: I'll be also sharing it in the chat.
+
+1180
+02:00:56.690 --> 02:00:58.680
+Balaji T: Okay, you can also, like, explore it.
+
+1181
+02:01:03.030 --> 02:01:05.169
+Balaji T: Okay? You can also explore it.
+
+1182
+02:01:06.700 --> 02:01:11.800
+Balaji T: So, it will take some time to load, okay. After this, what I'm trying to do is…
+
+1183
+02:01:13.200 --> 02:01:18.279
+Balaji T: You can able to see the specific things that here I'm trying to, see.
+
+1184
+02:01:18.400 --> 02:01:28.770
+Balaji T: You can able to see the chunk ID and the tokens. It has, like, 291 tokens, and it is, like, based on the sentence-based. And here you can able to see
+
+1185
+02:01:30.300 --> 02:01:31.780
+Balaji T: Sentence based.
+
+1186
+02:01:31.920 --> 02:01:33.939
+Balaji T: Okay, let us see, like…
+
+1187
+02:01:34.910 --> 02:01:37.410
+Balaji T: Okay, it is like taking some time to.
+
+1188
+02:01:39.270 --> 02:01:42.190
+Balaji T: Render the information, and you can able to see
+
+1189
+02:01:42.860 --> 02:01:48.030
+Balaji T: It is like exits, okay, 39 tokens are like exited from this limit.
+
+1190
+02:01:51.400 --> 02:02:02.209
+Balaji T: And now I got the information for semantic also. You can able to see like in the semantic chunking technique, you can see like how many chunks, okay.
+
+1191
+02:02:02.650 --> 02:02:11.289
+Balaji T: There are, the information that is, like, the chunk… the chunk tokens that is, like, exceeding the model's limit. You can able to see this.
+
+1192
+02:02:11.580 --> 02:02:16.290
+Balaji T: If I'm like interpreting it the tokens that is like present in this semantic.
+
+1193
+02:02:16.450 --> 02:02:33.379
+Balaji T: chunk, okay? And the ID is, like, 1876. It has, like, 295 tokens, and… but the model's limit is only 256, so it is, like, the… this semantic, chunking now, like, exists, like, 39 tokens. That means it is missing there.
+
+1194
+02:02:33.480 --> 02:02:38.759
+Balaji T: So that is what here we are seeing if I'm doing this token inspection.
+
+1195
+02:02:39.300 --> 02:02:41.430
+Balaji T: From putting the cement tape.
+
+1196
+02:02:46.840 --> 02:02:49.380
+Balaji T: It is, it is now loading, let's wait.
+
+1197
+02:02:50.420 --> 02:02:52.659
+Balaji T: So, like that, here we are doing for…
+
+1198
+02:02:52.820 --> 02:02:57.380
+Balaji T: Like we are printing for all the chunks like which is like I exceeded that.
+
+1199
+02:02:58.270 --> 02:03:00.149
+Balaji T: For our better understanding.
+
+1200
+02:03:02.470 --> 02:03:08.439
+Balaji T: Okay, and after this, this is the, like, last code cell. Here, what we are doing is
+
+1201
+02:03:10.640 --> 02:03:16.280
+Balaji T: Okay, that is the, like, chunks, that is, like, exceeded by 256 limit, that is what here we are doing, okay?
+
+1202
+02:03:16.580 --> 02:03:23.590
+Balaji T: And this is like last cell, I believe, okay, so here what we are doing is here we are looking into the war lap.
+
+1203
+02:03:26.900 --> 02:03:30.700
+Balaji T: Here we are looking into the overlap that it executes.
+
+1204
+02:03:36.410 --> 02:03:39.140
+Balaji T: Hmm, okay, let me stop it here.
+
+1205
+02:03:40.280 --> 02:03:42.040
+Balaji T: I'll focus on this.
+
+1206
+02:03:46.280 --> 02:03:53.309
+Balaji T: Yeah, so… This is something in the chunking strategies in the Professor Madhu's deck you have seen the warlock.
+
+1207
+02:03:54.200 --> 02:03:59.010
+Balaji T: If I'm taking the chunk 1, okay, chunk 1.
+
+1208
+02:03:59.160 --> 02:04:03.639
+Balaji T: You can able to see the overlap there, 40 tokens are there overlap.
+
+1209
+02:04:03.920 --> 02:04:05.479
+Balaji T: I'm going here.
+
+1210
+02:04:05.770 --> 02:04:07.450
+Balaji T: Okay, I'm going here.
+
+1211
+02:04:07.750 --> 02:04:08.740
+Balaji T: Okay.
+
+1212
+02:04:09.580 --> 02:04:15.309
+Balaji T: This also got stopped, huh? Okay, I think someone is, like, using this. I shared the link there, right?
+
+1213
+02:04:15.530 --> 02:04:27.659
+Balaji T: I shared the link in the chat, so many people are, like, using it. So… this UI got stopped there. Okay, no worries. But here you can able to see what is the text that is, like, being overlapped.
+
+1214
+02:04:28.200 --> 02:04:29.900
+Balaji T: This 40 tokens.
+
+1215
+02:04:31.880 --> 02:04:37.949
+Balaji T: Okay, here you can able to see, like, I'm setting the 40 tokens, and this is a text that is, like, being overlapped there.
+
+1216
+02:04:38.680 --> 02:04:39.630
+Balaji T: I'm just.
+
+1217
+02:04:39.860 --> 02:04:52.019
+Balaji T: Printing all the overlaps that are, like, seen, okay? Based on our code here, like, I'm setting the overlap as 40, that means 40 tokens will be, like, overlap, okay?
+
+1218
+02:04:57.440 --> 02:04:59.309
+Balaji T: So, any questions in this?
+
+1219
+02:05:03.300 --> 02:05:13.859
+Balaji T: So these are, like, few micro-level information that you all should, like, focus on, like, while building a RAG system, okay, so that, like, we'll be, like, getting, like, more accurate answers.
+
+1220
+02:05:14.490 --> 02:05:22.180
+Balaji T: If something is, like, going wrong, then we want to, like, investigate on that. So, we want to, like, look into everything like this, okay?
+
+1221
+02:05:22.300 --> 02:05:26.470
+Balaji T: So that we can have some clarity where something goes on.
+
+1222
+02:05:27.480 --> 02:05:28.190
+Balaji T: Okay.
+
+1223
+02:05:28.560 --> 02:05:32.209
+Balaji T: Anyone has any questions, please post it in the chat.
+
+1224
+02:05:32.600 --> 02:05:36.049
+Balaji T: I'm stop sharing. I'm done with for today's session.
+
+1225
+02:05:38.020 --> 02:05:39.920
+Balaji T: Anyone has any questions?
+
+1226
+02:05:52.430 --> 02:05:53.740
+Balaji T: Any questions?
+
+1227
+02:05:58.140 --> 02:05:59.510
+Balaji T: If any questions.
+
+1228
+02:06:01.760 --> 02:06:05.019
+Balaji T: Please post it in the chat or you can unmute yourself, okay?
+
+1229
+02:06:06.500 --> 02:06:11.360
+Balaji T: I'll be in this call for next 2 minutes, okay? If there are, like, any questions…
+
+1230
+02:06:12.120 --> 02:06:13.800
+Balaji T: Please let me know.
+
+1231
+02:08:05.590 --> 02:08:12.380
+Balaji T: Yeah, if there is, like, no questions, then we can wind up for today's session. Thank you all, we'll see you on our next session.
+
+1232
+02:08:12.510 --> 02:08:18.250
+Balaji T: Webinar host, you can please, close today's session, okay? Thank you all, thank you.
+
+1233
+02:08:22.270 --> 02:08:23.480
+Balaji T: Thank you.
+

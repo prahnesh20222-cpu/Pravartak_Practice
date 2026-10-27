@@ -1,0 +1,26 @@
+What V6.1 does
+
+This is deliberately not another full processing run. It is a structure-model benchmark designed to answer the question we need to answer before building V6.2.
+
+Tests Gemma 3 4B vs Llama 3.2 3B on the same transcript batches.
+Default: tests 1 batch only.
+You can increase this with --batches 2, --batches 5, etc.
+The structure task has been reduced to its simplest form:
+The model receives the transcript.
+It returns only the utterance IDs where a new section should begin.
+No titles.
+No topic identification.
+No glossary.
+No semantic metadata.
+This dramatically reduces the JSON generation burden compared with V6.
+The prompt explicitly tells the model to prefer fewer coherent sections.
+It records:
+elapsed time per batch
+number of boundaries
+actual boundary IDs
+input/output token counts
+cumulative token usage
+It runs both models against exactly the same batch(es).
+It reports the intersection/union of the boundaries suggested by the two models. This is descriptive only; it doesn't decide which model is "better."
+It produces a logfile.
+It does not modify or generate your Markdown corpus.

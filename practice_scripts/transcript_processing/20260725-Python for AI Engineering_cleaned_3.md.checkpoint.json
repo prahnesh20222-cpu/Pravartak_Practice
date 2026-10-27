@@ -1,0 +1,108 @@
+{
+  "checkpoint_version": 60,
+  "completed_batches": 4,
+  "signature": "3e683d0539187ebacbbabcb80816f3bb6784c9e242fc08b4fe7da094aca92602",
+  "analyses": [
+    {
+      "sections": [
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00001",
+          "end_utterance_id": "U00002"
+        },
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00003",
+          "end_utterance_id": "U00005"
+        },
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00006",
+          "end_utterance_id": "U00007"
+        },
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00008",
+          "end_utterance_id": "U00010"
+        },
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00011",
+          "end_utterance_id": "U00012"
+        },
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00013",
+          "end_utterance_id": "U00014"
+        },
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00015",
+          "end_utterance_id": "U00016"
+        },
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00017",
+          "end_utterance_id": "U00018"
+        },
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00019",
+          "end_utterance_id": "U00020"
+        },
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00021",
+          "end_utterance_id": "U00022"
+        },
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00023",
+          "end_utterance_id": "U00024"
+        },
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00025",
+          "end_utterance_id": "U00027"
+        },
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00028",
+          "end_utterance_id": "U00029"
+        },
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00030",
+          "end_utterance_id": "U00032"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00033",
+          "end_utterance_id": "U00060"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00061",
+          "end_utterance_id": "U00088"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00089",
+          "end_utterance_id": "U00116"
+        }
+      ]
+    }
+  ]
+}

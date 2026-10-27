@@ -1,0 +1,1462 @@
+{
+  "checkpoint_version": 5,
+  "completed_batches": 50,
+  "input_signature": "b70a212c0cb67427e801da7b10371f4ff745c8f8209adac329afc877b55c182f",
+  "analyses": [
+    {
+      "sections": [
+        {
+          "heading": "Initial Greetings and Attendance",
+          "start_utterance_id": "U00001",
+          "end_utterance_id": "U00002"
+        },
+        {
+          "heading": "Assignment Status Check",
+          "start_utterance_id": "U00003",
+          "end_utterance_id": "U00005"
+        },
+        {
+          "heading": "Clarification on Assignment Purpose",
+          "start_utterance_id": "U00006",
+          "end_utterance_id": "U00007"
+        },
+        {
+          "heading": "Discussion of Progress and Challenges",
+          "start_utterance_id": "U00008",
+          "end_utterance_id": "U00009"
+        },
+        {
+          "heading": "Review of Program Writing",
+          "start_utterance_id": "U00010",
+          "end_utterance_id": "U00012"
+        },
+        {
+          "heading": "Feedback and Encouragement",
+          "start_utterance_id": "U00013",
+          "end_utterance_id": "U00014"
+        },
+        {
+          "heading": "Guidance on Assignment Completion",
+          "start_utterance_id": "U00015",
+          "end_utterance_id": "U00016"
+        },
+        {
+          "heading": "Reinforcement of Assignment Importance",
+          "start_utterance_id": "U00017",
+          "end_utterance_id": "U00018"
+        },
+        {
+          "heading": "Sharing of Materials and Resources",
+          "start_utterance_id": "U00019",
+          "end_utterance_id": "U00020"
+        },
+        {
+          "heading": "Discussion of IPython Notebook",
+          "start_utterance_id": "U00021",
+          "end_utterance_id": "U00022"
+        },
+        {
+          "heading": "Request for Working File",
+          "start_utterance_id": "U00023",
+          "end_utterance_id": "U00024"
+        },
+        {
+          "heading": "File Sharing Confirmation",
+          "start_utterance_id": "U00025",
+          "end_utterance_id": "U00027"
+        },
+        {
+          "heading": "File Editing and Sharing",
+          "start_utterance_id": "U00028",
+          "end_utterance_id": "U00029"
+        },
+        {
+          "heading": "Material Location - Google Drive",
+          "start_utterance_id": "U00030",
+          "end_utterance_id": "U00031"
+        },
+        {
+          "heading": "Final Confirmation of Shared Resources",
+          "start_utterance_id": "U00032",
+          "end_utterance_id": "U00032"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Review of Previous Session & Link Distribution",
+          "start_utterance_id": "U00033",
+          "end_utterance_id": "U00039"
+        },
+        {
+          "heading": "Class and Object Discussion",
+          "start_utterance_id": "U00040",
+          "end_utterance_id": "U00043"
+        },
+        {
+          "heading": "Q&A and Topic Clarification",
+          "start_utterance_id": "U00044",
+          "end_utterance_id": "U00046"
+        },
+        {
+          "heading": "Comprehensions Introduction",
+          "start_utterance_id": "U00047",
+          "end_utterance_id": "U00048"
+        },
+        {
+          "heading": "Further Questions and Session Continuation",
+          "start_utterance_id": "U00049",
+          "end_utterance_id": "U00050"
+        },
+        {
+          "heading": "Discussion on Pytantic Library",
+          "start_utterance_id": "U00051",
+          "end_utterance_id": "U00057"
+        },
+        {
+          "heading": "Pytantic Library Installation and Usage",
+          "start_utterance_id": "U00058",
+          "end_utterance_id": "U00060"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00061",
+          "end_utterance_id": "U00088"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Inheritance and Base Models",
+          "start_utterance_id": "U00089",
+          "end_utterance_id": "U00091"
+        },
+        {
+          "heading": "Field Class and Criteria Implementation",
+          "start_utterance_id": "U00092",
+          "end_utterance_id": "U00101"
+        },
+        {
+          "heading": "Specific Criteria Examples: Name and Age",
+          "start_utterance_id": "U00102",
+          "end_utterance_id": "U00116"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00117",
+          "end_utterance_id": "U00146"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00147",
+          "end_utterance_id": "U00175"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Clarification on GTE vs. GTEQ",
+          "start_utterance_id": "U00176",
+          "end_utterance_id": "U00178"
+        },
+        {
+          "heading": "Error Handling with Zero Input",
+          "start_utterance_id": "U00179",
+          "end_utterance_id": "U00181"
+        },
+        {
+          "heading": "Introducing Questions and Redirecting Discussion",
+          "start_utterance_id": "U00182",
+          "end_utterance_id": "U00187"
+        },
+        {
+          "heading": "Discussing Error Handling and Try-Catch",
+          "start_utterance_id": "U00188",
+          "end_utterance_id": "U00192"
+        },
+        {
+          "heading": "Data Type Verification",
+          "start_utterance_id": "U00193",
+          "end_utterance_id": "U00195"
+        },
+        {
+          "heading": "Handling Null Values and Default Values",
+          "start_utterance_id": "U00196",
+          "end_utterance_id": "U00203"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Default Values and Object Creation",
+          "start_utterance_id": "U00204",
+          "end_utterance_id": "U00209"
+        },
+        {
+          "heading": "Handling Missing Fields with Defaults",
+          "start_utterance_id": "U00210",
+          "end_utterance_id": "U00214"
+        },
+        {
+          "heading": "Pre-validation with Regex (Email)",
+          "start_utterance_id": "U00215",
+          "end_utterance_id": "U00219"
+        },
+        {
+          "heading": "Regex Implementation for Email Validation",
+          "start_utterance_id": "U00220",
+          "end_utterance_id": "U00224"
+        },
+        {
+          "heading": "Testing Regex with Email",
+          "start_utterance_id": "U00225",
+          "end_utterance_id": "U00229"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Regex Pattern Evaluation with Base Model",
+          "start_utterance_id": "U00230",
+          "end_utterance_id": "U00237"
+        },
+        {
+          "heading": "Default Value Assignment",
+          "start_utterance_id": "U00238",
+          "end_utterance_id": "U00242"
+        },
+        {
+          "heading": "Data Frame Column Evaluation",
+          "start_utterance_id": "U00243",
+          "end_utterance_id": "U00247"
+        },
+        {
+          "heading": "Confirmation and Summary of Operations",
+          "start_utterance_id": "U00248",
+          "end_utterance_id": "U00250"
+        },
+        {
+          "heading": "Detailed Explanation of Operations",
+          "start_utterance_id": "U00251",
+          "end_utterance_id": "U00254"
+        },
+        {
+          "heading": "JX Pattern Usage",
+          "start_utterance_id": "U00255",
+          "end_utterance_id": "U00257"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Regex Pattern for Phone Number Evaluation",
+          "start_utterance_id": "U00258",
+          "end_utterance_id": "U00263"
+        },
+        {
+          "heading": "Inputting and Validating Phone Numbers",
+          "start_utterance_id": "U00264",
+          "end_utterance_id": "U00266"
+        },
+        {
+          "heading": "Revisiting Regex and Evaluation",
+          "start_utterance_id": "U00267",
+          "end_utterance_id": "U00271"
+        },
+        {
+          "heading": "Adding Phone Numbers and Reject Factors",
+          "start_utterance_id": "U00272",
+          "end_utterance_id": "U00274"
+        },
+        {
+          "heading": "Custom Function and AI Evaluation",
+          "start_utterance_id": "U00275",
+          "end_utterance_id": "U00277"
+        },
+        {
+          "heading": "Bilandic and Base Model Evaluation",
+          "start_utterance_id": "U00278",
+          "end_utterance_id": "U00279"
+        },
+        {
+          "heading": "Try and Accept Function Discussion",
+          "start_utterance_id": "U00280",
+          "end_utterance_id": "U00284"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00285",
+          "end_utterance_id": "U00303"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00304",
+          "end_utterance_id": "U00328"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Collecting User Input",
+          "start_utterance_id": "U00329",
+          "end_utterance_id": "U00335"
+        },
+        {
+          "heading": "Try-Catch Block and Error Handling",
+          "start_utterance_id": "U00336",
+          "end_utterance_id": "U00338"
+        },
+        {
+          "heading": "Invalid Input Scenarios",
+          "start_utterance_id": "U00339",
+          "end_utterance_id": "U00344"
+        },
+        {
+          "heading": "Logging and Production Applications",
+          "start_utterance_id": "U00345",
+          "end_utterance_id": "U00347"
+        },
+        {
+          "heading": "Error Handling and Exception Types",
+          "start_utterance_id": "U00348",
+          "end_utterance_id": "U00351"
+        },
+        {
+          "heading": "Pydantic and Error Printing",
+          "start_utterance_id": "U00352",
+          "end_utterance_id": "U00355"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00356",
+          "end_utterance_id": "U00380"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00381",
+          "end_utterance_id": "U00402"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Python Exception Handling and LLM Integration",
+          "start_utterance_id": "U00403",
+          "end_utterance_id": "U00405"
+        },
+        {
+          "heading": "PyDic Models and Error Handling",
+          "start_utterance_id": "U00406",
+          "end_utterance_id": "U00407"
+        },
+        {
+          "heading": "Clarification and Confirmation",
+          "start_utterance_id": "U00408",
+          "end_utterance_id": "U00409"
+        },
+        {
+          "heading": "Further Clarification",
+          "start_utterance_id": "U00410",
+          "end_utterance_id": "U00411"
+        },
+        {
+          "heading": "Introducing Pydantic Modules",
+          "start_utterance_id": "U00412",
+          "end_utterance_id": "U00415"
+        },
+        {
+          "heading": "Code Demonstration and Use Case Explanation",
+          "start_utterance_id": "U00416",
+          "end_utterance_id": "U00417"
+        },
+        {
+          "heading": "Installation and Setup",
+          "start_utterance_id": "U00418",
+          "end_utterance_id": "U00419"
+        },
+        {
+          "heading": "Instructor Library Import",
+          "start_utterance_id": "U00420",
+          "end_utterance_id": "U00421"
+        },
+        {
+          "heading": "Continuing Code Demonstration",
+          "start_utterance_id": "U00422",
+          "end_utterance_id": "U00424"
+        },
+        {
+          "heading": "Class Definition and Module Import",
+          "start_utterance_id": "U00425",
+          "end_utterance_id": "U00426"
+        },
+        {
+          "heading": "Final Module Import",
+          "start_utterance_id": "U00427",
+          "end_utterance_id": "U00428"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Initial Confirmation and Model Input",
+          "start_utterance_id": "U00429",
+          "end_utterance_id": "U00433"
+        },
+        {
+          "heading": "Creating OpenAI Client and API Details",
+          "start_utterance_id": "U00434",
+          "end_utterance_id": "U00438"
+        },
+        {
+          "heading": "API Key and Base URL Configuration",
+          "start_utterance_id": "U00439",
+          "end_utterance_id": "U00442"
+        },
+        {
+          "heading": "Object Creation and LLM Connection",
+          "start_utterance_id": "U00443",
+          "end_utterance_id": "U00446"
+        },
+        {
+          "heading": "Introducing 'Yusef' and LLM Call Setup",
+          "start_utterance_id": "U00447",
+          "end_utterance_id": "U00452"
+        },
+        {
+          "heading": "Detailed LLM Call Parameters (Response Model, Message Format)",
+          "start_utterance_id": "U00453",
+          "end_utterance_id": "U00458"
+        },
+        {
+          "heading": "Executing the LLM Call with Message and System Prompt",
+          "start_utterance_id": "U00459",
+          "end_utterance_id": "U00461"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00462",
+          "end_utterance_id": "U00493"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Data Extraction and JSON Output",
+          "start_utterance_id": "U00494",
+          "end_utterance_id": "U00499"
+        },
+        {
+          "heading": "Unstructured Data and JSON Conversion",
+          "start_utterance_id": "U00500",
+          "end_utterance_id": "U00503"
+        },
+        {
+          "heading": "Table Representation and Dictionary Concepts",
+          "start_utterance_id": "U00504",
+          "end_utterance_id": "U00507"
+        },
+        {
+          "heading": "Object/Field Embedding and Entity Recognition",
+          "start_utterance_id": "U00508",
+          "end_utterance_id": "U00512"
+        },
+        {
+          "heading": "Instructor Module Explanation",
+          "start_utterance_id": "U00513",
+          "end_utterance_id": "U00516"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Bandic Model and LLM Integration",
+          "start_utterance_id": "U00517",
+          "end_utterance_id": "U00523"
+        },
+        {
+          "heading": "Instructor Module Functionality",
+          "start_utterance_id": "U00524",
+          "end_utterance_id": "U00530"
+        },
+        {
+          "heading": "GPT's Handling of Spelling and Errors",
+          "start_utterance_id": "U00531",
+          "end_utterance_id": "U00534"
+        },
+        {
+          "heading": "Input Text and Extraction Process",
+          "start_utterance_id": "U00535",
+          "end_utterance_id": "U00540"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "OpenAI Data Privacy and LLM Deployment",
+          "start_utterance_id": "U00541",
+          "end_utterance_id": "U00546"
+        },
+        {
+          "heading": "OpenAI Endpoint Restrictions and Context Window",
+          "start_utterance_id": "U00547",
+          "end_utterance_id": "U00549"
+        },
+        {
+          "heading": "Azure OpenAI and Chat Completions Endpoints",
+          "start_utterance_id": "U00550",
+          "end_utterance_id": "U00556"
+        },
+        {
+          "heading": "Pyrantic Model and Try-Catch Block Explanation",
+          "start_utterance_id": "U00557",
+          "end_utterance_id": "U00562"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Pilot Discussion and Follow-up Questions",
+          "start_utterance_id": "U00563",
+          "end_utterance_id": "U00568"
+        },
+        {
+          "heading": "Scheduling Follow-up Discussion",
+          "start_utterance_id": "U00569",
+          "end_utterance_id": "U00572"
+        },
+        {
+          "heading": "Introduction to ENV Files",
+          "start_utterance_id": "U00573",
+          "end_utterance_id": "U00577"
+        },
+        {
+          "heading": "Explanation of ENV Files and Configuration Variables",
+          "start_utterance_id": "U00578",
+          "end_utterance_id": "U00581"
+        },
+        {
+          "heading": "Examples of Configuration Variables in ENV Files",
+          "start_utterance_id": "U00582",
+          "end_utterance_id": "U00587"
+        },
+        {
+          "heading": "Further Examples of Configuration Variables",
+          "start_utterance_id": "U00588",
+          "end_utterance_id": "U00590"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Configuration Management",
+          "start_utterance_id": "U00591",
+          "end_utterance_id": "U00597"
+        },
+        {
+          "heading": "Environment Variables and Input Parameters",
+          "start_utterance_id": "U00598",
+          "end_utterance_id": "U00603"
+        },
+        {
+          "heading": "Application Configuration Flexibility",
+          "start_utterance_id": "U00604",
+          "end_utterance_id": "U00607"
+        },
+        {
+          "heading": "Environment Variable Usage Across Environments",
+          "start_utterance_id": "U00608",
+          "end_utterance_id": "U00610"
+        },
+        {
+          "heading": "Multiple Environment Configurations",
+          "start_utterance_id": "U00611",
+          "end_utterance_id": "U00613"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "ENV File Usage for Deployment",
+          "start_utterance_id": "U00614",
+          "end_utterance_id": "U00617"
+        },
+        {
+          "heading": "Avoiding Code Modifications During Deployment",
+          "start_utterance_id": "U00618",
+          "end_utterance_id": "U00621"
+        },
+        {
+          "heading": "Managing Configuration Changes for Smooth Deployment",
+          "start_utterance_id": "U00622",
+          "end_utterance_id": "U00623"
+        },
+        {
+          "heading": "DevOps Engineer Configuration Process",
+          "start_utterance_id": "U00624",
+          "end_utterance_id": "U00626"
+        },
+        {
+          "heading": "Dependency Management and Configuration Updates",
+          "start_utterance_id": "U00627",
+          "end_utterance_id": "U00628"
+        },
+        {
+          "heading": "ENV File as Input Configuration",
+          "start_utterance_id": "U00629",
+          "end_utterance_id": "U00630"
+        },
+        {
+          "heading": "Questions and Clarifications",
+          "start_utterance_id": "U00631",
+          "end_utterance_id": "U00634"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00635",
+          "end_utterance_id": "U00657"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Environment Variables and Library Management",
+          "start_utterance_id": "U00658",
+          "end_utterance_id": "U00661"
+        },
+        {
+          "heading": "Base Model Related Tasks",
+          "start_utterance_id": "U00662",
+          "end_utterance_id": "U00667"
+        },
+        {
+          "heading": "Error Resolution - Value Error",
+          "start_utterance_id": "U00668",
+          "end_utterance_id": "U00673"
+        },
+        {
+          "heading": "Base Model Execution and Code Copy-Paste",
+          "start_utterance_id": "U00674",
+          "end_utterance_id": "U00677"
+        },
+        {
+          "heading": "Client Development - Input and Inference",
+          "start_utterance_id": "U00678",
+          "end_utterance_id": "U00681"
+        },
+        {
+          "heading": "Code Review and Font Size Check",
+          "start_utterance_id": "U00682",
+          "end_utterance_id": "U00684"
+        },
+        {
+          "heading": "Loading Environment Variables",
+          "start_utterance_id": "U00685",
+          "end_utterance_id": "U00690"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Installing and Importing .env Library",
+          "start_utterance_id": "U00691",
+          "end_utterance_id": "U00695"
+        },
+        {
+          "heading": "Configuring .env Loading",
+          "start_utterance_id": "U00696",
+          "end_utterance_id": "U00698"
+        },
+        {
+          "heading": "Specifying Environment File Path",
+          "start_utterance_id": "U00699",
+          "end_utterance_id": "U00702"
+        },
+        {
+          "heading": "Accessing Environment Variables",
+          "start_utterance_id": "U00703",
+          "end_utterance_id": "U00707"
+        },
+        {
+          "heading": "Running and Verifying .env Loading",
+          "start_utterance_id": "U00708",
+          "end_utterance_id": "U00712"
+        },
+        {
+          "heading": "Troubleshooting Loading Issues",
+          "start_utterance_id": "U00713",
+          "end_utterance_id": "U00717"
+        },
+        {
+          "heading": "Addressing Spaces in Environment File Path",
+          "start_utterance_id": "U00718",
+          "end_utterance_id": "U00720"
+        },
+        {
+          "heading": "Reattempting .env Loading with Path",
+          "start_utterance_id": "U00721",
+          "end_utterance_id": "U00723"
+        },
+        {
+          "heading": "Final Attempt to Load .env",
+          "start_utterance_id": "U00724",
+          "end_utterance_id": "U00726"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Environment Variable Configuration",
+          "start_utterance_id": "U00727",
+          "end_utterance_id": "U00731"
+        },
+        {
+          "heading": "OS Library and Environment Loading",
+          "start_utterance_id": "U00732",
+          "end_utterance_id": "U00735"
+        },
+        {
+          "heading": "Using os.getenv and Base URL",
+          "start_utterance_id": "U00736",
+          "end_utterance_id": "U00737"
+        },
+        {
+          "heading": "Variable Usage and Best Practices",
+          "start_utterance_id": "U00738",
+          "end_utterance_id": "U00741"
+        },
+        {
+          "heading": "Double Quotes vs. No Quotes",
+          "start_utterance_id": "U00742",
+          "end_utterance_id": "U00745"
+        },
+        {
+          "heading": "Further Explanation of os.getenv",
+          "start_utterance_id": "U00746",
+          "end_utterance_id": "U00747"
+        },
+        {
+          "heading": "Confirmation and Clarification",
+          "start_utterance_id": "U00748",
+          "end_utterance_id": "U00749"
+        },
+        {
+          "heading": "OpenAI Base URL Testing",
+          "start_utterance_id": "U00750",
+          "end_utterance_id": "U00751"
+        },
+        {
+          "heading": "Troubleshooting",
+          "start_utterance_id": "U00752",
+          "end_utterance_id": "U00754"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Environment Variable Configuration",
+          "start_utterance_id": "U00755",
+          "end_utterance_id": "U00757"
+        },
+        {
+          "heading": "Wrapper Function and Value Access",
+          "start_utterance_id": "U00758",
+          "end_utterance_id": "U00761"
+        },
+        {
+          "heading": "Environment File Creation and Usage",
+          "start_utterance_id": "U00762",
+          "end_utterance_id": "U00764"
+        },
+        {
+          "heading": "Configuration Parameters and Externalization",
+          "start_utterance_id": "U00765",
+          "end_utterance_id": "U00767"
+        },
+        {
+          "heading": "Loading Environment Variables in Python",
+          "start_utterance_id": "U00768",
+          "end_utterance_id": "U00771"
+        },
+        {
+          "heading": "Standard Python Approach",
+          "start_utterance_id": "U00772",
+          "end_utterance_id": "U00774"
+        },
+        {
+          "heading": "Optimal Method Selection",
+          "start_utterance_id": "U00775",
+          "end_utterance_id": "U00777"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Break and Recap Introduction",
+          "start_utterance_id": "U00778",
+          "end_utterance_id": "U00782"
+        },
+        {
+          "heading": "UI Discussion",
+          "start_utterance_id": "U00783",
+          "end_utterance_id": "U00787"
+        },
+        {
+          "heading": "Recap of Bilandic Model and ENV Variables",
+          "start_utterance_id": "U00788",
+          "end_utterance_id": "U00790"
+        },
+        {
+          "heading": "Detailed Explanation of Standardized ENV Variable Loading",
+          "start_utterance_id": "U00791",
+          "end_utterance_id": "U00795"
+        },
+        {
+          "heading": "Transition to Production ENV Variable Loading",
+          "start_utterance_id": "U00796",
+          "end_utterance_id": "U00797"
+        },
+        {
+          "heading": "Production ENV Variable Loading Implementation",
+          "start_utterance_id": "U00798",
+          "end_utterance_id": "U00802"
+        },
+        {
+          "heading": "Finalization and Execution",
+          "start_utterance_id": "U00803",
+          "end_utterance_id": "U00808"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00809",
+          "end_utterance_id": "U00838"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00839",
+          "end_utterance_id": "U00868"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "ENV File Loading and Default Values",
+          "start_utterance_id": "U00869",
+          "end_utterance_id": "U00873"
+        },
+        {
+          "heading": "Settings Object and ENV File Loading",
+          "start_utterance_id": "U00874",
+          "end_utterance_id": "U00882"
+        },
+        {
+          "heading": "Using the MySettings Class",
+          "start_utterance_id": "U00883",
+          "end_utterance_id": "U00887"
+        },
+        {
+          "heading": "Detailed ENV File Loading Process",
+          "start_utterance_id": "U00888",
+          "end_utterance_id": "U00891"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00892",
+          "end_utterance_id": "U00924"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Parameter Definitions and Usage",
+          "start_utterance_id": "U00925",
+          "end_utterance_id": "U00930"
+        },
+        {
+          "heading": "Troubleshooting Allow Parameter",
+          "start_utterance_id": "U00931",
+          "end_utterance_id": "U00937"
+        },
+        {
+          "heading": "Addressing Library Changes and Parameter Conflicts",
+          "start_utterance_id": "U00938",
+          "end_utterance_id": "U00942"
+        },
+        {
+          "heading": "Clarifying Parameter Behavior (Allow, Ignore, Forbid)",
+          "start_utterance_id": "U00943",
+          "end_utterance_id": "U00945"
+        },
+        {
+          "heading": "Verification and Updates",
+          "start_utterance_id": "U00946",
+          "end_utterance_id": "U00947"
+        },
+        {
+          "heading": "Reviewing Settings and ENV File Usage",
+          "start_utterance_id": "U00948",
+          "end_utterance_id": "U00950"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Standardized Program Development Approach",
+          "start_utterance_id": "U00951",
+          "end_utterance_id": "U00953"
+        },
+        {
+          "heading": "ENV File Usage and Validation",
+          "start_utterance_id": "U00954",
+          "end_utterance_id": "U00955"
+        },
+        {
+          "heading": "Reinforcing Standardization and Project Practices",
+          "start_utterance_id": "U00956",
+          "end_utterance_id": "U00957"
+        },
+        {
+          "heading": "ENV File Benefits and Default Values",
+          "start_utterance_id": "U00958",
+          "end_utterance_id": "U00962"
+        },
+        {
+          "heading": "ENV File Loading and Configuration",
+          "start_utterance_id": "U00963",
+          "end_utterance_id": "U00964"
+        },
+        {
+          "heading": "Discussion and Q&A",
+          "start_utterance_id": "U00965",
+          "end_utterance_id": "U00966"
+        },
+        {
+          "heading": "Encryption and Decryption Libraries",
+          "start_utterance_id": "U00967",
+          "end_utterance_id": "U00970"
+        },
+        {
+          "heading": "Configuration File Differences",
+          "start_utterance_id": "U00971",
+          "end_utterance_id": "U00973"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U00974",
+          "end_utterance_id": "U00997"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Initial Setup and Configuration",
+          "start_utterance_id": "U00998",
+          "end_utterance_id": "U01001"
+        },
+        {
+          "heading": "Settings and Variable Definitions",
+          "start_utterance_id": "U01002",
+          "end_utterance_id": "U01007"
+        },
+        {
+          "heading": "Folder Creation and File Manipulation",
+          "start_utterance_id": "U01008",
+          "end_utterance_id": "U01010"
+        },
+        {
+          "heading": "Time Zone and Environment Variables",
+          "start_utterance_id": "U01011",
+          "end_utterance_id": "U01012"
+        },
+        {
+          "heading": "Successful Execution and Settings Review",
+          "start_utterance_id": "U01013",
+          "end_utterance_id": "U01015"
+        },
+        {
+          "heading": "Troubleshooting Settings File Replacement",
+          "start_utterance_id": "U01016",
+          "end_utterance_id": "U01018"
+        },
+        {
+          "heading": "ENV File Handling and Kernel Considerations",
+          "start_utterance_id": "U01019",
+          "end_utterance_id": "U01021"
+        },
+        {
+          "heading": "Further Troubleshooting and Library Verification",
+          "start_utterance_id": "U01022",
+          "end_utterance_id": "U01024"
+        },
+        {
+          "heading": "Inspection and Verification",
+          "start_utterance_id": "U01025",
+          "end_utterance_id": "U01027"
+        },
+        {
+          "heading": "Debugging and Investigation",
+          "start_utterance_id": "U01028",
+          "end_utterance_id": "U01030"
+        },
+        {
+          "heading": "Final Resolution and Environment Reset",
+          "start_utterance_id": "U01031",
+          "end_utterance_id": "U01032"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "ENV Files and Default Values",
+          "start_utterance_id": "U01033",
+          "end_utterance_id": "U01037"
+        },
+        {
+          "heading": "Library-Related Issues and Code Compatibility",
+          "start_utterance_id": "U01038",
+          "end_utterance_id": "U01041"
+        },
+        {
+          "heading": "Google Environment Runtime Issues",
+          "start_utterance_id": "U01042",
+          "end_utterance_id": "U01047"
+        },
+        {
+          "heading": "Kernel Reset and ENV Variable Resolution",
+          "start_utterance_id": "U01048",
+          "end_utterance_id": "U01052"
+        },
+        {
+          "heading": "Kernel Restart and Session Reset",
+          "start_utterance_id": "U01053",
+          "end_utterance_id": "U01055"
+        },
+        {
+          "heading": "Synchronous Functionality Discussion",
+          "start_utterance_id": "U01056",
+          "end_utterance_id": "U01063"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U01064",
+          "end_utterance_id": "U01090"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Database Connection Pool and Query Processing",
+          "start_utterance_id": "U01091",
+          "end_utterance_id": "U01097"
+        },
+        {
+          "heading": "Database Response Time and Timeouts",
+          "start_utterance_id": "U01098",
+          "end_utterance_id": "U01107"
+        },
+        {
+          "heading": "Timeout Configuration and Error Handling",
+          "start_utterance_id": "U01108",
+          "end_utterance_id": "U01112"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Synchronous vs. Asynchronous Systems",
+          "start_utterance_id": "U01113",
+          "end_utterance_id": "U01117"
+        },
+        {
+          "heading": "Async and Await Keywords",
+          "start_utterance_id": "U01118",
+          "end_utterance_id": "U01122"
+        },
+        {
+          "heading": "Defining Async Functions",
+          "start_utterance_id": "U01123",
+          "end_utterance_id": "U01124"
+        },
+        {
+          "heading": "Illustrative Example - Concurrent Users",
+          "start_utterance_id": "U01125",
+          "end_utterance_id": "U01127"
+        },
+        {
+          "heading": "Understanding the Impact of Async Functions",
+          "start_utterance_id": "U01128",
+          "end_utterance_id": "U01131"
+        },
+        {
+          "heading": "NaSync vs. Async Systems",
+          "start_utterance_id": "U01132",
+          "end_utterance_id": "U01135"
+        },
+        {
+          "heading": "Coroutine and Event Loop",
+          "start_utterance_id": "U01136",
+          "end_utterance_id": "U01138"
+        },
+        {
+          "heading": "Recap of Async Functionality",
+          "start_utterance_id": "U01139",
+          "end_utterance_id": "U01142"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Async Functionality and Event Loop Management",
+          "start_utterance_id": "U01143",
+          "end_utterance_id": "U01146"
+        },
+        {
+          "heading": "Task Management and Concurrency",
+          "start_utterance_id": "U01147",
+          "end_utterance_id": "U01149"
+        },
+        {
+          "heading": "Traffic Management and Task Prioritization",
+          "start_utterance_id": "U01150",
+          "end_utterance_id": "U01151"
+        },
+        {
+          "heading": "Coroutine vs. Multi-threading",
+          "start_utterance_id": "U01152",
+          "end_utterance_id": "U01153"
+        },
+        {
+          "heading": "Use Cases for Async and Sync Functionality",
+          "start_utterance_id": "U01154",
+          "end_utterance_id": "U01156"
+        },
+        {
+          "heading": "CPU-Bound Tasks and Sync Functionality",
+          "start_utterance_id": "U01157",
+          "end_utterance_id": "U01158"
+        },
+        {
+          "heading": "Concurrent User Interactions and Sync Functionality",
+          "start_utterance_id": "U01159",
+          "end_utterance_id": "U01160"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "External Functionality Bottlenecks",
+          "start_utterance_id": "U01161",
+          "end_utterance_id": "U01164"
+        },
+        {
+          "heading": "Asynchronous Functionality Considerations",
+          "start_utterance_id": "U01165",
+          "end_utterance_id": "U01167"
+        },
+        {
+          "heading": "CPU Utilization and Task Prioritization",
+          "start_utterance_id": "U01168",
+          "end_utterance_id": "U01171"
+        },
+        {
+          "heading": "Network Latency and Response Times",
+          "start_utterance_id": "U01172",
+          "end_utterance_id": "U01174"
+        },
+        {
+          "heading": "Clarification and Confirmation",
+          "start_utterance_id": "U01175",
+          "end_utterance_id": "U01177"
+        },
+        {
+          "heading": "Async Functionality Explanation",
+          "start_utterance_id": "U01178",
+          "end_utterance_id": "U01180"
+        },
+        {
+          "heading": "Async vs. Multi-threading",
+          "start_utterance_id": "U01181",
+          "end_utterance_id": "U01182"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Event Loop and Concurrency",
+          "start_utterance_id": "U01183",
+          "end_utterance_id": "U01186"
+        },
+        {
+          "heading": "Concurrent Task Execution",
+          "start_utterance_id": "U01187",
+          "end_utterance_id": "U01188"
+        },
+        {
+          "heading": "Library for Concurrent Tasks",
+          "start_utterance_id": "U01189",
+          "end_utterance_id": "U01190"
+        },
+        {
+          "heading": "Discussion and Clarification",
+          "start_utterance_id": "U01191",
+          "end_utterance_id": "U01192"
+        },
+        {
+          "heading": "Addressing Singh and Scope",
+          "start_utterance_id": "U01193",
+          "end_utterance_id": "U01194"
+        },
+        {
+          "heading": "Event Loop Behavior",
+          "start_utterance_id": "U01195",
+          "end_utterance_id": "U01196"
+        },
+        {
+          "heading": "Message Forwarding and User Handling",
+          "start_utterance_id": "U01197",
+          "end_utterance_id": "U01198"
+        },
+        {
+          "heading": "Timeout Configuration",
+          "start_utterance_id": "U01199",
+          "end_utterance_id": "U01201"
+        },
+        {
+          "heading": "Timeout Values and User Experience",
+          "start_utterance_id": "U01202",
+          "end_utterance_id": "U01203"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Timeout Mechanisms and DB Response Times",
+          "start_utterance_id": "U01204",
+          "end_utterance_id": "U01207"
+        },
+        {
+          "heading": "Understanding Async Functionality and Traffic Management",
+          "start_utterance_id": "U01208",
+          "end_utterance_id": "U01210"
+        },
+        {
+          "heading": "Async Functionality and Request Handling",
+          "start_utterance_id": "U01211",
+          "end_utterance_id": "U01213"
+        },
+        {
+          "heading": "User Experience Considerations and Timeout Outcomes",
+          "start_utterance_id": "U01214",
+          "end_utterance_id": "U01215"
+        },
+        {
+          "heading": "Horizontal Scaling and Replicas",
+          "start_utterance_id": "U01216",
+          "end_utterance_id": "U01218"
+        },
+        {
+          "heading": "Kubernetes and Load Balancing for Scalability",
+          "start_utterance_id": "U01219",
+          "end_utterance_id": "U01221"
+        },
+        {
+          "heading": "Confirmation of Sync vs. Timeout Relationship",
+          "start_utterance_id": "U01222",
+          "end_utterance_id": "U01224"
+        },
+        {
+          "heading": "Addressing High Load and Potential Timeout Issues",
+          "start_utterance_id": "U01225",
+          "end_utterance_id": "U01225"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Database Performance and Timeouts",
+          "start_utterance_id": "U01226",
+          "end_utterance_id": "U01229"
+        },
+        {
+          "heading": "Timeout Strategies",
+          "start_utterance_id": "U01230",
+          "end_utterance_id": "U01231"
+        },
+        {
+          "heading": "File Upload and Access Permissions",
+          "start_utterance_id": "U01232",
+          "end_utterance_id": "U01234"
+        },
+        {
+          "heading": "File Upload Confirmation",
+          "start_utterance_id": "U01235",
+          "end_utterance_id": "U01237"
+        },
+        {
+          "heading": "Google Drive Integration Discussion",
+          "start_utterance_id": "U01238",
+          "end_utterance_id": "U01242"
+        },
+        {
+          "heading": "Introducing AsyncIO Library",
+          "start_utterance_id": "U01243",
+          "end_utterance_id": "U01244"
+        },
+        {
+          "heading": "Clarification on Session Schedule",
+          "start_utterance_id": "U01245",
+          "end_utterance_id": "U01246"
+        },
+        {
+          "heading": "Checking Calendar Invite",
+          "start_utterance_id": "U01247",
+          "end_utterance_id": "U01248"
+        },
+        {
+          "heading": "Confirming Absence of Session",
+          "start_utterance_id": "U01249",
+          "end_utterance_id": "U01250"
+        },
+        {
+          "heading": "Session Confirmation and Next Steps",
+          "start_utterance_id": "U01251",
+          "end_utterance_id": "U01254"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U01255",
+          "end_utterance_id": "U01285"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Unknown",
+          "start_utterance_id": "U01286",
+          "end_utterance_id": "U01314"
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "Initial Explanation and Challenges",
+          "start_utterance_id": "U01315",
+          "end_utterance_id": "U01317"
+        },
+        {
+          "heading": "SyncIO Implementation Details",
+          "start_utterance_id": "U01318",
+          "end_utterance_id": "U01319"
+        },
+        {
+          "heading": "Discussion and Q&A",
+          "start_utterance_id": "U01320",
+          "end_utterance_id": "U01322"
+        },
+        {
+          "heading": "Closing Remarks and Thank You",
+          "start_utterance_id": "U01323",
+          "end_utterance_id": "U01325"
+        },
+        {
+          "heading": "Interruption and Final Farewell",
+          "start_utterance_id": "U01326",
+          "end_utterance_id": "U01327"
+        }
+      ]
+    }
+  ]
+}

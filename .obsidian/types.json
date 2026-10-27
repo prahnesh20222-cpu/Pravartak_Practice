@@ -4,6 +4,8 @@
     "cssclasses": "multitext",
     "tags": "tags",
     "imple_example2": "multitext",
-    "Additional_session_date": "date"
+    "Additional_session_date": "date",
+    "session_dates": "multitext",
+    "impl_example1": "multitext"
   }
 }

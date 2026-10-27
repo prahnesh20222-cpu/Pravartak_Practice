@@ -1,0 +1,19 @@
+{
+  "signature": "b70a212c0cb67427e801da7b10371f4ff745c8f8209adac329afc877b55c182f",
+  "unknown_titles": {
+    "U00061:U00088": "Pydantic Class Definition",
+    "U00117:U00175": "Occupation Criteria Definition",
+    "U00285:U00328": "Types of Programming Errors",
+    "U00356:U00402": "Input Validation and Error Handling",
+    "U00462:U00493": "Pytianic Model and LLM Interaction",
+    "U00635:U00657": "Environment Variable and Key Management",
+    "U00809:U00868": "Pydantic ENV Configuration",
+    "U00892:U00924": "My Settings Configuration",
+    "U00974:U00997": "Environment Variable Configuration",
+    "U01064:U01090": "Database Functionality and Concurrency",
+    "U01255:U01314": "Python Assignments and Data Validation"
+  },
+  "topics": [],
+  "mappings": {},
+  "checkpoint_version": 51
+}
