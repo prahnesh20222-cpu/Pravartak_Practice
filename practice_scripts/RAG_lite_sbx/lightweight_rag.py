@@ -88,7 +88,7 @@ qdrant = QdrantClient(
 # The classes in this section are intentionally retained from the supplied
 # Markdown chunker. The chunking logic is not changed.
 
-
+#DocumentMetadata is a data model. It defines the metadata fields that a Markdown document can contain.
 class DocumentMetadata(BaseModel):
     """
     Metadata extracted from the YAML front matter of a Markdown document.
@@ -98,7 +98,7 @@ class DocumentMetadata(BaseModel):
     rejected. Known fields are typed and validated by Pydantic.
     """
 
-    model_config = ConfigDict(extra="allow")
+    model_config = ConfigDict(extra="allow") # This allows extra fields in the metadata to be preserved rather than rejected.
 
     document_id: str | None = None
     source: str | None = None
@@ -123,6 +123,8 @@ class DocumentMetadata(BaseModel):
     speaker_names_preserved: bool | None = None
     transcript_cleaned: bool | None = None
 
+    # Validate the topics and glossary_terms fields.
+    # Run this function before normal field validation
     @field_validator("topics", "glossary_terms", mode="before")
     @classmethod
     def normalize_string_lists(cls, value: Any) -> list[str]:
@@ -397,8 +399,7 @@ class MarkdownChunker:
     """
     Section-aware, paragraph-preserving Markdown chunker.
 
-    This is the supplied Markdown chunking implementation. Its logic is kept
-    unchanged: Markdown headings define semantic boundaries, paragraphs are
+    Markdown headings define semantic boundaries, paragraphs are
     packed within a section up to max_chunk_chars, and paragraphs are never
     split.
     """
