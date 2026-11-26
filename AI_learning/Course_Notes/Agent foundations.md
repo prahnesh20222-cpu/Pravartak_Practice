@@ -22,7 +22,7 @@ transcript_cleaned:
 ---
 
 ## Raw agent loop or ReAct loop
-- ReAct loop has the following components
+- ReAct loop has the following components working in this order as a loop
 	- Reasoning
 	- Action
 	- Observe
@@ -32,8 +32,12 @@ transcript_cleaned:
 - The **max-iteration** is a parameter that is critical and non-negotiable
 ## LLM with tools
 - **bind_tools** is what adds the tools to the llm api call
+- LLM with tools is more deterministic than an agent. Why?
+	- An LLM with tools typically follows a predefined execution flow. An agent has more freedom to decide how to achieve its goal, including which actions to take and what to do next.
+	- An agent is given a goal and can decide how to achieve it.
+	- The agent also uses an LLM. In fact, I might even provide the same LLM. **The key difference is not the LLM. It is who controls the next step and how much freedom the LLM has.**
 - ```
-  from langchain_ollama import ChatOllama
+from langchain_ollama import ChatOllama
 from langchain_core. tools import tool
 from langchain_core.messages import SystemMessage,HumanMessage, ToolMessage
 
